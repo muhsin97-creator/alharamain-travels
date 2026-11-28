@@ -78,7 +78,11 @@ export const metadata: Metadata = {
       "max-snippet": -1,
     },
   },
-  alternates: { canonical: siteUrl },
+  // Home pages of the AU and UK sites point at each other so Google shows each country its own site.
+  alternates: {
+    canonical: siteUrl,
+    languages: { "en-AU": `${siteUrl}/`, "en-GB": "https://alharamaintravels.uk/", "x-default": "https://alharamaintravels.uk/" },
+  },
   category: "travel",
 };
 
