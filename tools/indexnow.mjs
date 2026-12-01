@@ -7,7 +7,7 @@
 //   node tools/indexnow.mjs <url> ...       specific URLs
 // The key file public/<KEY>.txt is served from the site root. Public URLs only; no personal data is sent.
 const KEY = '8bf5c7f952de0f9ccea21c0296522d53';
-const SITE = (process.env.NEXT_PUBLIC_SITE_URL || 'https://alharamain-travels-six.vercel.app').replace(/\/+$/, ''); // keep in step with lib/site.ts
+const SITE = (process.env.NEXT_PUBLIC_SITE_URL || 'https://alharamaintravels.com.au').replace(/\/+$/, ''); // keep in step with lib/site.ts
 const HOST = new URL(SITE).host;
 const args = process.argv.slice(2);
 const today = new Intl.DateTimeFormat('en-CA', { timeZone: 'Australia/Sydney' }).format(new Date());

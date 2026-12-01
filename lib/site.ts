@@ -6,5 +6,5 @@
 // is restored AND added to the Vercel project, the live vercel.app address is canonical.
 // When it is back: set NEXT_PUBLIC_SITE_URL=https://alharamaintravels.com.au in Vercel (Production)
 // or change the default below, redeploy, then run `node tools/indexnow.mjs --all`.
-export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || "https://alharamain-travels-six.vercel.app").replace(/\/+$/, "");
+export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || "https://alharamaintravels.com.au").replace(/\/+$/, "");
 export const SITE_HOST = new URL(SITE_URL).host;
