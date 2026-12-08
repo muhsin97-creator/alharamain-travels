@@ -86,7 +86,7 @@ Yes. The visa gets you into the country. The permit gets you into the ritual.
 
 The Ministry says a permit is required to perform Umrah and to pray in the Rawdah in the Prophet's Mosque in Madinah, and that both are booked through the Nusuk or Tawakkalna apps. Permits are checked in the app on arrival. Praying in the rest of the Prophet's Mosque needs no booking.
 
-Two practical points from our groups. Set up the Nusuk app and log in before you leave Australia, while you still have your usual phone number and a steady connection. And book the Rawdah as soon as your dates are fixed, because you cannot edit a Rawdah time: the Ministry says you cancel it in the app and book again.
+Two practical points from our groups. Set up the Nusuk app and log in before you leave Australia, while you still have your usual phone number and a steady connection. And book the Rawdah as soon as your dates are fixed, because you cannot edit a Rawdah time: the Ministry says you cancel it in the app and book again. Our [Nusuk app guide](/blog/nusuk-app) walks through registration, both permits and the common errors.
 
 For what happens once you are inside the Haram with your permit, see our guide on [how to perform Umrah step by step](/blog/first-time-umrah-tips).
 
