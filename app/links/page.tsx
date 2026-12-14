@@ -43,7 +43,6 @@ export default function LinksPage() {
                         <Image src="/logo-mark.png" alt="Al-Haramain Travels" width={60} height={60} priority />
                     </div>
                     <h1 className={s.name}>Al-Haramain Travels</h1>
-                    <p className={s.place}>Australia</p>
                     <ul className={s.chips} aria-label="What we offer">
                         {['Umrah trips', 'Umrah companion', 'Custom packages', 'Umrah Badal'].map((c) => (
                             <li key={c} className={s.chip}>{c}</li>
