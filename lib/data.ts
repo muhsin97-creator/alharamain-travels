@@ -729,6 +729,7 @@ export const stats: Stat[] = [
 export const contactInfo = {
   phone: "+61 477 549 505",
   phoneHref: "tel:+61477549505",
+  whatsapp: "+61 422 037 453",
   email: "contact@alharamaintravels.com.au",
   website: "alharamaintravels.com.au",
   hours: "Mon to Fri, 9am to 6pm AEST",
@@ -739,7 +740,7 @@ export const contactInfo = {
   socials: {
     instagram: "https://instagram.com/alharamaintravels_",
     facebook: "https://facebook.com/p/Al-Haramain-Travels-Australia-61564960723351",
-    whatsapp: "https://wa.me/61477549505",
+    whatsapp: "https://wa.me/61422037453",
     tiktok: "https://tiktok.com/@alharamaintravels_",
   },
 };

@@ -142,7 +142,7 @@ export function Contact() {
 
                 {isError && (
                   <p role="alert" className="text-center text-[0.85rem] text-destructive">
-                    {errorMessage} You can also WhatsApp us on {contactInfo.phone}.
+                    {errorMessage} You can also WhatsApp us on {contactInfo.whatsapp}.
                   </p>
                 )}
                 <p className="text-center text-[0.8rem] text-muted-foreground">

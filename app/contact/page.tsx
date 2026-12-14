@@ -169,7 +169,7 @@ export default function ContactPage() {
                     </h3>
                     <p className="mx-auto mt-2 max-w-[42ch] text-[0.98rem] leading-relaxed text-muted-foreground">
                       One of our team will call you back within one business day. If it is urgent,
-                      call or WhatsApp us on {contactInfo.phone}.
+                      call us on {contactInfo.phone} or WhatsApp us on {contactInfo.whatsapp}.
                     </p>
                     <button
                       type="button"

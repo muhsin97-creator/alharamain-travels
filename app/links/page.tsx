@@ -65,7 +65,7 @@ export default function LinksPage() {
                         <span className={`${s.iconChip} ${s.content}`}><WhatsAppIcon /></span>
                         <div className={s.content}>
                             <div className={s.title}>WhatsApp us</div>
-                            <div className={s.sub}>{contactInfo.phone}</div>
+                            <div className={s.sub}>{contactInfo.whatsapp}</div>
                         </div>
                     </GlossTile>
 
