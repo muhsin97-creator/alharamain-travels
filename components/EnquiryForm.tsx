@@ -215,7 +215,7 @@ export function EnquiryForm({ tripName, subject }: EnquiryFormProps) {
 
                 <p className="mt-3.5 text-center text-[0.8rem] text-muted-foreground">
                   By submitting, you agree to be contacted by Al Haramain Travels about your
-                  enquiry.
+                  enquiry, and to receive our Umrah updates and newsletter. Unsubscribe any time.
                 </p>
               </form>
             )}

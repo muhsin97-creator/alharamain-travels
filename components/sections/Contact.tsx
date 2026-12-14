@@ -146,7 +146,7 @@ export function Contact() {
                   </p>
                 )}
                 <p className="text-center text-[0.8rem] text-muted-foreground">
-                  By submitting, you agree to be contacted by Al Haramain Travels about your enquiry.
+                  By submitting, you agree to be contacted by Al Haramain Travels about your enquiry, and to receive our Umrah updates and newsletter. Unsubscribe any time.
                 </p>
               </form>
             )}

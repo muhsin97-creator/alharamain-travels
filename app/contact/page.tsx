@@ -282,7 +282,7 @@ export default function ContactPage() {
                       </Button>
                       <p className="pt-1 text-center text-[0.8rem] text-muted-foreground">
                         By submitting, you agree to be contacted by Al Haramain Travels about your
-                        enquiry.
+                        enquiry, and to receive our Umrah updates and newsletter. Unsubscribe any time.
                       </p>
                     </form>
                   </>

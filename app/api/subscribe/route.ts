@@ -1,8 +1,7 @@
 import { NextResponse } from "next/server"
 
 // Adds website sign-ups to Brevo. Dormant until BREVO_API_KEY is set in Vercel.
-// BREVO_NEWSLETTER_LIST_ID: list for newsletter sign-ups (marketing consent given).
-// BREVO_ENQUIRY_LIST_ID: list for trip enquiries (keep separate from marketing sends).
+// BREVO_LIST_ID: the one Brevo list that newsletter sign-ups and trip enquiries both join.
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/
 
 export async function POST(req: Request) {
@@ -18,7 +17,7 @@ export async function POST(req: Request) {
     const email = String(body.email || "").trim().toLowerCase()
     if (!EMAIL_RE.test(email)) return NextResponse.json({ ok: false }, { status: 400 })
 
-    const listEnv = body.type === "enquiry" ? process.env.BREVO_ENQUIRY_LIST_ID : process.env.BREVO_NEWSLETTER_LIST_ID
+    const listEnv = process.env.BREVO_LIST_ID
     const listIds = String(listEnv || "")
         .split(",")
         .map((s) => Number(s.trim()))
