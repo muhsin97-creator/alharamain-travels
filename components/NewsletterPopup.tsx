@@ -13,7 +13,7 @@ const SNOOZE_DAYS = 14
 const EASE = [0.16, 1, 0.3, 1] as const
 
 // Pages where the card would get in the way of the enquiry itself.
-const HIDDEN_ON = ['/contact', '/privacy', '/terms', '/refund-policy']
+const HIDDEN_ON = ['/contact', '/links', '/privacy', '/terms', '/refund-policy']
 
 function readState(): string | null {
     try {
