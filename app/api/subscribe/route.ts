@@ -1,0 +1,42 @@
+import { NextResponse } from "next/server"
+
+// Adds website sign-ups to Brevo. Dormant until BREVO_API_KEY is set in Vercel.
+// BREVO_NEWSLETTER_LIST_ID: list for newsletter sign-ups (marketing consent given).
+// BREVO_ENQUIRY_LIST_ID: list for trip enquiries (keep separate from marketing sends).
+const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/
+
+export async function POST(req: Request) {
+    const apiKey = process.env.BREVO_API_KEY
+    if (!apiKey) return NextResponse.json({ ok: true, skipped: "not configured" })
+
+    let body: { email?: string; name?: string; phone?: string; type?: string }
+    try {
+        body = await req.json()
+    } catch {
+        return NextResponse.json({ ok: false }, { status: 400 })
+    }
+    const email = String(body.email || "").trim().toLowerCase()
+    if (!EMAIL_RE.test(email)) return NextResponse.json({ ok: false }, { status: 400 })
+
+    const listEnv = body.type === "enquiry" ? process.env.BREVO_ENQUIRY_LIST_ID : process.env.BREVO_NEWSLETTER_LIST_ID
+    const listIds = String(listEnv || "")
+        .split(",")
+        .map((s) => Number(s.trim()))
+        .filter((n) => Number.isInteger(n) && n > 0)
+
+    const [first, ...rest] = String(body.name || "").trim().split(/\s+/)
+    const attributes: Record<string, string> = {}
+    if (first) attributes.FIRSTNAME = first.slice(0, 60)
+    if (rest.length) attributes.LASTNAME = rest.join(" ").slice(0, 60)
+
+    const res = await fetch("https://api.brevo.com/v3/contacts", {
+        method: "POST",
+        headers: { "api-key": apiKey, "Content-Type": "application/json", Accept: "application/json" },
+        body: JSON.stringify({ email, attributes, listIds, updateEnabled: true }),
+    })
+    if (!res.ok && res.status !== 204) {
+        console.error("Brevo subscribe failed", res.status, await res.text())
+        return NextResponse.json({ ok: false }, { status: 502 })
+    }
+    return NextResponse.json({ ok: true })
+}

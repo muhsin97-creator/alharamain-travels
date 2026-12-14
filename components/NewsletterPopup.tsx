@@ -80,6 +80,13 @@ export function NewsletterPopup() {
         const form = new FormData(e.currentTarget)
         if (form.get('botcheck')) return
         setStatus('sending')
+        // Add to the Brevo newsletter list in the background; never blocks the form.
+        fetch('/api/subscribe', {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ email: form.get('email'), name: form.get('name') || '', type: 'newsletter' }),
+            keepalive: true,
+        }).catch(() => {})
         try {
             const res = await fetch('https://api.web3forms.com/submit', {
                 method: 'POST',

@@ -35,6 +35,16 @@ export function useContactForm(): UseContactFormReturn {
     setIsSuccess(false)
     setErrorMessage('')
 
+    // Add the enquirer to the Brevo enquiries list in the background; never blocks the form.
+    if (data.email) {
+      fetch('/api/subscribe', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ email: data.email, name: data.name || data.fullName || '', type: 'enquiry' }),
+        keepalive: true
+      }).catch(() => {})
+    }
+
     try {
       const response = await fetch('https://api.web3forms.com/submit', {
         method: 'POST',
