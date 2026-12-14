@@ -246,13 +246,65 @@
   letter-spacing: -0.025em;
   line-height: 1.1;
 }
-.tagline {
+.place {
   margin-top: 8px;
   font-family: var(--font-poppins), sans-serif;
-  font-size: 0.84rem;
-  color: var(--stone);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  color: var(--gold);
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
 }
-.tagline b { color: var(--ivory); font-weight: 500; }
+/* Hairlines either side of "Australia" */
+.place::before,
+.place::after {
+  content: "";
+  width: 22px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(218, 162, 96, 0.8));
+}
+.place::after { transform: scaleX(-1); }
+
+.chips {
+  list-style: none;
+  margin: 16px auto 0;
+  padding: 0;
+  max-width: 300px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+.chip {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  height: 30px;
+  padding: 0 13px 0 11px;
+  border-radius: 999px;
+  font-family: var(--font-poppins), sans-serif;
+  font-size: 0.74rem;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  color: var(--ivory);
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.09), rgba(255, 255, 255, 0.02));
+  border: 1px solid rgba(218, 162, 96, 0.28);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.12);
+}
+/* Small gold gem before each service */
+.chip::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  transform: rotate(45deg);
+  border-radius: 1px;
+  background: linear-gradient(135deg, #f6d6a6, #b8864a);
+  box-shadow: 0 0 8px rgba(218, 162, 96, 0.6);
+}
 
 /* ---------- Newsletter tile ---------- */
 .form { display: flex; gap: 8px; margin-top: 12px; }
