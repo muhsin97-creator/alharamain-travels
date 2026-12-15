@@ -18,6 +18,7 @@ import { PageHeader } from "@/components/PageHeader";
 import { SectionHeading } from "@/components/SectionHeading";
 import { Footer } from "@/components/sections/Footer";
 import { Button } from "@/components/ui/button";
+import { SuccessTick } from "@/components/ui/success-tick";
 import { Field, Input, Select, Textarea } from "@/components/ui/field";
 import { Accordion, AccordionItem } from "@/components/ui/accordion";
 import { Reveal } from "@/components/ui/reveal";
@@ -161,9 +162,7 @@ export default function ContactPage() {
               <div className="rounded-[20px] bg-white p-6 text-charcoal shadow-lift sm:p-9">
                 {isSuccess ? (
                   <div role="status" aria-live="polite" className="px-2 py-8 text-center">
-                    <div className="mx-auto mb-4 grid size-16 place-items-center rounded-full bg-gold-soft text-gold-deep">
-                      <Check className="size-8" aria-hidden="true" />
-                    </div>
+                    <SuccessTick className="mb-4" />
                     <h3 className="font-display text-[1.35rem] font-semibold text-ink">
                       Thank you, we have your enquiry
                     </h3>

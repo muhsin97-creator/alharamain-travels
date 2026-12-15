@@ -3,6 +3,7 @@ import { Montserrat, Poppins } from "next/font/google";
 import "./globals.css";
 import { ScrollProgress } from "@/components/ui/motion-extras";
 import { NewsletterPopup } from "@/components/NewsletterPopup";
+import { GlassPointer } from "@/components/ui/glass-pointer";
 import { SITE_URL } from "@/lib/site";
 import { contactInfo } from "@/lib/data";
 
@@ -147,6 +148,7 @@ export default function RootLayout({
         <ScrollProgress />
         {children}
         <NewsletterPopup />
+        <GlassPointer />
       </body>
     </html>
   );

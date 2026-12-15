@@ -3,6 +3,7 @@
 import { useState } from "react"
 import { Phone, Mail, MessageCircle, Check, Loader2 } from "lucide-react"
 import { Button } from "@/components/ui/button"
+import { SuccessTick } from "@/components/ui/success-tick"
 import { Field, Input, Select, Textarea } from "@/components/ui/field"
 import { Reveal } from "@/components/ui/reveal"
 import { useContactForm } from "@/lib/useContactForm"
@@ -70,10 +71,8 @@ export function Contact() {
         <Reveal delay={0.1}>
           <div className="rounded-[20px] bg-white p-7 text-charcoal shadow-lift md:p-9">
             {isSuccess ? (
-              <div className="py-8 text-center">
-                <div className="mx-auto mb-5 grid size-16 place-items-center rounded-full bg-gold-soft text-gold-deep">
-                  <Check className="size-8" strokeWidth={2.4} />
-                </div>
+              <div role="status" aria-live="polite" className="py-8 text-center">
+                <SuccessTick className="mb-5" />
                 <h3 className="font-display text-[1.35rem] font-semibold text-ink">JazakAllahu Khair!</h3>
                 <p className="mx-auto mt-2 max-w-md text-muted-foreground">
                   We have received your details and will be in touch soon, in sha Allah. May Allah make

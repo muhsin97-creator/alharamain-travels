@@ -3,6 +3,7 @@
 import { useState, type ChangeEvent, type FormEvent } from "react";
 import { AlertCircle, Check, Loader2, Mail, Phone } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { SuccessTick } from "@/components/ui/success-tick";
 import { Field, Input, Textarea } from "@/components/ui/field";
 import { Reveal } from "@/components/ui/reveal";
 import { useContactForm } from "@/lib/useContactForm";
@@ -107,9 +108,7 @@ export function EnquiryForm({ tripName, subject }: EnquiryFormProps) {
           <div className="rounded-[20px] bg-white p-7 text-charcoal shadow-lift md:p-9">
             {isSuccess ? (
               <div role="status" className="px-2 py-8 text-center">
-                <span className="mx-auto grid size-16 place-items-center rounded-full bg-gold-soft text-gold-deep">
-                  <Check className="size-8" strokeWidth={2.4} />
-                </span>
+                <SuccessTick />
                 <h3 className="mt-[18px] font-display text-[1.35rem] font-semibold text-ink">
                   Enquiry sent
                 </h3>

@@ -3,6 +3,7 @@
 import { useState } from 'react'
 import Link from 'next/link'
 import s from './links.module.css'
+import { SuccessTick } from '@/components/ui/success-tick'
 
 const WEB3FORMS_KEY = 'b4583fd3-9c0f-4055-9958-459889bef193'
 
@@ -48,7 +49,10 @@ export function NewsletterTile({ delay = 0 }: { delay?: number }) {
                 <div className={s.eyebrow}>Weekly email</div>
                 <div className={s.title} style={{ marginTop: 6 }}>Trip dates, guides and Umrah updates</div>
                 {status === 'done' ? (
-                    <p className={s.ok}>JazakAllahu khair, you are on the list.</p>
+                    <div role="status" aria-live="polite" className="flex items-center gap-3" style={{ marginTop: 14 }}>
+                        <SuccessTick size={44} className="mx-0 shrink-0" />
+                        <p className={s.ok} style={{ margin: 0 }}>JazakAllahu khair, you are on the list.</p>
+                    </div>
                 ) : (
                     <form className={s.form} onSubmit={onSubmit}>
                         <input type="checkbox" name="botcheck" className="hidden" tabIndex={-1} autoComplete="off" />

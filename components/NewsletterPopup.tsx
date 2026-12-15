@@ -1,6 +1,7 @@
 'use client'
 
 import Image from 'next/image'
+import { SuccessTick } from '@/components/ui/success-tick'
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 import { X } from 'lucide-react'
@@ -148,7 +149,8 @@ export function NewsletterPopup() {
 
                     <div className="px-[18px] pb-3 pt-3.5 sm:p-6">
                         {status === 'done' ? (
-                            <div className="py-2 text-center">
+                            <div role="status" aria-live="polite" className="py-2 text-center">
+                                <SuccessTick size={64} className="mb-4" />
                                 <h2 id="newsletter-title" className="font-display text-[1.3rem] font-semibold text-ink">
                                     JazakAllahu khair!
                                 </h2>
@@ -188,7 +190,7 @@ export function NewsletterPopup() {
                                     <button
                                         type="submit"
                                         disabled={status === 'sending'}
-                                        className="btn-shine mt-1 h-11 rounded-full bg-primary font-display text-[0.98rem] font-semibold text-white shadow-gold transition-[background-color,box-shadow] hover:bg-primary-hover hover:shadow-gold-lg disabled:opacity-70"
+                                        className="glass glass-gold mt-1 h-11 rounded-full font-display text-[0.98rem] font-semibold disabled:opacity-70"
                                     >
                                         {status === 'sending' ? 'Subscribing…' : 'Subscribe'}
                                     </button>
