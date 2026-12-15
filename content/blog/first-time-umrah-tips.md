@@ -58,7 +58,7 @@ Whatever your route from Australia, what you do depends on where you land:
 - **Flying to Jeddah, then straight to Makkah.** The aircraft crosses the miqat before it lands. Men should be wearing ihram before that point, so change at home, or at the transit airport before the last flight. Make your intention when the crew or your group leader announces that the miqat is close. Do not leave it until Jeddah.
 - **Flying to Madinah first.** You travel in normal clothes and spend your days in Madinah. On the day the group leaves for Makkah, you enter ihram at Dhul Hulayfah, the miqat on the way out of Madinah, where the group stops to prepare.
 
-Pack your ihram cloths in your carry-on bag, never in checked luggage. A delayed suitcase should not be the reason you arrive unprepared.
+Pack your ihram cloths in your carry-on bag, never in checked luggage. A delayed suitcase should not be the reason you arrive unprepared. Our guide to [ihram for Umrah](/blog/ihram-for-umrah) covers how to wear the cloths, what is off limits and where each miqat is.
 
 ## Step 2: How do you perform tawaf?
 
