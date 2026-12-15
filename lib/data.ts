@@ -727,8 +727,8 @@ export const stats: Stat[] = [
 
 // Contact Info
 export const contactInfo = {
-  phone: "+61 477 549 505",
-  phoneHref: "tel:+61477549505",
+  phone: "+61 422 037 453",
+  phoneHref: "tel:+61422037453",
   whatsapp: "+61 422 037 453",
   email: "contact@alharamaintravels.com.au",
   website: "alharamaintravels.com.au",
