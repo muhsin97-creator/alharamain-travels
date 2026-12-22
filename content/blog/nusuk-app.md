@@ -130,4 +130,4 @@ Al-Haramain Travels includes Umrah visa processing in every group package, and o
 
 Dates and pricing for our next groups, including [Ramadan Umrah 2027](/umrah/ramadan-umrah-2027), are being finalised. You can see every current group on our [Umrah trips page](/services/umrah).
 
-If you are stuck on a Nusuk screen, or want to talk through what the current travel advice means for a trip you are considering, [contact our team](/contact) or call +61 477 549 505.
+If you are stuck on a Nusuk screen, or want to talk through what the current travel advice means for a trip you are considering, [contact our team](/contact) or call +61 422 037 453.

@@ -71,7 +71,7 @@ Tawaf is seven circuits around the Kaaba, walking anticlockwise with the Kaaba o
 5. Each time you come level with the Black Stone, raise your hand, say "Allahu Akbar" and begin the next circuit.
 6. After the seventh circuit, cover both shoulders and pray two rak'ahs behind Maqam Ibrahim if there is space, or anywhere in the mosque if there is not.
 
-Make dua in your own language as you walk, recite Qur'an, or remember Allah quietly. A small card with the duas you want to make for your family is more useful than a booklet you are trying to read while walking.
+Make dua in your own language as you walk, recite Qur'an, or remember Allah quietly. A small card with the duas you want to make for your family is more useful than a booklet you are trying to read while walking. Our guide to [duas for Umrah](/blog/umrah-duas) gives the few fixed words the Sunnah records for each step, with sources.
 
 If the ground level is packed, the upper floors are calmer, though each circuit is longer. If the call to a congregational prayer comes mid-tawaf, pray with everyone, then carry on from where you stopped. Losing count or losing wudu happens to many people: ask the Shaykh rather than a stranger.
 
