@@ -1,6 +1,8 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  // Send the styles inside the page itself, so nothing has to wait for a second download before it appears
+  experimental: { inlineCss: true },
   images: {
     formats: ["image/avif", "image/webp"],
   },
