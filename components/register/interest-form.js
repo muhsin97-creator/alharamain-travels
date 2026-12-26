@@ -138,6 +138,8 @@ export function mountInterestForm(root, config) {
   let pushed = 0;
   let timer = 0;
   let sheetMove = null;
+  let mailSeen = ''; // the address we last offered a correction for
+  let offerMail = () => false;
 
   const trips = tripList(config);
   const trip = () => trips.find((t) => t.id === state.trip);
@@ -467,15 +469,21 @@ export function mountInterestForm(root, config) {
         const trap = h('input', { type: 'checkbox', name: 'botcheck', class: 'ahf-trap', tabindex: '-1', autocomplete: 'off', 'aria-hidden': 'true' });
         const email = field('Email', 'email', { type: 'email', autocomplete: 'email', inputmode: 'email', maxlength: '160', autocapitalize: 'none', spellcheck: 'false', enterkeyhint: 'send' });
         const fix = h('button', { type: 'button', class: 'ahf-fix', hidden: true });
-        const offer = () => {
+        // Returns true when it has just pointed out a likely typo the person has not seen yet.
+        offerMail = () => {
           const better = betterEmail(state.email);
-          if (!better === fix.hidden && (fix.hidden || fix.dataset.to === better)) return;
-          fix.dataset.to = better;
-          fix.replaceChildren('Did you mean ', h('strong', {}, better), '?');
-          glide(() => { fix.hidden = !better; });
+          const fresh = !!better && mailSeen !== state.email.trim();
+          if (better) mailSeen = state.email.trim();
+          if (!better !== fix.hidden || (better && fix.dataset.to !== better)) {
+            fix.dataset.to = better;
+            fix.replaceChildren('Did you mean ', h('strong', {}, better), '?');
+            glide(() => { fix.hidden = !better; });
+          }
+          return fresh;
         };
+        let typing = 0;
         fix.addEventListener('click', () => { const input = email.querySelector('input'); state.email = input.value = fix.dataset.to; input.removeAttribute('aria-invalid'); save(); glide(() => { fix.hidden = true; }); });
-        email.querySelector('input').addEventListener('blur', offer);
+        email.querySelector('input').addEventListener('input', () => { clearTimeout(typing); typing = setTimeout(() => { if (email.isConnected && !sent && !sending) offerMail(); }, 550); });
         email.append(fix);
         return [
           ...heading('Last one. Where should we reach you?'),
@@ -492,6 +500,7 @@ export function mountInterestForm(root, config) {
         if (state.name.trim().length < 2) return bad('name', 'Please add your name.');
         if (!/^\+\d{9,15}$/.test(toE164(state.phone, config.dial))) return bad('phone', 'That mobile number looks incomplete.');
         if (!EMAIL_RE.test(state.email.trim())) return bad('email', 'That email address doesn’t look right.');
+        if (offerMail()) return 'Quick check on your email address, then send again.';
         return '';
       },
     },
@@ -647,6 +656,14 @@ export function mountInterestForm(root, config) {
       if (!json.success) throw new Error(json.message || 'not accepted');
       // The enquiry is safely in the inbox. Add the person to the Brevo list in the background.
       fetch(config.subscribe, { method: 'POST', headers: { 'Content-Type': 'application/json' }, keepalive: true, body: JSON.stringify({ email, name, phone, type: 'interest' }) }).catch(() => {});
+      // And a row in the enquiries sheet.
+      const a = Object.fromEntries(answers());
+      fetch(config.sheet, { method: 'POST', headers: { 'Content-Type': 'application/json' }, keepalive: true, body: JSON.stringify({ botcheck: trap && trap.checked ? 'true' : '', row: {
+        Enquiry: isCustom() ? 'Custom package' : state.trip === 'next' ? 'Next trip list' : 'Group trip',
+        Trip: a.Trip, Name: name, Mobile: phone, WhatsApp: `https://wa.me/${phone.slice(1)}`, Email: email, Travellers: a.Travellers, "Children's ages": a['Children’s ages'],
+        City: state.city.trim(), Dates: a.Dates, 'Length of stay': a['Length of stay'], Package: a.Package || a['Package level'],
+        Flights: a.Flights || (state.pkg === 'Full package' ? 'Including flights' : 'Without flights'), 'Their note': state.note.trim(), Website: config.site,
+      } }) }).catch(() => {});
       sent = true;
       sending = false;
       try { sessionStorage.removeItem(DRAFT); } catch { /* private mode */ }

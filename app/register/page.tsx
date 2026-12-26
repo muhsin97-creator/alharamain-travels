@@ -27,6 +27,7 @@ const config: InterestConfig = {
     logoLight: '/logo-white.png',
     assets: '/register/',
     subscribe: '/api/subscribe',
+    sheet: '/api/sheet',
     web3key: 'b4583fd3-9c0f-4055-9958-459889bef193',
     whatsapp: contactInfo.socials.whatsapp.replace(/\D/g, ''),
     dial: '61',
