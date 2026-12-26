@@ -59,7 +59,7 @@ export default function ContactPage() {
       email: formData.email,
       interest: formData.interest,
       message: formData.message,
-    });
+    }, "Contact page");
     if (ok) setFormData(emptyForm);
   };
 

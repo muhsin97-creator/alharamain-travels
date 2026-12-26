@@ -302,7 +302,7 @@ Whether you're travelling solo or with your mates, this is your chance to surrou
       "Airport Transfer",
       "BBQ Night",
       "Guide",
-      "Insurance",
+      "Travel insurance upgrades",
       "Optional activities not listed in the official itinerary",
       "Personal expenses (shopping, souvenirs, snacks)",
     ],
@@ -472,7 +472,7 @@ Dates and pricing are being finalised. Register your interest and our team will 
       "Airport Transfer",
       "BBQ Night",
       "Guide",
-      "Insurance",
+      "Travel insurance upgrades",
       "Optional activities not listed in the official itinerary",
       "Personal expenses (shopping, souvenirs, snacks)",
     ],
@@ -719,10 +719,10 @@ export const partners: Partner[] = [
 
 // Stats
 export const stats: Stat[] = [
-  { number: "1000+", label: "Happy Pilgrims" },
+  { number: "400+", label: "Happy Pilgrims" },
   { number: "5+", label: "Years Experience" },
   { number: "10+", label: "Expert Shaykhs" },
-  { number: "4.9", label: "Star Rating" },
+  { number: "4.8", label: "Star Rating" },
 ];
 
 // Contact Info

@@ -51,7 +51,7 @@ export function EnquiryForm({ tripName, subject }: EnquiryFormProps) {
       email: formData.email,
       message: formData.message,
       form_type: "Trip Enquiry",
-    });
+    }, "Trip page");
 
     if (ok) setFormData(emptyForm(defaultSubject));
   };

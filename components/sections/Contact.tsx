@@ -23,7 +23,7 @@ export function Contact() {
     const success = await submitForm({
       subject: `New enquiry: ${formData.interest || 'Not sure yet'}`,
       ...formData,
-    })
+    }, 'Home page')
     if (success) setFormData(emptyForm)
   }
 

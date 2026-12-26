@@ -8,12 +8,26 @@ interface FormData {
   [key: string]: string
 }
 
+// Which form it came from: shown in the sheet's "Enquiry" column
+type EnquirySource = 'Home page' | 'Contact page' | 'Trip page'
+
+// A tap-to-chat link for the sheet, left blank when the number is too unclear to trust
+function whatsappLink(phone: string) {
+  const typed = phone.replace(/[^\d+]/g, '')
+  const digits = /^(\+|00)/.test(typed) ? typed.replace(/^(\+|00)/, '')
+    : typed.startsWith('0') ? `61${typed.slice(1)}`
+    : /^4\d{8}$/.test(typed) ? `61${typed}`
+    : typed.startsWith('61') ? typed : ''
+  const number = digits.replace(/^610/, '61')
+  return /^\d{9,15}$/.test(number) ? `https://wa.me/${number}` : ''
+}
+
 interface UseContactFormReturn {
   isSubmitting: boolean
   isSuccess: boolean
   isError: boolean
   errorMessage: string
-  submitForm: (data: FormData) => Promise<boolean>
+  submitForm: (data: FormData, source: EnquirySource) => Promise<boolean>
   reset: () => void
 }
 
@@ -29,7 +43,7 @@ export function useContactForm(): UseContactFormReturn {
     setErrorMessage('')
   }
 
-  const submitForm = async (data: FormData): Promise<boolean> => {
+  const submitForm = async (data: FormData, source: EnquirySource): Promise<boolean> => {
     setIsSubmitting(true)
     setIsError(false)
     setIsSuccess(false)
@@ -62,6 +76,24 @@ export function useContactForm(): UseContactFormReturn {
       const result = await response.json()
 
       if (result.success) {
+        // And a row in the enquiries sheet, in the background; the email never depends on it.
+        fetch('/api/sheet', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ row: {
+            Enquiry: source,
+            Trip: data.trip || data.interest || '',
+            Name: data.name,
+            Mobile: data.phone,
+            WhatsApp: whatsappLink(data.phone || ''),
+            Email: data.email,
+            Travellers: data.travellers || '',
+            Dates: data.when || '',
+            'Their note': data.message || '',
+            Website: 'alharamaintravels.com.au'
+          } }),
+          keepalive: true
+        }).catch(() => {})
         setIsSuccess(true)
         return true
       } else {
