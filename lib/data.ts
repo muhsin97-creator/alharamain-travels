@@ -172,11 +172,11 @@ export const heroSlides = [
     meta: "10 days, dates and pricing being finalised",
   },
   {
-    title: "Ramadan Umrah 2027",
+    title: "Ramadan Umrah 2028",
     subtitle: "Ramadan special",
     description:
       "Break your fast facing the Kaaba and pray Taraweeh in the Haram. Places go first.",
-    link: "/umrah/ramadan-umrah-2027",
+    link: "/umrah/ramadan-umrah-2028",
     image: "/gallery/clock-tower-dawn.jpg",
     meta: "Dates and pricing being finalised",
   },
@@ -633,8 +633,8 @@ Register your interest today and our team will be in touch with dates, pricing a
     image: "/trips/btb-clock-tower-day.jpg",
   },
   {
-    slug: "ramadan-umrah-2027",
-    name: "Ramadan Umrah 2027",
+    slug: "ramadan-umrah-2028",
+    name: "Ramadan Umrah 2028",
     subtitle: "Ramadan Special",
     price: "Register Your Interest",
     priceNum: 0,
@@ -642,10 +642,10 @@ Register your interest today and our team will be in touch with dates, pricing a
     capacity: "45 People",
     duration: "14 Days 13 Nights",
     description:
-      "Experience Ramadan 2027 in the holiest places on Earth. Join pilgrims from all over Australia for a guided Umrah during the blessed month, breaking your fast at the Haram and praying Taraweeh in Masjid al-Haram.",
+      "Experience Ramadan 2028 in the holiest places on Earth. Join pilgrims from all over Australia for a guided Umrah during the blessed month, breaking your fast at the Haram and praying Taraweeh in Masjid al-Haram.",
     longDescription: `Experience the blessed month of Ramadan in the holiest places on Earth!
 
-Following our unforgettable Ramadan 2026 journey, Ramadan Umrah 2027 brings together pilgrims from all over Australia for a spiritual, physical, and emotional journey like no other during the most sacred time of the year.
+Following our unforgettable Ramadan 2026 journey, Ramadan Umrah 2028 brings together pilgrims from all over Australia for a spiritual, physical, and emotional journey like no other during the most sacred time of the year.
 
 Imagine breaking your fast at the Haram, praying Taraweeh in Masjid al-Haram, and spending your nights in worship surrounded by millions of believers. This is a once-in-a-lifetime opportunity to experience Ramadan as it was meant to be experienced.
 
@@ -682,7 +682,7 @@ Places for Ramadan fill faster than any other trip of the year. Register your in
       },
       {
         question: "Which part of Ramadan does the trip cover?",
-        answer: "The trip is planned around the second half of Ramadan 1448 (early 2027), including the last ten nights, in sha Allah. Exact dates are being finalised and Islamic dates depend on the moon sighting.",
+        answer: "The trip is planned around the second half of Ramadan 1449 (early 2028), including the last ten nights, in sha Allah. Exact dates are being finalised and Islamic dates depend on the moon sighting.",
       },
       {
         question: "Are meals included?",
@@ -755,7 +755,7 @@ export const footerLinks = {
   ],
   trips: [
     { href: "/umrah/yeah-the-boys-v", label: "Yeah The Boys V" },
-    { href: "/umrah/ramadan-umrah-2027", label: "Ramadan Umrah 2027" },
+    { href: "/umrah/ramadan-umrah-2028", label: "Ramadan Umrah 2028" },
     { href: "/umrah/bridge-to-blessings-3", label: "Bridge to Blessings 3" },
     { href: "/services/umrah#companion", label: "Umrah Companion" },
   ],
@@ -792,7 +792,7 @@ export const tripPhotos: Record<string, { src: string; alt: string }[]> = {
     { src: "/trips/btb-haram-dusk.jpg", alt: "The minarets of Masjid al-Haram at dusk" },
     { src: "/trips/btb-nabawi-ceiling.jpg", alt: "The golden ceilings of Masjid an-Nabawi" },
   ],
-  "ramadan-umrah-2027": [
+  "ramadan-umrah-2028": [
     { src: "/trips/ytb-kaaba-pilgrims.jpg", alt: "Our pilgrims before the Kaaba, Masjid al-Haram" },
     { src: "/trips/btb-clock-tower-day.jpg", alt: "The Abraj Al-Bait Clock Tower above Masjid al-Haram" },
     { src: "/trips/ytb-green-dome.jpg", alt: "The Green Dome, Masjid an-Nabawi" },

@@ -40,7 +40,7 @@ export const metadata: Metadata = {
   keywords: [
     "Umrah packages Australia",
     "Umrah trips Australia",
-    "Ramadan Umrah 2027",
+    "Ramadan Umrah 2028",
     "guided Umrah tour",
     "Umrah from Sydney",
     "Umrah from Melbourne",

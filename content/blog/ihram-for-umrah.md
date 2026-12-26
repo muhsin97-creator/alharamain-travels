@@ -133,6 +133,6 @@ Our [Umrah checklist](/blog/prepare-yourself-for-umrah) covers documents, health
 
 On an Al-Haramain Travels trip, the Shaykh or Ustadh leading the group teaches the steps of Umrah before departure and again before the miqat, then performs the first Umrah with the group.
 
-You can see how our [guided Umrah trips](/services/umrah) run. Dates and pricing for [Ramadan Umrah 2027](/umrah/ramadan-umrah-2027) are still being finalised. Your Umrah permit is booked separately, and our [Nusuk app guide](/blog/nusuk-app) explains how.
+You can see how our [guided Umrah trips](/services/umrah) run. Dates and pricing for [Ramadan Umrah 2028](/umrah/ramadan-umrah-2028) are still being finalised. Your Umrah permit is booked separately, and our [Nusuk app guide](/blog/nusuk-app) explains how.
 
 If you have a question about ihram, or want to talk through what the current travel advice means for a trip you are considering, [contact our team](/contact) or call +61 422 037 453.

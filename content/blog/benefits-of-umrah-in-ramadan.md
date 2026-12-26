@@ -2,7 +2,7 @@
 title: "Umrah in Ramadan: Its Virtues, Its Reward and What to Expect"
 excerpt: "The Prophet (peace be upon him) said Umrah in Ramadan is equal to Hajj in reward. Here are the virtues with their sources, and what the month is like for a pilgrim."
 date: 2024-11-20
-updated: 2026-11-25
+updated: 2026-12-27
 author: "Al-Haramain Travels Team"
 category: "Ramadan"
 image: "/gallery/clock-tower-dawn.jpg"
@@ -14,8 +14,8 @@ faq:
     a: "The Prophet (peace be upon him) said that Umrah in Ramadan is equal to Hajj, and in another narration, to Hajj with him (Sahih al-Bukhari 1782 and 1863). The translators add the words in reward. Scholars explain that it matches Hajj in reward and does not remove the duty of Hajj from someone who is able to go."
   - q: "Do I have to fast while performing Umrah in Ramadan?"
     a: "Most pilgrims fast as normal and plan the Umrah for the night, after iftar or after Taraweeh, when it is cooler and they have eaten. Whether a traveller may break the fast, and how to make it up, is a question of Islamic law. Ask the Shaykh leading your group before you travel."
-  - q: "When is Ramadan 2027?"
-    a: "By astronomical calculation Ramadan 1448 is expected to begin on or about Monday 8 February 2027 and end on or about 9 March 2027. The exact days depend on the sighting of the moon and can differ by a day between countries, so treat every date as provisional until it is announced."
+  - q: "When is Ramadan 2028?"
+    a: "By astronomical calculation Ramadan 1449 is expected to begin on or about Friday 28 January 2028 and end on or about 25 February 2028. The exact days depend on the sighting of the moon and can differ by a day between countries, so treat every date as provisional until it is announced."
   - q: "Do I need a permit for Umrah in Ramadan?"
     a: "Yes. The Saudi Ministry of Hajj and Umrah says a permit to perform Umrah is booked through the Nusuk or Tawakkalna app, that only one permit can be active at a time, and that a new one can be booked once it expires. Its guidance makes no exception for Ramadan. You also need a valid Saudi visa."
   - q: "Is it better to go for the first days of Ramadan or the last ten nights?"
@@ -58,7 +58,7 @@ The rites do not change. You enter ihram at the miqat, make tawaf, perform Sa'i 
 | Daily rhythm | Rest by day, worship through the night, Taraweeh every evening | Days and nights as normal |
 | Crowds | The busiest time of the Umrah year, most of all the last ten nights | Quieter outside school holidays |
 | Cost | Usually the dearest time of year for flights and hotels | Lower outside peak dates |
-| Australian school calendar | Ramadan 2027 falls inside Term 1 | Groups often travel in the school holidays |
+| Australian school calendar | Ramadan 2028 falls inside Term 1 | Groups often travel in the school holidays |
 
 ## What is Umrah in Ramadan like day to day?
 
@@ -86,13 +86,13 @@ The hadith about the reward covers the whole month. Which part you travel in is 
 
 If you care for a parent or bring young children, be honest about what the last ten nights involve: dense crowds, long walks and very little sleep.
 
-## When is Ramadan 2027 and what does it mean for Australians?
+## When is Ramadan 2028 and what does it mean for Australians?
 
-By astronomical calculation, Ramadan 1448 is expected to begin on or about Monday 8 February 2027 and end on or about 9 March 2027. The dates depend on the sighting of the moon and are only final when announced.
+By astronomical calculation, Ramadan 1449 is expected to begin on or about Friday 28 January 2028 and end on or about 25 February 2028. The dates depend on the sighting of the moon and are only final when announced.
 
-For Australian families that places the whole month inside Term 1. In New South Wales Term 1 runs from 3 February to 9 April 2027, and in Victoria from 27 January to 25 March 2027, so a Ramadan trip with school-age children means time out of class and a conversation with the school. February is also in the cooler part of the Saudi year, which makes fasting days easier than a summer Ramadan would be.
+For Australian families that places almost the whole month inside Term 1. In New South Wales (eastern division) Term 1 runs from 31 January to 7 April 2028, and in Victoria from 27 January to 31 March 2028, with students in government schools starting on 28 January, so a Ramadan trip with school-age children means time out of class and a conversation with the school. Late January and February are also in the cooler part of the Saudi year, which makes fasting days easier than a summer Ramadan would be.
 
-Our [Ramadan Umrah 2027](/umrah/ramadan-umrah-2027) group is planned as a 14 day trip, staying at Four Points by Sheraton in Makkah and Deyar Al Eiman in Madinah, with daily suhoor, the Haramain train and a land-only option for pilgrims who arrange their own flights. Dates and pricing are still being finalised. Given the travel advice above, read Smartraveller and speak to your insurer before you commit to anything.
+Our [Ramadan Umrah 2028](/umrah/ramadan-umrah-2028) group is planned as a 14 day trip, staying at Four Points by Sheraton in Makkah and Deyar Al Eiman in Madinah, with daily suhoor, the Haramain train and a land-only option for pilgrims who arrange their own flights. Dates and pricing are still being finalised. Given the travel advice above, read Smartraveller and speak to your insurer before you commit to anything.
 
 ## How do you prepare for Umrah in Ramadan?
 

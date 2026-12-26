@@ -27,7 +27,7 @@ export function UmrahTrips() {
               <Reveal key={trip.slug} delay={i * 0.08} className="flex">
                 <TripCard
                   trip={trip}
-                  featured={trip.slug === "ramadan-umrah-2027"}
+                  featured={trip.slug === "ramadan-umrah-2028"}
                   className="w-full"
                 />
               </Reveal>

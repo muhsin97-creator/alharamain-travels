@@ -32,7 +32,7 @@ Standard Markdown (GitHub flavoured). Start the body at `##` (the page already r
 
 - Australian English (organise, travelling, enquiry).
 - No em-dashes or en-dashes; use a comma, full stop or hyphen.
-- Target the reader's search intent in the title and first paragraph ("Umrah packages from Australia", "Umrah visa for Australians", "Ramadan Umrah 2027").
+- Target the reader's search intent in the title and first paragraph ("Umrah packages from Australia", "Umrah visa for Australians", "Ramadan Umrah 2028").
 - End with a short, natural call to action pointing to `/contact` or `/services/umrah`.
 
 ## Before publishing

@@ -128,6 +128,6 @@ Yes. A group operator arranges your visa and your trip, but the Ministry says pe
 
 Al-Haramain Travels includes Umrah visa processing in every group package, and our team confirms your visa before you fly. Once the visa number is issued you can register in Nusuk, and we would sooner you did that at home than in a hotel lobby in Madinah. Our [Umrah visa guide for Australians](/blog/umrah-visa-for-australians) explains the visa routes, and the [Umrah checklist](/blog/prepare-yourself-for-umrah) covers the rest of the preparation.
 
-Dates and pricing for our next groups, including [Ramadan Umrah 2027](/umrah/ramadan-umrah-2027), are being finalised. You can see every current group on our [Umrah trips page](/services/umrah).
+Dates and pricing for our next groups, including [Ramadan Umrah 2028](/umrah/ramadan-umrah-2028), are being finalised. You can see every current group on our [Umrah trips page](/services/umrah).
 
 If you are stuck on a Nusuk screen, or want to talk through what the current travel advice means for a trip you are considering, [contact our team](/contact) or call +61 422 037 453.

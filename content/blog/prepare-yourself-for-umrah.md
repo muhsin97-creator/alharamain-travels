@@ -122,6 +122,6 @@ If you are thinking about the fasting month, our article on [Umrah in Ramadan](/
 
 Al-Haramain Travels packages include flights, Umrah visa processing with the mandatory health insurance attached to the visa, hotels near the Haram, ground transport, ziyarah and 24/7 group support, and every group is led by a Shaykh or Ustadh. That removes several lines from your checklist. The vaccine, your medication paperwork and travel insurance stay with you.
 
-You can see our current groups on the [Umrah trips page](/services/umrah), including [Ramadan Umrah 2027](/umrah/ramadan-umrah-2027), which has dates and pricing still being finalised.
+You can see our current groups on the [Umrah trips page](/services/umrah), including [Ramadan Umrah 2028](/umrah/ramadan-umrah-2028), which has dates and pricing still being finalised.
 
 If you would like to talk through your own checklist, or what the current travel advice means for a trip you are considering, [contact our team](/contact) or visit our Preston or Lakemba office.
