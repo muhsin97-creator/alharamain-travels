@@ -301,7 +301,6 @@ Whether you're travelling solo or with your mates, this is your chance to surrou
     excluded: [
       "Airport Transfer",
       "BBQ Night",
-      "Guide",
       "Travel insurance upgrades",
       "Optional activities not listed in the official itinerary",
       "Personal expenses (shopping, souvenirs, snacks)",
@@ -471,7 +470,6 @@ Dates and pricing are being finalised. Register your interest and our team will 
     excluded: [
       "Airport Transfer",
       "BBQ Night",
-      "Guide",
       "Travel insurance upgrades",
       "Optional activities not listed in the official itinerary",
       "Personal expenses (shopping, souvenirs, snacks)",

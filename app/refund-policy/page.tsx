@@ -34,10 +34,6 @@ export default function RefundPolicyPage() {
       <div className="container-x">
         <Reveal>
           <article className="prose-ah mx-auto max-w-3xl py-16">
-            <p className="italic text-muted-foreground">
-              This policy is a draft prepared for Al-Haramain Travels and should be reviewed by a
-              qualified adviser before publication.
-            </p>
             <p>
               <strong>Last updated: 2 November 2026</strong>
             </p>

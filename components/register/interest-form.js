@@ -485,14 +485,21 @@ export function mountInterestForm(root, config) {
         fix.addEventListener('click', () => { const input = email.querySelector('input'); state.email = input.value = fix.dataset.to; input.removeAttribute('aria-invalid'); save(); glide(() => { fix.hidden = true; }); });
         email.querySelector('input').addEventListener('input', () => { clearTimeout(typing); typing = setTimeout(() => { if (email.isConnected && !sent && !sending) offerMail(); }, 550); });
         email.append(fix);
+        // UK rules: anyone added to the mailing list must be able to say no at the moment they give their details.
+        const optOut = config.optOut && h('label', { class: 'ahf-opt' }, h('input', { type: 'checkbox', name: 'noUpdates' }), h('span', {}, 'Please don’t send me Umrah updates by email'));
+        if (optOut) {
+          const box = optOut.querySelector('input');
+          box.checked = !!state.noUpdates;
+          box.addEventListener('change', () => { state.noUpdates = box.checked; save(); });
+        }
         return [
           ...heading('Last one. Where should we reach you?'),
           h('div', { class: 'ahf-fields' },
             field('Full name', 'name', { type: 'text', autocomplete: 'name', maxlength: '100', autocapitalize: 'words', enterkeyhint: 'next' }),
             field('Mobile', 'phone', { type: 'tel', autocomplete: 'tel', inputmode: 'tel', maxlength: '24', placeholder: config.phoneExample, enterkeyhint: 'next' }),
-            email, note, add, trap),
+            email, note, add, optOut, trap),
           error(), submit(isCustom() ? 'Send my request' : 'Register my interest'),
-          h('p', { class: 'ahf-fine' }, 'We will contact you about your enquiry and send you our Umrah updates. Unsubscribe any time.', config.privacy && ' ', config.privacy && h('a', { href: config.privacy, target: '_blank', rel: 'noopener' }, 'Privacy policy')),
+          h('p', { class: 'ahf-fine' }, config.optOut ? 'We will contact you about your enquiry. Unless you tick the box, we will also send you our Umrah updates. Unsubscribe any time.' : 'We will contact you about your enquiry and send you our Umrah updates. Unsubscribe any time.', config.privacy && ' ', config.privacy && h('a', { href: config.privacy, target: '_blank', rel: 'noopener' }, 'Privacy policy')),
         ];
       },
       check: () => {
@@ -626,6 +633,7 @@ export function mountInterestForm(root, config) {
     const name = state.name.trim();
     const email = state.email.trim();
     const phone = toE164(state.phone, config.dial);
+    const noUpdates = !!(config.optOut && state.noUpdates);
     const heads = isCustom() ? state.adults + state.children + state.infants : state.people;
     say('');
     sending = true;
@@ -649,20 +657,21 @@ export function mountInterestForm(root, config) {
           'Reply on WhatsApp': `https://wa.me/${phone.slice(1)}`,
           ...Object.fromEntries(answers()),
           ...(state.note.trim() ? { Note: state.note.trim() } : {}),
+          ...(noUpdates ? { 'Email updates': 'No thanks' } : {}),
           Website: config.site,
         }),
       });
       const json = await res.json();
       if (!json.success) throw new Error(json.message || 'not accepted');
-      // The enquiry is safely in the inbox. Add the person to the Brevo list in the background.
-      fetch(config.subscribe, { method: 'POST', headers: { 'Content-Type': 'application/json' }, keepalive: true, body: JSON.stringify({ email, name, phone, type: 'interest' }) }).catch(() => {});
+      // The enquiry is safely in the inbox. Add the person to the Brevo list in the background, unless they said no.
+      if (!noUpdates) fetch(config.subscribe, { method: 'POST', headers: { 'Content-Type': 'application/json' }, keepalive: true, body: JSON.stringify({ email, name, phone, type: 'interest' }) }).catch(() => {});
       // And a row in the enquiries sheet.
       const a = Object.fromEntries(answers());
       fetch(config.sheet, { method: 'POST', headers: { 'Content-Type': 'application/json' }, keepalive: true, body: JSON.stringify({ botcheck: trap && trap.checked ? 'true' : '', row: {
         Enquiry: isCustom() ? 'Custom package' : state.trip === 'next' ? 'Next trip list' : 'Group trip',
         Trip: a.Trip, Name: name, Mobile: phone, WhatsApp: `https://wa.me/${phone.slice(1)}`, Email: email, Travellers: a.Travellers, "Children's ages": a['Children’s ages'],
         City: state.city.trim(), Dates: a.Dates, 'Length of stay': a['Length of stay'], Package: a.Package || a['Package level'],
-        Flights: a.Flights || (state.pkg === 'Full package' ? 'Including flights' : 'Without flights'), 'Their note': state.note.trim(), Website: config.site,
+        Flights: a.Flights || (state.pkg === 'Full package' ? 'Including flights' : 'Without flights'), 'Their note': [state.note.trim(), noUpdates && '(No email updates, please)'].filter(Boolean).join(' '), Website: config.site,
       } }) }).catch(() => {});
       sent = true;
       sending = false;
