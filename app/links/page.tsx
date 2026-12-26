@@ -1,6 +1,6 @@
 import type { Metadata } from 'next'
 import Image from 'next/image'
-import { ArrowUpRight, CalendarDays, Globe, BookOpen, MapPin, Plane, Instagram, Youtube, Facebook } from 'lucide-react'
+import { ArrowUpRight, CalendarDays, Globe, BookOpen, MapPin, Plane, Instagram, Youtube, Facebook, HandHeart } from 'lucide-react'
 import { GlossTile } from '@/components/links/GlossTile'
 import { NewsletterTile } from '@/components/links/NewsletterTile'
 import { contactInfo, umrahTrips } from '@/lib/data'
@@ -33,7 +33,9 @@ function WhatsAppIcon() {
 
 export default function LinksPage() {
     const upcoming = umrahTrips.filter((t) => !t.expired).length
-    const waBadal = `${contactInfo.socials.whatsapp}?text=${encodeURIComponent('Assalamu alaikum, I would like to ask about Umrah Badal or a custom package.')}`
+    const waCustom = `${contactInfo.socials.whatsapp}?text=${encodeURIComponent('Assalamu alaikum, I would like to ask about a custom Umrah package.')}`
+    // Umrah Badal enquiries go to the team in Makkah
+    const waBadal = `https://wa.me/966572375398?text=${encodeURIComponent('Assalamu alaikum, I would like to book an Umrah Badal.')}`
 
     return (
         <main className={s.page}>
@@ -93,14 +95,21 @@ export default function LinksPage() {
                         <span className={s.content}><Facebook /></span>
                     </GlossTile>
 
-                    <GlossTile href={waBadal} className={`${s.span4} ${s.ivory}`} delay={330}>
+                    <GlossTile href={waCustom} className={`${s.span2} ${s.ivory}`} delay={330}>
                         <ArrowUpRight className={s.arrow} size={18} />
-                        <div className={s.content} style={{ display: 'flex', gap: 14, alignItems: 'center' }}>
-                            <span className={s.iconChip}><Plane size={20} /></span>
-                            <div>
-                                <div className={s.title}>Umrah Badal and custom packages</div>
-                                <div className={s.sub}>Travelling on your own dates, or performing Umrah for a loved one? Message us.</div>
-                            </div>
+                        <span className={`${s.iconChip} ${s.content}`}><Plane size={20} /></span>
+                        <div className={s.content}>
+                            <div className={s.title}>Custom packages</div>
+                            <div className={s.sub}>Your own dates and pace</div>
+                        </div>
+                    </GlossTile>
+
+                    <GlossTile href={waBadal} className={`${s.span2} ${s.ivory}`} delay={345}>
+                        <ArrowUpRight className={s.arrow} size={18} />
+                        <span className={`${s.iconChip} ${s.content}`}><HandHeart size={20} /></span>
+                        <div className={s.content}>
+                            <div className={s.title}>Umrah Badal</div>
+                            <div className={s.sub}>For a loved one who has passed</div>
                         </div>
                     </GlossTile>
 
