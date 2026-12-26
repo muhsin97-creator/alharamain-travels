@@ -8,7 +8,7 @@ import { SectionHeading } from '@/components/SectionHeading'
 import { Footer } from '@/components/sections/Footer'
 import { Button } from '@/components/ui/button'
 import { photoCredits } from '@/lib/photo-credits'
-import { cities, isCity, placeHref, placesIn } from '@/lib/places'
+import { cities, isCity, placeHref, placeLanguages, placesIn } from '@/lib/places'
 import { SITE_URL } from '@/lib/site'
 
 interface PageProps {
@@ -34,7 +34,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   return {
     title,
     description: about[city],
-    alternates: { canonical: `/discover/${city}` },
+    alternates: { canonical: `/discover/${city}`, languages: placeLanguages(`/discover/${city}`) },
     openGraph: { title, description: about[city], url: `/discover/${city}`, images: [`/discover/og/${cover[city]}.jpg`], type: 'website' },
   }
 }

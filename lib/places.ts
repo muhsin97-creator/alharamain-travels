@@ -84,6 +84,11 @@ export const places: Place[] = [
 
 export const placeImage = (p: Place) => p.image ?? `/discover/${p.slug}.webp`
 export const placeHref = (p: Pick<Place, 'city' | 'slug'>) => `/discover/${p.city}/${p.slug}`
+/** The same page on the Australian and UK sites, so search engines show each country its own. */
+export const placeLanguages = (path: string) => {
+  const uk = `https://alharamaintravels.uk${path}/`
+  return { 'en-AU': path, 'en-GB': uk, 'x-default': uk }
+}
 export const placesIn = (city: City, kind?: PlaceKind) => places.filter((p) => p.city === city && (!kind || p.kind === kind))
 export const findPlace = (city: string, slug: string) => places.find((p) => p.city === city && p.slug === slug)
 export const isCity = (v: string): v is City => v === 'makkah' || v === 'madinah'

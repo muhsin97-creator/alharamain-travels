@@ -8,7 +8,7 @@ import { PlaceTile } from '@/components/discover/PlaceTile'
 import { SectionHeading } from '@/components/SectionHeading'
 import { Footer } from '@/components/sections/Footer'
 import { Button } from '@/components/ui/button'
-import { cities, findPlace, placeHref, placeImage, places, placesIn } from '@/lib/places'
+import { cities, findPlace, placeHref, placeImage, placeLanguages, places, placesIn } from '@/lib/places'
 import { stories } from '@/lib/place-stories'
 import { SITE_URL } from '@/lib/site'
 
@@ -43,7 +43,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   return {
     title,
     description,
-    alternates: { canonical: placeHref(place) },
+    alternates: { canonical: placeHref(place), languages: placeLanguages(placeHref(place)) },
     openGraph: { title, description, url: placeHref(place), images: [`/discover/og/${slug}.jpg`], type: 'article' },
   }
 }

@@ -50,7 +50,7 @@ Hanken Grotesk for everything (`--font-hanken`), weight 600 for headings, 400 fo
 
 ## Places in Makkah and Madinah
 
-Tiles are in `lib/places.ts`, the full text in `lib/place-stories.ts`, credits in `lib/photo-credits.ts`, share images in `public/discover/og/<slug>.jpg`. Adding a place there adds its tile, page, sitemap entry and llms.txt line. Rules: only places from the seerah, and Islamic museums. Every religious statement carries its source (Qur'an, Bukhari, Muslim, or a narration graded sahih). If a site is known only from the books of seerah or local tradition, say so in `known`. Never suggest a visit is part of Umrah when it is not. Keep the tile spans adding up to full rows of four and of two.
+Tiles are in `lib/places.ts`, the full text in `lib/place-stories.ts`, credits in `lib/photo-credits.ts`, share images in `public/discover/og/<slug>.jpg`. Adding a place there adds its tile, page, sitemap entry and llms.txt line. Rules: only places from the seerah, and Islamic museums. Every religious statement carries its source (Qur'an, Bukhari, Muslim, or a narration graded sahih). If a site is known only from the books of seerah or local tradition, say so in `known`. Never suggest a visit is part of Umrah when it is not. Keep the tile spans adding up to full rows of four and of two. The UK site shows the same places: after any change, run `node build-uk.mjs` in Downloads\Coding Project\aht-discover and push the UK repo.
 
 ## Blog
 
