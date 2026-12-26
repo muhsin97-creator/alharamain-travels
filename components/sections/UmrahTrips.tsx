@@ -5,49 +5,46 @@ import { SectionHeading } from "@/components/SectionHeading";
 import { Reveal } from "@/components/ui/reveal";
 import { umrahTrips } from "@/lib/data";
 
-// UK packages section: centred heading, white package cards, note, view-all.
+// Upcoming trips stand side by side as an arcade; on phones you swipe along it.
 export function UmrahTrips() {
   const available = umrahTrips.filter((trip) => !trip.expired);
 
   return (
-    <section id="umrah" className="bg-background py-24 md:py-[96px]">
+    <section id="umrah" className="bg-background pb-24 md:pb-32">
       <div className="container-x">
         <Reveal>
           <SectionHeading
-            align="center"
-            eyebrow="Upcoming Umrah trips"
             title="Choose the journey that fits you"
-            intro="Every trip is fully managed by our team: flights, visas, hotels near the Haram and experienced Shaykhs on the ground. Secure your place early; our groups fill quickly."
+            intro="Flights, visas, hotels near the Haram and experienced Shaykhs, all looked after."
           />
         </Reveal>
 
         {available.length > 0 ? (
-          <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+          <div className="no-scrollbar -mx-6 flex snap-x snap-mandatory gap-4 overflow-x-auto scroll-px-6 px-6 pb-5 md:mx-0 md:pb-0 md:grid md:grid-cols-3 md:gap-5 md:overflow-visible md:px-0">
             {available.map((trip, i) => (
-              <Reveal key={trip.slug} delay={i * 0.08} className="flex">
-                <TripCard
-                  trip={trip}
-                  featured={trip.slug === "ramadan-umrah-2028"}
-                  className="w-full"
-                />
+              <Reveal key={trip.slug} delay={i * 0.1} y={44} className="w-[76vw] max-w-[330px] shrink-0 snap-start md:w-auto md:max-w-none">
+                <TripCard trip={trip} />
               </Reveal>
             ))}
           </div>
         ) : (
-          <div className="rounded-2xl border border-border bg-card p-10 text-center">
-            <p className="text-lg text-muted-foreground">
-              New dates are being finalised. Enquire and we will let you know first.
-            </p>
-          </div>
+          <p className="text-lg text-muted-foreground">
+            New dates are being finalised. Enquire and we will let you know first.
+          </p>
         )}
 
-        <Reveal delay={0.2} className="mt-7 text-center">
-          <p className="text-[0.86rem] text-muted-foreground">
+        <Reveal delay={0.15} className="mt-9 flex flex-col items-start md:mt-14 gap-5 md:flex-row md:items-center md:justify-between">
+          <p className="max-w-[46ch] text-muted-foreground">
             Dates and pricing are being finalised. Register your interest and we will send them to you first.
           </p>
-          <Button asChild variant="ghost" className="mt-6">
-            <Link href="/services/umrah">View all trips</Link>
-          </Button>
+          <div className="flex flex-wrap gap-3">
+            <Button asChild>
+              <Link href="/register">Register your interest</Link>
+            </Button>
+            <Button asChild variant="ghost">
+              <Link href="/services/umrah">View all trips</Link>
+            </Button>
+          </div>
         </Reveal>
       </div>
     </section>

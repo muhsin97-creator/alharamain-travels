@@ -59,7 +59,6 @@ export default function LinksPage() {
                         <div className={s.photoShade} />
                         <ArrowUpRight className={s.arrow} size={20} />
                         <div className={s.content}>
-                            <div className={s.eyebrow}>Next trips</div>
                             <div className={`${s.title} ${s.titleLg}`}>Register your interest</div>
                             <div className={s.sub}>Dates and pricing are being finalised. Register and you hear first.</div>
                         </div>

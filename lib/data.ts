@@ -164,7 +164,7 @@ export const generalFaqs: FAQ[] = [
 export const heroSlides = [
   {
     title: "Yeah The Boys V",
-    subtitle: "Men's only",
+    subtitle: "Men only",
     description:
       "Our brotherhood trip. Flights, 5-star hotels by the Haram and a Shaykh with you every step.",
     link: "/umrah/yeah-the-boys-v",
@@ -254,7 +254,7 @@ export const umrahCompanionServices: UmrahCompanionService[] = [
   {
     icon: Map,
     title: "Guided Tours",
-    description: "Our knowledgeable companions offer guided tours of the holy sites in Mecca and Medina, providing you with historical and religious insights that enrich your spiritual experience.",
+    description: "Our knowledgeable companions offer guided tours of the holy sites in Makkah and Madinah, providing you with historical and religious insights that enrich your spiritual experience.",
   },
   {
     icon: Headphones,
@@ -273,7 +273,7 @@ export const umrahTrips: UmrahTrip[] = [
   {
     slug: "yeah-the-boys-iv",
     name: "Yeah The Boys IV Umrah Trip",
-    subtitle: "Men's Only",
+    subtitle: "Men Only",
     price: "From $5,699.00",
     priceNum: 5699,
     capacity: "45 People",
@@ -441,7 +441,7 @@ This is not just an Umrah, it's a complete, guided experience where you'll share
   {
     slug: "yeah-the-boys-v",
     name: "Yeah The Boys V",
-    subtitle: "Men's Only",
+    subtitle: "Men Only",
     price: "Register Your Interest",
     priceNum: 0,
     capacity: "45 People",
@@ -786,9 +786,8 @@ export const tripPhotos: Record<string, { src: string; alt: string }[]> = {
   ],
   "bridge-to-blessings-3": [
     { src: "/trips/btb-clock-tower-day.jpg", alt: "The Abraj Al-Bait Clock Tower above Masjid al-Haram" },
-    { src: "/trips/btb-quba-masjid.jpg", alt: "Masjid Quba, the first masjid in Islam" },
-    { src: "/trips/btb-uhud-ziyarah.jpg", alt: "Ziyarah at Mount Uhud, Madinah" },
-    { src: "/trips/btb-nabawi-gates.jpg", alt: "The gates of Masjid an-Nabawi" },
+    { src: "/trips/btb-uhud-ziyarah.jpg", alt: "Masjid Quba, the first masjid in Islam" },
+    { src: "/trips/btb-nabawi-gates.jpg", alt: "Pilgrims on the hill of the archers at Uhud, Madinah" },
     { src: "/trips/btb-haram-dusk.jpg", alt: "The minarets of Masjid al-Haram at dusk" },
     { src: "/trips/btb-nabawi-ceiling.jpg", alt: "The golden ceilings of Masjid an-Nabawi" },
   ],
@@ -800,9 +799,8 @@ export const tripPhotos: Record<string, { src: string; alt: string }[]> = {
   ],
   "bridge-to-blessings-2": [
     { src: "/trips/btb-clock-tower-day.jpg", alt: "The Abraj Al-Bait Clock Tower above Masjid al-Haram" },
-    { src: "/trips/btb-quba-masjid.jpg", alt: "Masjid Quba, the first masjid in Islam" },
-    { src: "/trips/btb-uhud-ziyarah.jpg", alt: "Ziyarah at Mount Uhud, Madinah" },
-    { src: "/trips/btb-nabawi-gates.jpg", alt: "The gates of Masjid an-Nabawi" },
+    { src: "/trips/btb-uhud-ziyarah.jpg", alt: "Masjid Quba, the first masjid in Islam" },
+    { src: "/trips/btb-nabawi-gates.jpg", alt: "Pilgrims on the hill of the archers at Uhud, Madinah" },
     { src: "/trips/btb-haram-dusk.jpg", alt: "The minarets of Masjid al-Haram at dusk" },
     { src: "/trips/btb-nabawi-ceiling.jpg", alt: "The golden ceilings of Masjid an-Nabawi" },
   ],
@@ -810,7 +808,7 @@ export const tripPhotos: Record<string, { src: string; alt: string }[]> = {
     { src: "/trips/ytb-kaaba-pilgrims.jpg", alt: "Our pilgrims before the Kaaba, Masjid al-Haram" },
     { src: "/trips/btb-haram-dusk.jpg", alt: "The minarets of Masjid al-Haram at dusk" },
     { src: "/trips/ytb-nabawi-umbrellas.jpg", alt: "Beneath the canopies of Masjid an-Nabawi" },
-    { src: "/trips/btb-quba-masjid.jpg", alt: "Masjid Quba, the first masjid in Islam" },
+    { src: "/trips/btb-quba-masjid.jpg", alt: "Looking up at the Abraj Al-Bait Clock Tower, Makkah" },
   ],
   "ramadan-umrah-2026": [
     { src: "/trips/ytb-kaaba-pilgrims.jpg", alt: "Our pilgrims before the Kaaba, Masjid al-Haram" },

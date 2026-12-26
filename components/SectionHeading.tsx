@@ -2,51 +2,29 @@ import { cn } from "@/lib/utils";
 
 interface SectionHeadingProps {
   title: React.ReactNode;
+  /** Finishes the sentence in grey, at the same size. Keep it under about 14 words. */
   intro?: string;
-  eyebrow?: string;
-  align?: "left" | "center";
-  /** Set to false when the section heading sits on a charcoal band. */
+  as?: "h2" | "h3";
+  /** True on photographs and dark bands. */
   light?: boolean;
   className?: string;
 }
 
-// UK .section-head: eyebrow, Poppins 700 h2, muted intro, 56px gap below
-export function SectionHeading({
-  title,
-  intro,
-  eyebrow,
-  align = "left",
-  light = false,
-  className,
-}: SectionHeadingProps) {
+// Opens a section with one large sentence: the heading in black, the rest in grey.
+// Never add a small label above it (see DESIGN.md).
+export function SectionHeading({ title, intro, as: Tag = "h2", light = false, className }: SectionHeadingProps) {
+  const stop = typeof title === "string" && !/[.?!]$/.test(title) ? "." : "";
   return (
-    <div
-      className={cn(
-        "mb-14 max-w-[640px]",
-        align === "center" && "mx-auto text-center",
-        className
-      )}
-    >
-      {eyebrow && (
-        <p className={cn("eyebrow", light && "text-primary")}>{eyebrow}</p>
-      )}
-      <h2
-        className={cn(
-          "mt-3.5 font-display text-[clamp(1.9rem,3.6vw,2.8rem)] font-bold leading-[1.12]",
-          light ? "text-white" : "text-ink"
-        )}
-      >
+    <div className={cn("statement mb-12 max-w-[21em] md:mb-16", light ? "text-white" : "text-ink", className)}>
+      <Tag>
         {title}
-      </h2>
+        {stop}
+      </Tag>
       {intro && (
-        <p
-          className={cn(
-            "mt-4 text-[1.06rem] leading-relaxed",
-            light ? "text-white/85" : "text-muted-foreground"
-          )}
-        >
-          {intro}
-        </p>
+        <>
+          {" "}
+          <p className={light ? "text-white/65" : "text-soft"}>{intro}</p>
+        </>
       )}
     </div>
   );

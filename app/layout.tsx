@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Montserrat, Poppins } from "next/font/google";
+import { Hanken_Grotesk } from "next/font/google";
 import "./globals.css";
 import { ScrollProgress } from "@/components/ui/motion-extras";
 import { NewsletterPopup } from "@/components/NewsletterPopup";
@@ -7,17 +7,10 @@ import { GlassPointer } from "@/components/ui/glass-pointer";
 import { SITE_URL } from "@/lib/site";
 import { contactInfo } from "@/lib/data";
 
-const montserrat = Montserrat({
-  variable: "--font-montserrat",
+// One variable font file for the whole site
+const hanken = Hanken_Grotesk({
+  variable: "--font-hanken",
   subsets: ["latin"],
-  weight: ["400", "500", "600"],
-  display: "swap",
-});
-
-const poppins = Poppins({
-  variable: "--font-poppins",
-  subsets: ["latin"],
-  weight: ["500", "600", "700"],
   display: "swap",
 });
 
@@ -144,7 +137,7 @@ export default function RootLayout({
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
       </head>
-      <body className={`${montserrat.variable} ${poppins.variable} antialiased`}>
+      <body className={`${hanken.variable} antialiased`}>
         <ScrollProgress />
         {children}
         <NewsletterPopup />

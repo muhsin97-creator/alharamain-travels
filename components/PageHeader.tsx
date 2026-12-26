@@ -11,7 +11,6 @@ interface Crumb {
 interface PageHeaderProps {
   title: React.ReactNode;
   description?: string;
-  eyebrow?: string;
   /** Background photograph (real trip/gallery photo). */
   image?: string;
   imageAlt?: string;
@@ -21,11 +20,10 @@ interface PageHeaderProps {
   compact?: boolean;
 }
 
-// Inner-page hero in the UK hero style: full-bleed photo, dark scrim, white copy.
+// Inner-page hero: full-width photograph with the title set low and large.
 export function PageHeader({
   title,
   description,
-  eyebrow,
   image = "/gallery/haram-colonnade.jpg",
   imageAlt = "",
   breadcrumbs,
@@ -46,7 +44,7 @@ export function PageHeader({
         <div className="scrim-hero absolute inset-0" />
       </ParallaxLayer>
 
-      <div className={`container-x ${compact ? "pb-16 pt-36 md:pb-20 md:pt-44" : "pb-20 pt-40 md:pb-28 md:pt-52"}`}>
+      <div className={`container-x ${compact ? "pb-12 pt-44 md:pb-16 md:pt-56" : "pb-14 pt-52 md:pb-20 md:pt-[19rem]"}`}>
         {breadcrumbs && breadcrumbs.length > 0 && (
           <nav aria-label="Breadcrumb" className="mb-6">
             <ol className="flex flex-wrap items-center gap-1.5 text-sm text-white/70">
@@ -69,12 +67,11 @@ export function PageHeader({
           </nav>
         )}
 
-        {eyebrow && <p className="eyebrow text-primary">{eyebrow}</p>}
-        <h1 className="mt-4 max-w-[720px] font-display text-4xl font-extrabold leading-[1.1] text-white [text-shadow:0_2px_30px_rgba(0,0,0,0.25)] md:text-5xl lg:text-6xl">
+        <h1 className="max-w-[14em] text-[clamp(2.5rem,6vw,4.6rem)] font-semibold leading-[1.02] tracking-[-0.042em] text-white">
           {title}
         </h1>
         {description && (
-          <p className="mt-6 max-w-[600px] text-lg leading-relaxed text-white/95 md:text-xl">
+          <p className="mt-6 max-w-[52ch] text-[1.08rem] leading-relaxed text-white/85 md:text-[1.2rem]">
             {description}
           </p>
         )}

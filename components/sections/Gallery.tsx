@@ -5,19 +5,16 @@ import { ScrollStrip } from "@/components/ui/scroll-strip";
 import { galleryImages } from "@/lib/data";
 import { cn } from "@/lib/utils";
 
-// Alternate tile shapes so the strip has rhythm instead of a row of identical rectangles
-const shapes = ["aspect-[3/4]", "aspect-[4/3]", "aspect-square", "aspect-[4/5]"];
+// Archways and windows alternate along the strip
+const shapes = ["arch aspect-[3/4]", "rounded-2xl aspect-[4/3]", "arch aspect-[3/4]", "rounded-2xl aspect-square"];
 
 export function Gallery() {
   return (
-    <section className="bg-background py-24 md:py-[96px]">
+    <section className="bg-background py-24 md:py-32">
       <Reveal className="container-x">
         <SectionHeading
-          align="center"
-          eyebrow="Gallery"
           title="Glimpses of the Haramain"
-          intro="Makkah and Madinah in the quiet moments between prayers, photographed on our trips."
-          className="mb-10"
+          intro="Makkah and Madinah in the quiet moments between prayers."
         />
       </Reveal>
 
@@ -27,7 +24,7 @@ export function Gallery() {
             <figure
               key={image.src}
               className={cn(
-                "group relative h-[20rem] shrink-0 snap-start overflow-hidden rounded-2xl border border-border bg-card md:h-[24rem]",
+                "group relative h-[20rem] shrink-0 snap-start overflow-hidden bg-surface md:h-[27rem]",
                 shapes[i % shapes.length]
               )}
             >
@@ -38,9 +35,6 @@ export function Gallery() {
                 sizes="(max-width: 768px) 70vw, 30vw"
                 className="object-cover transition-transform duration-700 group-hover:scale-[1.05]"
               />
-              <figcaption className="scrim-b absolute inset-x-0 bottom-0 p-5 pt-16 text-sm font-medium text-white opacity-0 transition-opacity duration-300 group-hover:opacity-100">
-                {image.alt}
-              </figcaption>
             </figure>
           ))}
         </ScrollStrip>

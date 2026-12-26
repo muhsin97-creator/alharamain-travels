@@ -1,13 +1,13 @@
 "use client";
 
 import { useState, type ChangeEvent, type FormEvent } from "react";
-import { AlertCircle, Check, Loader2, Mail, Phone } from "lucide-react";
+import { AlertCircle, Loader2 } from "lucide-react";
+import { EnquireAside } from "@/components/EnquireAside";
 import { Button } from "@/components/ui/button";
 import { SuccessTick } from "@/components/ui/success-tick";
 import { Field, Input, Textarea } from "@/components/ui/field";
 import { Reveal } from "@/components/ui/reveal";
 import { useContactForm } from "@/lib/useContactForm";
-import { contactInfo } from "@/lib/data";
 
 interface EnquiryFormProps {
   tripName: string;
@@ -30,13 +30,7 @@ const emptyForm = (subject: string): FormState => ({
   message: "",
 });
 
-const assurances = [
-  "A real person responds, usually within one business day.",
-  "Your details are kept private and never shared.",
-  "No payment needed to enquire.",
-];
-
-// On-page enquiry for a single trip, in the UK lead-band layout. Posts to Web3Forms through useContactForm.
+// On-page enquiry for a single trip. Posts to Web3Forms through useContactForm.
 export function EnquiryForm({ tripName, subject }: EnquiryFormProps) {
   const defaultSubject = subject ?? `Enquiry: ${tripName}`;
   const { isSubmitting, isSuccess, isError, errorMessage, submitForm, reset } = useContactForm();
@@ -63,49 +57,13 @@ export function EnquiryForm({ tripName, subject }: EnquiryFormProps) {
   };
 
   return (
-    <section id="enquiry" className="scroll-mt-24 bg-charcoal py-24 text-white md:py-[96px]">
-      <div className="container-x grid items-center gap-12 lg:grid-cols-[1fr_1.05fr] lg:gap-[60px]">
-        {/* Left: copy and assurances */}
-        <Reveal>
-          <p className="eyebrow text-primary">Book your trip</p>
-          <h2 className="mt-3.5 font-display text-[clamp(2rem,3.8vw,2.9rem)] font-bold leading-[1.12] text-white">
-            Enquire about this trip
-          </h2>
-          <p className="mt-[18px] max-w-[460px] text-[1.05rem] leading-relaxed text-white/85">
-            Leave your details and our team will call you back about {tripName} with dates, pricing
-            and next steps. No obligation, just a calm, helpful conversation when you are ready.
-          </p>
-
-          <ul className="mt-[26px] grid gap-3.5">
-            {assurances.map((item) => (
-              <li key={item} className="flex items-start gap-3 text-[0.95rem] text-white/90">
-                <Check className="mt-0.5 size-5 shrink-0 text-primary" />
-                <span>{item}</span>
-              </li>
-            ))}
-          </ul>
-
-          <div className="mt-7 flex flex-wrap gap-x-6 gap-y-3.5">
-            <a
-              href={contactInfo.phoneHref}
-              className="inline-flex items-center gap-2 font-display text-[0.92rem] font-semibold text-white/90 transition-colors hover:text-primary"
-            >
-              <Phone className="size-[18px] text-primary" />
-              {contactInfo.phone}
-            </a>
-            <a
-              href={`mailto:${contactInfo.email}`}
-              className="inline-flex items-center gap-2 break-all font-display text-[0.92rem] font-semibold text-white/90 transition-colors hover:text-primary"
-            >
-              <Mail className="size-[18px] text-primary" />
-              {contactInfo.email}
-            </a>
-          </div>
-        </Reveal>
+    <section id="enquiry" className="scroll-mt-24 bg-surface py-24 md:py-32">
+      <div className="container-x grid items-start gap-12 lg:grid-cols-[1fr_1.05fr] lg:gap-[60px]">
+        <EnquireAside title="Enquire about this trip" intro={`We will call you back about ${tripName} with dates, pricing and next steps.`} />
 
         {/* Right: white form card */}
         <Reveal delay={0.1}>
-          <div className="rounded-[20px] bg-white p-7 text-charcoal shadow-lift md:p-9">
+          <div className="rounded-[24px] bg-white p-6 text-charcoal md:p-9">
             {isSuccess ? (
               <div role="status" className="px-2 py-8 text-center">
                 <SuccessTick />

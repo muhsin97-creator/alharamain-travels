@@ -1,59 +1,47 @@
-# Al-Haramain Travels (AU) design system
+# Al-Haramain Travels design system
 
-The Australian site mirrors the UK landing page (alharamaintravels.uk): a warm cream page, white cards with a hairline border, charcoal bands for the hero, stats, quote and lead-form sections, and brand gold as the only accent. Read this before adding or changing any page.
+Redesigned 27 December 2026. The same system runs on alharamaintravels.com.au (this repo) and alharamaintravels.uk (static HTML).
+The aim is modern, clean and minimal, and unmistakably ours. The owner strongly dislikes anything that looks AI-made.
+
+## Never do these
+
+- No small label above a heading (an "eyebrow"), in any style. The owner hates them.
+- No capital-letter or letter-spaced text anywhere.
+- No Poppins or Montserrat. No second typeface.
+- No cream or beige page backgrounds.
+- No gold words inside headings. No centred section headings.
+- No badges, pills or tags on top of photos. No icons in little boxes. No rows of identical white cards.
+- No em dashes or en dashes in visible copy. Australian English.
+
+## Signature
+
+1. **The archway.** Key photos use the `arch` utility (round top, square base), the same shape as the register form. Trips stand side by side as an arcade, like the Haram's colonnade. Other photos use `rounded-2xl`.
+2. **The two-tone sentence.** Every section opens with `<SectionHeading title intro />`: one large sentence, the title in black and the rest in grey at the same size. Keep the intro under about 14 words.
 
 ## Tokens (app/globals.css)
 
-| Token | Value | Tailwind |
-|---|---|---|
-| Page background (cream) | `#faf6f0` | `bg-background` / `bg-cream` |
-| Alternate band (cream-2) | `#f3ece2` | `bg-surface` / `bg-cream-2` |
-| Card | `#ffffff` | `bg-card` |
-| Charcoal band | `#282828` | `bg-charcoal text-white` |
-| Footer | `#1f1f1f` | `bg-charcoal-deep` |
-| Body text | `#282828` | `text-foreground` |
-| Headings | `#1c1c1c` | `text-ink` |
-| Secondary text | `#6f6a63` | `text-muted-foreground` |
-| Brand gold | `#daa260` (hover `#c2884a`) | `bg-primary` `text-primary` `hover:bg-primary-hover` |
-| Gold deep (eyebrows, icons) | `#c2884a` | `text-gold-deep` |
-| Gold soft (icon chips) | `#f3e3cf` | `bg-gold-soft` |
-| Hairline | `#e7ddd0` | `border-border` |
-| Lift shadow | `0 18px 50px rgba(40,40,40,.12)` | `shadow-lift` (or the `lift` utility for hover) |
-
-- Gold is the only accent. No green or red badges: positive/active state is gold, inactive is `bg-cream-2 text-muted-foreground`. Error text uses `text-destructive`.
-- **Dark bands and photo overlays**: inside `bg-charcoal` sections and on top of photographs, use `text-white`, `text-white/85` and `border-white/10` explicitly. `text-foreground` is dark and will disappear.
+White `background` #ffffff, `surface` #f5f5f3 for alternate sections, `ink` #1c1c1c for headings, `muted-foreground` #66625c for body, `soft` #827e78 for the grey half of a statement only (large text), `border` #e4e3df, brand gold `primary` #daa260 for buttons, marks and focus only, `charcoal-deep` for the footer.
 
 ## Type
 
-- Headings: Poppins (`font-display`). Body: Montserrat (default).
-- Page h1 on a photo hero: `font-display text-4xl md:text-5xl lg:text-6xl font-extrabold text-white`; emphasise one phrase with `<span className="text-primary">`.
-- Section heading: use `<SectionHeading eyebrow title intro align="center" />`. Section h2 = Poppins 700, `text-ink`. Eyebrows are the UK pattern and are allowed on every main section.
-- Body: `text-base md:text-[1.06rem] text-muted-foreground max-w-[65ch]`.
-- No em-dashes or en-dashes anywhere in visible copy. Use a comma, full stop, or hyphen. Australian English.
-
-## Shape and spacing
-
-- Buttons are pills (`<Button />`). Cards `rounded-2xl` (16px) with `border border-border bg-card`. Bento tiles `rounded-[18px]`. Inputs `rounded-[11px]`.
-- Cards and tiles use the `lift` utility for hover (translateY(-6px) + `shadow-lift`). Gold buttons lift 2px on hover.
-- Section padding: `py-24 md:py-[96px]`. Width: `container-x` (1180px, 24px gutters). Section heading block gets `mb-14`.
+Hanken Grotesk for everything (`--font-hanken`), weight 600 for headings, 400 for body. Large type is tight: h1 -0.042em, statements -0.032em. Page h1 and section headings are left-aligned.
 
 ## Components
 
-- `components/header.tsx` `HeroHeader`: fixed, transparent over the hero (white logo and links), turns cream with the colour logo once scrolled. Every page must start with a dark photo hero (`PageHeader` or the home `Hero`) so the transparent header is readable.
-- `components/PageHeader.tsx` inner-page photo hero with scrim, optional eyebrow, breadcrumbs, actions.
-- `components/SectionHeading.tsx` eyebrow + h2 + intro (left or centred).
-- `components/ui/button.tsx` variants: `default` (gold, white text, gold shadow), `ghost` (transparent, charcoal border; for cream backgrounds), `light` (white), `outline-light` (for charcoal bands and photos), `link`.
-- `components/ui/field.tsx` `Field`, `Input`, `Select`, `Textarea` for every form (cream fill, gold focus ring). Labels above inputs.
-- `components/ui/reveal.tsx` `<Reveal>` scroll-in (client, reduced-motion safe).
-- `components/ui/count-up.tsx` animated numbers for stats.
-- `components/ui/accordion.tsx` UK-style FAQ list: white items, plus/minus toggle, one open at a time.
-- `components/TripCard.tsx` UK "package" card (3:2 photo with gold tag, meta pills, price, full-width gold button).
-- `components/sections/CTABand.tsx` closing charcoal photo band for inner pages.
-- Icons: `lucide-react` only.
+- `components/header.tsx`: transparent over a dark photo hero, white once scrolled. Every page starts with `PageHeader` or the home `Hero`.
+- `components/SectionHeading.tsx`: the two-tone sentence. `light` on photos.
+- `components/Points.tsx`: short facts as type, title running into its line. `ordered` only when order matters.
+- `components/TripCard.tsx`: one arch with plain type beneath. `components/PostCard.tsx`: guides, as `lead`, `card` or `row`.
+- `components/sections/ServiceList.tsx`: large list; pointing at a line changes the view through the arch.
+- `components/ui/scroll-statement.tsx`: the track record sentence that darkens as you scroll.
+- `components/EnquireAside.tsx`: the words beside every enquiry form.
+- `components/ui/button.tsx`: liquid-glass pills (owner approved, keep). `components/ui/accordion.tsx`: questions with one line between them.
+- `components/ui/field.tsx`: every form field. Labels above inputs.
+- Section padding `py-24 md:py-32`, width `container-x`. Icons (`lucide-react`) only where they do a job: play, arrows, close, social links.
 
 ## Content rules
 
-- Photos only from `public/gallery`, `public/trips`, `public/services`. No Unsplash, no emoji.
+- Photos only from `public/gallery`, `public/trips`, `public/services`. No Unsplash, no emoji. Look at a photo before captioning it: some file names in `public/trips` do not match what they show (`btb-quba-masjid` is the clock tower, `btb-uhud-ziyarah` is Masjid Quba, `btb-nabawi-gates` is Uhud).
 - One CTA intent per page: the primary action is "Enquire now" (to `/contact`, or the on-page `#enquire` form on the home page, or `#enquiry` on trip pages). Secondary: "View Umrah trips" or "WhatsApp us".
 - Do not invent prices, dates, statistics, scholar names or testimonials. Content comes from `lib/data.ts` and `content/blog/*.md`.
 - Every page exports `metadata` with a unique title and description; add JSON-LD where a schema.org type fits.

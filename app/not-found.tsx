@@ -18,7 +18,6 @@ export default function NotFound() {
 
       {/* Compact photo hero keeps the transparent header readable (see DESIGN.md) */}
       <PageHeader
-        eyebrow="404"
         title="We could not find that page"
         image="/gallery/haram-colonnade.jpg"
         imageAlt="Golden lanterns along the colonnades of Masjid al-Haram"

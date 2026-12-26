@@ -1,65 +1,44 @@
 import Image from "next/image";
 import Link from "next/link";
+import { Points } from "@/components/Points";
+import { SectionHeading } from "@/components/SectionHeading";
 import { Button } from "@/components/ui/button";
 import { Reveal } from "@/components/ui/reveal";
 import { aboutContent, journeySteps } from "@/lib/data";
 
-// UK .journey: tilted photo collage beside the about copy and four numbered steps.
+// Who we are beside one tall archway, then the four steps from enquiry to Makkah.
 export function About() {
   return (
-    <section id="about" className="bg-background py-24 md:py-[96px]">
-      <div className="container-x grid items-center gap-14 lg:grid-cols-[1.05fr_1fr] lg:gap-16">
-        <Reveal className="group relative mx-auto aspect-square w-full max-w-[560px]">
-          <Image
-            src="/trips/ytb-kaaba-pilgrims.jpg"
-            alt="Our brothers before the Kaaba, Masjid al-Haram"
-            width={1200}
-            height={800}
-            className="absolute left-[6%] top-0 z-[1] aspect-[3/2] w-[88%] -rotate-3 rounded-[10px] border-[6px] border-white object-cover shadow-[0_16px_40px_rgba(40,40,40,0.24)] transition-transform duration-500 group-hover:-rotate-1"
-          />
-          <Image
-            src="/trips/about-iftar.jpg"
-            alt="Al-Haramain pilgrims sharing a meal together"
-            width={600}
-            height={720}
-            className="absolute bottom-0 left-0 z-[2] aspect-[5/6] w-[40%] -rotate-[8deg] rounded-[10px] border-[6px] border-white object-cover [object-position:50%_38%] shadow-[0_16px_40px_rgba(40,40,40,0.24)] transition-transform duration-500 group-hover:-rotate-[5deg]"
-          />
-          <Image
-            src="/trips/about-group.jpg"
-            alt="Al-Haramain Umrah group in ihram"
-            width={960}
-            height={720}
-            className="absolute bottom-0 right-0 z-[3] aspect-[4/3] w-[66%] rotate-[4deg] rounded-[10px] border-[6px] border-white object-cover shadow-[0_16px_40px_rgba(40,40,40,0.24)] transition-transform duration-500 group-hover:rotate-2"
-          />
-        </Reveal>
+    <section id="about" className="bg-background py-24 md:py-32">
+      <div className="container-x">
+        <div className="grid items-end gap-12 md:grid-cols-[1fr_0.72fr] md:gap-16 lg:gap-24">
+          <Reveal>
+            <SectionHeading
+              title="It began with two friends"
+              intro="And a deep-rooted passion for helping Australian Muslims reach Makkah and Madinah."
+              className="mb-7 md:mb-8"
+            />
+            <p className="max-w-[56ch] text-[1.08rem] text-muted-foreground">{aboutContent.paragraphs[1]}</p>
+            <Button asChild variant="ghost" className="mt-8">
+              <Link href="/about">Read our story</Link>
+            </Button>
+          </Reveal>
 
-        <Reveal delay={0.1}>
-          <p className="eyebrow">About us</p>
-          <h2 className="mt-3.5 font-display text-[clamp(1.9rem,3.6vw,2.8rem)] font-bold leading-[1.12] text-ink">
-            {aboutContent.title}
-          </h2>
-          <p className="mt-3.5 text-[1.04rem] leading-relaxed text-muted-foreground">
-            {aboutContent.paragraphs[0]} {aboutContent.paragraphs[1]}
-          </p>
+          <Reveal delay={0.1} y={44} className="group">
+            <div className="arch relative aspect-[4/5]">
+              <Image
+                src="/trips/ytb-kaaba-pilgrims.jpg"
+                alt="Our pilgrims before the Kaaba, Masjid al-Haram"
+                fill
+                sizes="(max-width: 768px) 100vw, 40vw"
+                className="object-cover object-[50%_72%] transition-transform duration-[1.2s] ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-[1.04]"
+              />
+            </div>
+          </Reveal>
+        </div>
 
-          <ol className="mt-7 grid gap-5">
-            {journeySteps.map((step, i) => (
-              <li key={step.title} className="flex gap-[18px]">
-                <span className="grid size-11 flex-none place-items-center rounded-full bg-charcoal font-display font-bold text-primary">
-                  {i + 1}
-                </span>
-                <div>
-                  <h4 className="font-display text-[1.1rem] font-semibold text-ink">{step.title}</h4>
-                  <p className="mt-1 text-[0.96rem] leading-relaxed text-muted-foreground">{step.description}</p>
-                </div>
-              </li>
-            ))}
-          </ol>
-
-          <Button asChild variant="ghost" className="mt-8">
-            <Link href="/about">Read our story</Link>
-          </Button>
-        </Reveal>
+        <h3 className="mb-9 mt-20 text-[1.5rem] font-semibold text-ink md:mt-28">From your first message to Makkah</h3>
+        <Points items={journeySteps} ordered />
       </div>
     </section>
   );

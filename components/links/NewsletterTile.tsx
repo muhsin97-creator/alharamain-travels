@@ -46,8 +46,7 @@ export function NewsletterTile({ delay = 0 }: { delay?: number }) {
     return (
         <div className={`${s.tile} ${s.rise} ${s.span4}`} style={{ animationDelay: `${delay}ms` }}>
             <div className={s.content}>
-                <div className={s.eyebrow}>Weekly email</div>
-                <div className={s.title} style={{ marginTop: 6 }}>Trip dates, guides and Umrah updates</div>
+                <div className={s.title}>Trip dates, guides and Umrah updates, every week</div>
                 {status === 'done' ? (
                     <div role="status" aria-live="polite" className="flex items-center gap-3" style={{ marginTop: 14 }}>
                         <SuccessTick size={44} className="mx-0 shrink-0" />

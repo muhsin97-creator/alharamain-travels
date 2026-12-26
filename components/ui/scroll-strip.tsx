@@ -29,7 +29,7 @@ export function ScrollStrip({ children, className, label }: ScrollStripProps) {
         aria-label={label}
         tabIndex={0}
         className={cn(
-          'no-scrollbar flex snap-x snap-mandatory gap-4 overflow-x-auto scroll-px-6 px-6 pb-2',
+          'no-scrollbar flex snap-x snap-mandatory gap-4 overflow-x-auto scroll-px-6 px-6 pb-2 min-[1180px]:scroll-px-[calc((100vw-1132px)/2)] min-[1180px]:px-[calc((100vw-1132px)/2)]',
           className
         )}>
         {children}
@@ -39,14 +39,14 @@ export function ScrollStrip({ children, className, label }: ScrollStripProps) {
           type="button"
           onClick={() => scrollBy(-1)}
           aria-label="Scroll left"
-          className="grid size-11 place-items-center rounded-full border-[1.5px] border-charcoal/25 text-charcoal transition-[border-color,transform] hover:-translate-y-0.5 hover:border-charcoal">
+          className="glass glass-clear grid size-12 place-items-center rounded-full border">
           <ChevronLeft className="size-5" />
         </button>
         <button
           type="button"
           onClick={() => scrollBy(1)}
           aria-label="Scroll right"
-          className="grid size-11 place-items-center rounded-full border-[1.5px] border-charcoal/25 text-charcoal transition-[border-color,transform] hover:-translate-y-0.5 hover:border-charcoal">
+          className="glass glass-clear grid size-12 place-items-center rounded-full border">
           <ChevronRight className="size-5" />
         </button>
       </div>

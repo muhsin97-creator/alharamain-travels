@@ -3,12 +3,12 @@ import { InfiniteSlider } from "@/components/ui/infinite-slider";
 import { ProgressiveBlur } from "@/components/ui/progressive-blur";
 import { partners } from "@/lib/data";
 
-// UK .partners: white band, centred label, auto-scrolling logo marquee.
+// Partner logos drifting past.
 export function Partners() {
   return (
-    <section aria-label="Trusted partners" className="border-y border-border bg-white">
-      <div className="container-x py-12">
-        <p className="mb-7 text-center text-[0.82rem] uppercase tracking-[0.16em] text-muted-foreground">
+    <section aria-label="Trusted partners" className="bg-background">
+      <div className="container-x pb-24 md:pb-32">
+        <p className="mb-8 text-muted-foreground">
           Trusted partners
         </p>
         <div className="relative">

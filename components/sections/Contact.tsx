@@ -1,7 +1,8 @@
 'use client'
 
 import { useState } from "react"
-import { Phone, Mail, MessageCircle, Check, Loader2 } from "lucide-react"
+import { Loader2 } from "lucide-react"
+import { EnquireAside } from "@/components/EnquireAside"
 import { Button } from "@/components/ui/button"
 import { SuccessTick } from "@/components/ui/success-tick"
 import { Field, Input, Select, Textarea } from "@/components/ui/field"
@@ -11,13 +12,7 @@ import { contactInfo, umrahTrips } from "@/lib/data"
 
 const emptyForm = { name: '', phone: '', email: '', interest: '', travellers: '1', when: '', message: '' }
 
-const assurances = [
-  "A real person responds, usually within one business day.",
-  "Your details are kept private and never shared.",
-  "No payment needed to enquire.",
-]
-
-// UK .lead section: charcoal split with a white form card. The home page's enquiry point.
+// The home page's enquiry point.
 export function Contact() {
   const { isSubmitting, isSuccess, isError, errorMessage, submitForm, reset } = useContactForm()
   const [formData, setFormData] = useState(emptyForm)
@@ -36,40 +31,12 @@ export function Contact() {
     setFormData({ ...formData, [key]: e.target.value })
 
   return (
-    <section id="enquire" className="bg-charcoal py-24 text-white md:py-[96px]">
-      <div className="container-x grid items-center gap-14 lg:grid-cols-[1fr_1.05fr] lg:gap-16">
-        <Reveal>
-          <p className="eyebrow text-primary">Book your trip</p>
-          <h2 className="mb-4 mt-3.5 font-display text-[clamp(2rem,3.8vw,2.9rem)] font-bold leading-[1.12] text-white">
-            Start your journey today
-          </h2>
-          <p className="max-w-[460px] text-[1.05rem] leading-relaxed text-white/85">
-            Leave your details and our team will be in touch with the right trip, dates and pricing
-            for you. No obligation, just a calm, helpful conversation when you are ready.
-          </p>
-          <ul className="mt-7 grid gap-3.5">
-            {assurances.map((line) => (
-              <li key={line} className="flex items-start gap-3 text-[0.95rem] text-white/90">
-                <Check className="mt-0.5 size-5 flex-none text-primary" />
-                {line}
-              </li>
-            ))}
-          </ul>
-          <div className="mt-7 flex flex-wrap gap-x-5 gap-y-3.5">
-            <a href={contactInfo.phoneHref} className="inline-flex items-center gap-2 font-display text-[0.92rem] font-semibold text-white/90 transition-colors hover:text-primary">
-              <Phone className="size-[18px] text-primary" /> {contactInfo.phone}
-            </a>
-            <a href={`mailto:${contactInfo.email}`} className="inline-flex items-center gap-2 font-display text-[0.92rem] font-semibold text-white/90 transition-colors hover:text-primary">
-              <Mail className="size-[18px] text-primary" /> {contactInfo.email}
-            </a>
-            <a href={contactInfo.socials.whatsapp} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 font-display text-[0.92rem] font-semibold text-white/90 transition-colors hover:text-primary">
-              <MessageCircle className="size-[18px] text-primary" /> WhatsApp us
-            </a>
-          </div>
-        </Reveal>
+    <section id="enquire" className="bg-surface py-24 md:py-32">
+      <div className="container-x grid items-start gap-12 lg:grid-cols-[1fr_1.05fr] lg:gap-16">
+        <EnquireAside title="Start your journey today" intro="Tell us who is travelling and we will come back with trips, dates and pricing." />
 
         <Reveal delay={0.1}>
-          <div className="rounded-[20px] bg-white p-7 text-charcoal shadow-lift md:p-9">
+          <div className="rounded-[24px] bg-white p-6 text-charcoal md:p-9">
             {isSuccess ? (
               <div role="status" aria-live="polite" className="py-8 text-center">
                 <SuccessTick className="mb-5" />
@@ -105,7 +72,7 @@ export function Contact() {
                 <div className="grid gap-4 sm:grid-cols-2">
                   <Field label="Trip of interest" htmlFor="lead-interest">
                     <Select id="lead-interest" name="interest" value={formData.interest} onChange={set('interest')}>
-                      <option value="">Not sure yet, help me choose</option>
+                      <option value="">Not sure yet</option>
                       {availableTrips.map((trip) => (
                         <option key={trip.slug} value={trip.name}>{trip.name}</option>
                       ))}

@@ -166,16 +166,8 @@
 }
 
 /* ---------- Type ---------- */
-.eyebrow {
-  font-family: var(--font-poppins), sans-serif;
-  font-size: 0.68rem;
-  font-weight: 600;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: var(--gold);
-}
 .title {
-  font-family: var(--font-montserrat), sans-serif;
+  font-family: var(--font-hanken), sans-serif;
   font-weight: 700;
   font-size: 1.02rem;
   line-height: 1.2;
@@ -184,7 +176,7 @@
 .titleLg { font-size: 1.45rem; letter-spacing: -0.02em; }
 .sub {
   margin-top: 4px;
-  font-family: var(--font-poppins), sans-serif;
+  font-family: var(--font-hanken), sans-serif;
   font-size: 0.78rem;
   line-height: 1.4;
   color: var(--stone);
@@ -240,7 +232,7 @@
     0 18px 40px -12px rgba(218, 162, 96, 0.45);
 }
 .name {
-  font-family: var(--font-montserrat), sans-serif;
+  font-family: var(--font-hanken), sans-serif;
   font-weight: 800;
   font-size: 1.6rem;
   letter-spacing: -0.025em;
@@ -264,7 +256,7 @@
   height: 30px;
   padding: 0 13px 0 11px;
   border-radius: 999px;
-  font-family: var(--font-poppins), sans-serif;
+  font-family: var(--font-hanken), sans-serif;
   font-size: 0.74rem;
   font-weight: 500;
   letter-spacing: 0.01em;
@@ -295,7 +287,7 @@
   border: 1px solid rgba(255, 255, 255, 0.12);
   background: rgba(0, 0, 0, 0.28);
   color: var(--ivory);
-  font: 500 0.88rem var(--font-poppins), sans-serif;
+  font: 500 0.88rem var(--font-hanken), sans-serif;
   outline: none;
 }
 .input::placeholder { color: rgba(246, 239, 228, 0.45); }
@@ -306,21 +298,21 @@
   border-radius: 12px;
   border: 0;
   cursor: pointer;
-  font: 600 0.86rem var(--font-montserrat), sans-serif;
+  font: 600 0.86rem var(--font-hanken), sans-serif;
   color: #1d160d;
   background: linear-gradient(180deg, #f1c98f, #daa260);
   box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.5);
 }
 .btn:disabled { opacity: 0.6; cursor: default; }
 .btn:focus-visible { outline: 2px solid var(--ivory); outline-offset: 2px; }
-.note { margin-top: 8px; font: 0.72rem var(--font-poppins), sans-serif; color: var(--stone); }
+.note { margin-top: 8px; font: 0.72rem var(--font-hanken), sans-serif; color: var(--stone); }
 .note a { color: inherit; }
-.ok { margin-top: 10px; font: 500 0.86rem var(--font-poppins), sans-serif; color: var(--gold); }
+.ok { margin-top: 10px; font: 500 0.86rem var(--font-hanken), sans-serif; color: var(--gold); }
 
 .foot {
   margin-top: 28px;
   text-align: center;
-  font: 0.72rem var(--font-poppins), sans-serif;
+  font: 0.72rem var(--font-hanken), sans-serif;
   color: rgba(155, 145, 132, 0.8);
 }
 

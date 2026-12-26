@@ -6,6 +6,7 @@ import ReactMarkdown from "react-markdown";
 import remarkGfm from "remark-gfm";
 import { CalendarDays, ChevronRight, Clock, UserRound } from "lucide-react";
 import { HeroHeader } from "@/components/header";
+import { PostCard } from "@/components/PostCard";
 import { SectionHeading } from "@/components/SectionHeading";
 import { Reveal } from "@/components/ui/reveal";
 import { Button, buttonVariants } from "@/components/ui/button";
@@ -61,42 +62,6 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
 
 function jsonLd(data: object) {
   return { __html: JSON.stringify(data).replace(/</g, "\\u003c") };
-}
-
-// UK .post-card used for "Keep reading"
-function PostCard({ post }: { post: BlogPost }) {
-  const href = `/blog/${post.slug}`;
-  return (
-    <article className="lift group flex h-full flex-col overflow-hidden rounded-2xl border border-border bg-card hover:border-primary">
-      <Link href={href} className="relative block aspect-[3/2] overflow-hidden" aria-hidden="true" tabIndex={-1}>
-        <Image
-          src={postImage(post)}
-          alt={post.title}
-          fill
-          sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
-          className="object-cover transition-transform duration-500 group-hover:scale-[1.06]"
-        />
-        <span className="absolute left-3.5 top-3.5 rounded-full bg-primary px-3 py-1.5 font-display text-[0.72rem] font-semibold uppercase tracking-[0.08em] text-white">
-          {post.category}
-        </span>
-      </Link>
-      <div className="flex flex-1 flex-col p-6 pb-[26px]">
-        <h3 className="font-display text-[1.15rem] font-semibold leading-snug text-ink">
-          <Link href={href} className="transition-colors hover:text-gold-deep">
-            {post.title}
-          </Link>
-        </h3>
-        <p className="mb-[18px] mt-2 line-clamp-3 text-[0.95rem] leading-relaxed text-muted-foreground">
-          {post.excerpt}
-        </p>
-        <div className="mt-auto flex flex-wrap items-center gap-x-[18px] gap-y-2.5 text-[0.82rem] font-medium text-muted-foreground">
-          <time dateTime={post.date}>{formatDate(post.date)}</time>
-          <span aria-hidden="true" className="size-1 rounded-full bg-current opacity-50" />
-          <span>{post.readTime}</span>
-        </div>
-      </div>
-    </article>
-  );
 }
 
 export default async function BlogPostPage({ params }: PageProps) {
@@ -199,30 +164,18 @@ export default async function BlogPostPage({ params }: PageProps) {
             </ol>
           </nav>
 
-          <p className="eyebrow text-primary">{post.category}</p>
-          <h1 className="mt-4 max-w-3xl font-display text-4xl font-extrabold leading-[1.1] text-white [text-shadow:0_2px_30px_rgba(0,0,0,0.25)] md:text-5xl lg:text-6xl">
+          <h1 className="max-w-[19em] text-[clamp(2.1rem,4.6vw,3.7rem)] font-semibold leading-[1.05] tracking-[-0.038em] text-white">
             {post.title}
           </h1>
 
-          <div className="mt-8 flex flex-wrap gap-x-8 gap-y-3 text-sm text-white/85 md:text-base">
-            <span className="flex items-center gap-2 border-l border-white/25 pl-4">
-              <UserRound className="size-4 text-primary" />
-              {post.author}
-            </span>
-            <span className="flex items-center gap-2 border-l border-white/25 pl-4">
-              <CalendarDays className="size-4 text-primary" />
-              <time dateTime={post.date}>{formatDate(post.date)}</time>
-            </span>
-            <span className="flex items-center gap-2 border-l border-white/25 pl-4">
-              <Clock className="size-4 text-primary" />
-              {post.readTime}
-            </span>
-          </div>
+          <p className="mt-6 text-white/80">
+            {post.category}, by {post.author}, <time dateTime={post.date}>{formatDate(post.date)}</time>, {post.readTime}
+          </p>
         </div>
       </section>
 
       {/* Article */}
-      <section className="bg-background py-24 md:py-[96px]">
+      <section className="bg-background py-20 md:py-28">
         <div className="container-x">
           <Reveal className="mx-auto max-w-3xl">
             <article className="prose-ah max-w-3xl">
@@ -266,17 +219,12 @@ export default async function BlogPostPage({ params }: PageProps) {
 
       {/* Keep reading */}
       {others.length > 0 && (
-        <section className="bg-surface py-24 md:py-[96px]">
+        <section className="bg-surface py-24 md:py-32">
           <div className="container-x">
-            <SectionHeading
-              eyebrow="More guides"
-              title="Keep reading"
-              intro="More preparation guides and reminders from our team."
-              align="center"
-            />
-            <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+            <SectionHeading title="Keep reading" intro="More guides from our team." />
+            <div className="grid gap-x-6 gap-y-12 md:grid-cols-3">
               {others.map((other, i) => (
-                <Reveal key={other.slug} delay={i * 0.06} className="h-full">
+                <Reveal key={other.slug} delay={i * 0.06}>
                   <PostCard post={other} />
                 </Reveal>
               ))}

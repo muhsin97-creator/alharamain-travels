@@ -134,7 +134,7 @@ export function NewsletterPopup() {
                             className="object-cover"
                         />
                         <div className="absolute inset-0 bg-gradient-to-t from-[#1c1c1c]/75 via-[#1c1c1c]/20 to-transparent" />
-                        <p className="absolute bottom-3 left-5 font-display text-[0.72rem] font-semibold uppercase tracking-[0.16em] text-primary">
+                        <p className="absolute bottom-3 left-5 text-[0.95rem] font-medium text-white">
                             Every week from Al-Haramain
                         </p>
                         <button

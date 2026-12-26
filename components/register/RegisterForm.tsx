@@ -4,7 +4,7 @@ import { useEffect, useRef, useState, type CSSProperties } from 'react'
 import { mountInterestForm, shellHTML, type InterestConfig } from './interest-form'
 import './interest-form.css'
 
-const fonts = { '--ahf-display': 'var(--font-poppins)', '--ahf-body': 'var(--font-montserrat)' } as CSSProperties
+const fonts = { '--ahf-display': 'var(--font-hanken)', '--ahf-body': 'var(--font-hanken)' } as CSSProperties
 
 /**
  * The form itself is plain JavaScript (interest-form.js) so the UK site can run the very same file.

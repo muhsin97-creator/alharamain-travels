@@ -3,16 +3,12 @@ import Image from "next/image";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import {
-  CalendarDays,
   Check,
   ChevronRight,
   Clock,
-  Globe,
   Mail,
   Minus,
   Phone,
-  UserRound,
-  Users,
 } from "lucide-react";
 import { HeroHeader } from "@/components/header";
 import { Footer } from "@/components/sections/Footer";
@@ -26,7 +22,7 @@ import { Accordion, AccordionItem } from "@/components/ui/accordion";
 import { umrahTrips, contactInfo, type UmrahTrip } from "@/lib/data";
 // Shared trip copy still contains dashes; the design system forbids them in visible text.
 import { plainDashes } from "@/lib/blog";
-import { cn } from "@/lib/utils";
+import { cn, sentenceCase } from "@/lib/utils";
 
 import { SITE_URL } from "@/lib/site";
 const FALLBACK_IMAGE = "/gallery/kaaba.jpg";
@@ -72,7 +68,7 @@ function statusFor(trip: UmrahTrip) {
 
 function gridColsFor(count: number) {
   if (count <= 1) return "max-w-md";
-  if (count === 2) return "md:grid-cols-2";
+  if (count === 2) return "sm:grid-cols-2 lg:max-w-[760px]";
   return "md:grid-cols-2 lg:grid-cols-3";
 }
 
@@ -105,11 +101,11 @@ export default async function TripDetailPage({ params }: PageProps) {
   });
 
   const facts = [
-    ...(trip.dates ? [{ label: "Dates", value: trip.dates, Icon: CalendarDays }] : []),
-    { label: "Duration", value: trip.duration, Icon: Clock },
-    { label: "Group size", value: trip.capacity, Icon: Users },
-    { label: "Age", value: trip.ageRestriction, Icon: UserRound },
-    { label: "Language", value: trip.languages.join(", "), Icon: Globe },
+    ...(trip.dates ? [{ label: "Dates", value: trip.dates }] : []),
+    { label: "Duration", value: trip.duration },
+    { label: "Group size", value: trip.capacity },
+    { label: "Age", value: trip.ageRestriction },
+    { label: "Language", value: trip.languages.join(", ") },
   ];
 
   // Extra rows for the booking panel when a trip has confirmed details
@@ -184,7 +180,7 @@ export default async function TripDetailPage({ params }: PageProps) {
         }
       : null;
 
-  const sectionTitle = "font-display text-2xl font-semibold text-ink md:text-[1.9rem]";
+  const sectionTitle = "text-[1.7rem] font-semibold tracking-[-0.03em] text-ink md:text-[2.1rem]";
 
   return (
     <div className="min-h-screen bg-background">
@@ -221,49 +217,27 @@ export default async function TripDetailPage({ params }: PageProps) {
             </ol>
           </nav>
 
-          <div className="flex flex-wrap items-center gap-2">
-            <span
-              className={cn(
-                "rounded-full px-3 py-1.5 font-display text-[0.72rem] font-semibold uppercase tracking-[0.08em]",
-                status.active ? "bg-primary text-white" : "bg-white/90 text-charcoal"
-              )}
-            >
-              {status.label}
-            </span>
-            <span className="rounded-full border border-white/25 bg-white/15 px-3 py-1.5 font-display text-[0.72rem] font-semibold uppercase tracking-[0.08em] text-white backdrop-blur-sm">
-              {trip.subtitle}
-            </span>
-          </div>
-
-          <h1 className="mt-5 max-w-3xl font-display text-4xl font-extrabold leading-[1.1] text-white [text-shadow:0_2px_30px_rgba(0,0,0,0.25)] md:text-5xl lg:text-6xl">
+          <h1 className="max-w-[14em] text-[clamp(2.5rem,6vw,4.6rem)] font-semibold leading-[1.02] tracking-[-0.042em] text-white">
             {trip.name}
           </h1>
-          <p className="mt-6 max-w-2xl text-lg leading-relaxed text-white/95 md:text-xl">
+          <p className="mt-6 max-w-[58ch] text-[1.08rem] leading-relaxed text-white/85 md:text-[1.2rem]">
             {plainDashes(trip.description)}
           </p>
-
-          <dl className="mt-10 flex flex-wrap gap-x-8 gap-y-5">
-            {facts.map(({ label, value, Icon }) => (
-              <div key={label} className="flex items-center gap-3 border-l border-white/25 pl-4">
-                <Icon className="size-5 shrink-0 text-primary" />
-                <div>
-                  <dt className="text-xs uppercase tracking-wide text-white/65">{label}</dt>
-                  <dd className="text-sm font-medium text-white md:text-base">{value}</dd>
-                </div>
-              </div>
-            ))}
-          </dl>
+          <p className="mt-6 font-semibold text-white">
+            {[sentenceCase(trip.subtitle), trip.dates, trip.duration.toLowerCase().replace(/days (?=\d)/, "days, "), trip.capacity.toLowerCase()]
+              .filter(Boolean)
+              .join(", ")}
+          </p>
         </div>
       </section>
 
       {/* Body */}
-      <section className="bg-background py-24 md:py-[96px]">
+      <section className="bg-background py-20 md:py-28">
         <div className="container-x grid gap-14 lg:grid-cols-12 lg:gap-16">
           <div className="divide-y divide-border lg:col-span-8">
             {/* About */}
             <Reveal className="pb-12">
-              <p className="eyebrow">About this trip</p>
-              <h2 className={cn(sectionTitle, "mt-3.5")}>What to expect</h2>
+              <h2 className={sectionTitle}>What to expect</h2>
               <div className="mt-6 space-y-5">
                 {paragraphs.map((paragraph, i) => (
                   <p
@@ -280,22 +254,14 @@ export default async function TripDetailPage({ params }: PageProps) {
             {highlights.length > 0 && (
               <Reveal className="py-12">
                 <h2 className={sectionTitle}>Why this trip</h2>
-                <ul className="mt-8 grid gap-x-10 gap-y-7 sm:grid-cols-2">
+                <ul className="mt-8 grid gap-x-12 gap-y-7 sm:grid-cols-2">
                   {highlights.map((item) => (
-                    <li key={item.title} className="flex gap-4">
-                      <span className="grid size-10 shrink-0 place-items-center rounded-[12px] bg-gold-soft text-gold-deep">
-                        <Check className="size-5" />
-                      </span>
-                      <div>
-                        <h3 className="font-display text-[1.05rem] font-semibold text-ink">
-                          {item.title}
-                        </h3>
-                        {item.text && (
-                          <p className="mt-1.5 text-[0.96rem] leading-relaxed text-muted-foreground">
-                            {item.text}
-                          </p>
-                        )}
-                      </div>
+                    <li key={item.title} className="text-[1.08rem] leading-[1.5] text-muted-foreground">
+                      <h3 className="inline font-semibold tracking-[-0.012em] text-ink">
+                        {item.title}
+                        {item.text && !/[.?!]$/.test(item.title) && "."}
+                      </h3>{" "}
+                      {item.text && <p className="inline">{item.text}</p>}
                     </li>
                   ))}
                 </ul>
@@ -350,11 +316,9 @@ export default async function TripDetailPage({ params }: PageProps) {
           {/* Booking panel */}
           <aside className="lg:col-span-4">
             <Reveal className="lg:sticky lg:top-28" delay={0.1}>
-              <div className="rounded-2xl border border-border bg-card p-7 shadow-lift">
-                <p className="text-xs font-semibold uppercase tracking-wide text-muted-foreground">
-                  {priceLabel}
-                </p>
-                <p className="mt-1 font-display text-[1.7rem] font-bold leading-tight text-ink">
+              <div className="rounded-[24px] bg-surface p-7">
+                <p className="text-[0.95rem] text-muted-foreground">{priceLabel}</p>
+                <p className="mt-1 font-display text-[1.7rem] font-semibold leading-tight tracking-[-0.03em] text-ink">
                   {priceValue}
                   {hasPrice && (
                     <span className="ml-1.5 text-[0.85rem] font-medium text-muted-foreground">
@@ -439,21 +403,19 @@ export default async function TripDetailPage({ params }: PageProps) {
 
       {/* More trips */}
       {moreTrips.length > 0 && (
-        <section className="bg-surface py-24 md:py-[96px]">
+        <section className="bg-background py-24 md:py-32">
           <div className="container-x">
-            <div className="flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
-              <SectionHeading eyebrow="Other departures" title="More trips" />
-              <Button asChild variant="ghost" className="mb-14 md:shrink-0">
-                <Link href="/services/umrah">View Umrah trips</Link>
-              </Button>
-            </div>
-            <div className={cn("grid gap-6", gridColsFor(moreTrips.length))}>
+            <SectionHeading title="More trips" intro="Other departures now open for interest." />
+            <div className={cn("grid gap-x-5 gap-y-14", gridColsFor(moreTrips.length))}>
               {moreTrips.map((t, i) => (
-                <Reveal key={t.slug} delay={i * 0.06} className="h-full">
-                  <TripCard trip={t} featured={t.slug.startsWith("ramadan-umrah")} className="h-full" />
+                <Reveal key={t.slug} delay={i * 0.1} y={44}>
+                  <TripCard trip={t} />
                 </Reveal>
               ))}
             </div>
+            <Button asChild variant="ghost" className="mt-14">
+              <Link href="/services/umrah">View all trips</Link>
+            </Button>
           </div>
         </section>
       )}

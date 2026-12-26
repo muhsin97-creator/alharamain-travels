@@ -3,8 +3,8 @@
 
 /*
   Al-Haramain Travels design tokens.
-  Mirrors the UK landing page (alharamaintravels.uk): warm cream base, charcoal bands,
-  white cards, brand gold accents. See DESIGN.md.
+  White page, one typeface (Hanken Grotesk), brand gold for actions only, and the archway from the
+  register form as the shape of every key photo. No small capital labels anywhere. See DESIGN.md.
 */
 @theme inline {
   --color-background: var(--background);
@@ -35,8 +35,9 @@
   --color-gold: var(--primary);
   --color-gold-deep: var(--primary-hover);
   --color-gold-soft: var(--gold-soft);
-  --font-sans: var(--font-montserrat), system-ui, sans-serif;
-  --font-display: var(--font-poppins), system-ui, sans-serif;
+  --color-soft: var(--soft);
+  --font-sans: var(--font-hanken), system-ui, sans-serif;
+  --font-display: var(--font-hanken), system-ui, sans-serif;
   --shadow-lift: 0 18px 50px rgba(40, 40, 40, 0.12);
   --shadow-gold: 0 10px 24px rgba(218, 162, 96, 0.35);
   --shadow-gold-lg: 0 14px 30px rgba(194, 136, 74, 0.42);
@@ -49,8 +50,8 @@
 
 :root {
   --radius: 1rem;
-  --background: #faf6f0;
-  --surface: #f3ece2;
+  --background: #ffffff;
+  --surface: #f5f5f3;
   --card: #ffffff;
   --card-foreground: #282828;
   --popover: #ffffff;
@@ -62,16 +63,17 @@
   --primary: #daa260;
   --primary-hover: #c2884a;
   --primary-foreground: #ffffff;
-  --gold-soft: #f3e3cf;
-  --secondary: #f3ece2;
+  --gold-soft: #f8f0e4;
+  --soft: #827e78;
+  --secondary: #f5f5f3;
   --secondary-foreground: #282828;
-  --muted: #f3ece2;
-  --muted-foreground: #6f6a63;
+  --muted: #f5f5f3;
+  --muted-foreground: #66625c;
   --accent: #daa260;
   --accent-foreground: #ffffff;
   --destructive: #b3261e;
-  --border: #e7ddd0;
-  --input: #faf6f0;
+  --border: #e4e3df;
+  --input: #f7f7f5;
   --ring: #daa260;
 }
 
@@ -84,14 +86,15 @@
   }
   body {
     @apply bg-background text-foreground antialiased;
-    font-family: var(--font-montserrat), system-ui, sans-serif;
-    line-height: 1.65;
+    font-family: var(--font-hanken), system-ui, sans-serif;
+    line-height: 1.6;
     overflow-x: hidden;
   }
   h1, h2, h3, h4, h5, h6 {
-    font-family: var(--font-poppins), system-ui, sans-serif;
+    font-family: var(--font-hanken), system-ui, sans-serif;
     line-height: 1.12;
-    letter-spacing: -0.01em;
+    letter-spacing: -0.025em;
+    text-wrap: balance;
   }
   ::selection {
     background: rgba(218, 162, 96, 0.35);
@@ -103,14 +106,26 @@
   @apply mx-auto w-full max-w-[1180px] px-6;
 }
 
-/* Small uppercase label above a heading (UK .eyebrow) */
-@utility eyebrow {
-  font-family: var(--font-poppins), system-ui, sans-serif;
+/* Section opener: the heading and its supporting line run together as one large sentence,
+   black then grey. This replaces small labels above headings. */
+@utility statement {
   font-weight: 600;
-  font-size: 0.78rem;
-  letter-spacing: 0.22em;
-  text-transform: uppercase;
-  color: var(--primary-hover);
+  font-size: clamp(1.8rem, 3.5vw, 2.95rem);
+  line-height: 1.12;
+  letter-spacing: -0.032em;
+  text-wrap: pretty;
+  & > h2, & > h3, & > p {
+    display: inline;
+    font: inherit;
+    letter-spacing: inherit;
+    line-height: inherit;
+  }
+}
+
+/* The archway: the same shape as the register form's photo */
+@utility arch {
+  border-radius: 999px 999px 0 0;
+  overflow: hidden;
 }
 
 /* Hover lift shared by cards, tiles and buttons (UK .card:hover) */
@@ -133,10 +148,10 @@
 }
 .scrim-hero {
   background: linear-gradient(
-    100deg,
-    rgba(28, 28, 28, 0.86) 0%,
-    rgba(28, 28, 28, 0.55) 45%,
-    rgba(28, 28, 28, 0.25) 100%
+    to top,
+    rgba(18, 18, 18, 0.84) 0%,
+    rgba(18, 18, 18, 0.5) 46%,
+    rgba(18, 18, 18, 0.32) 100%
   );
 }
 
@@ -150,7 +165,7 @@
 
 /* Long-form article typography (blog posts, legal pages) */
 .prose-ah {
-  color: #3f3b35;
+  color: #45423d;
   font-size: 1.0625rem;
   line-height: 1.8;
 }
@@ -168,8 +183,8 @@
 .prose-ah p { margin: 0 0 1.25rem; }
 .prose-ah strong { color: var(--ink); font-weight: 600; }
 .prose-ah em { font-style: italic; }
-.prose-ah a { color: var(--primary-hover); text-decoration: underline; text-underline-offset: 3px; }
-.prose-ah a:hover { color: var(--primary); }
+.prose-ah a { color: #8f5f26; text-decoration: underline; text-underline-offset: 3px; }
+.prose-ah a:hover { color: var(--primary-hover); }
 .prose-ah ul,
 .prose-ah ol { margin: 0 0 1.5rem; padding-left: 1.5rem; }
 .prose-ah ul { list-style: disc; }
@@ -178,15 +193,27 @@
 .prose-ah li::marker { color: var(--primary-hover); }
 .prose-ah blockquote {
   margin: 2rem 0;
-  padding: 1rem 1.5rem;
-  border-left: 3px solid var(--primary);
-  background: #ffffff;
-  border: 1px solid var(--border);
-  border-left-width: 3px;
-  border-left-color: var(--primary);
-  border-radius: 0 var(--radius) var(--radius) 0;
+  padding: 1.25rem 1.5rem;
+  background: var(--surface);
+  border-radius: var(--radius);
   color: var(--ink);
 }
+/* Arabic quotes read from the right without any markup in the article */
+.prose-ah blockquote p { margin: 0; unicode-bidi: plaintext; text-align: start; }
+.prose-ah blockquote p + p { margin-top: 0.75rem; }
+.prose-ah table {
+  display: block;
+  width: 100%;
+  overflow-x: auto;
+  margin: 1.75rem 0 2.25rem;
+  border-collapse: collapse;
+  font-size: 0.98rem;
+  line-height: 1.5;
+}
+.prose-ah th,
+.prose-ah td { padding: 0.8rem 1.5rem 0.8rem 0; text-align: start; vertical-align: top; min-width: 8.5rem; }
+.prose-ah th { color: var(--ink); font-weight: 600; }
+.prose-ah tbody tr { border-top: 1px solid var(--border); }
 .prose-ah hr { border-color: var(--border); margin: 2.5rem 0; }
 .prose-ah img { border-radius: var(--radius); }
 
