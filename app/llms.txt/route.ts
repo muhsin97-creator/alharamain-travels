@@ -1,5 +1,6 @@
 import { getAllPosts } from "@/lib/blog";
 import { contactInfo, umrahTrips } from "@/lib/data";
+import { placeHref, places } from "@/lib/places";
 import { SITE_URL } from "@/lib/site";
 
 // /llms.txt: a plain summary of the site for AI assistants. Built from the same data as the pages,
@@ -30,6 +31,9 @@ export function GET() {
       (t) =>
         `- [${t.name}](${SITE_URL}/umrah/${t.slug}): ${[t.duration, t.dates, t.price].filter(Boolean).join(", ")}`,
     ),
+    "",
+    "## Historical places in Makkah and Madinah (each with its Qur'an and hadith sources)",
+    ...places.map((p) => `- [${p.name}](${SITE_URL}${placeHref(p)}): ${p.line}`),
     "",
     "## Guides",
     ...posts.map((p) => `- [${p.title}](${SITE_URL}/blog/${p.slug}): ${p.excerpt}`),

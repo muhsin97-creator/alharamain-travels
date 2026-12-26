@@ -7,7 +7,7 @@ The aim is modern, clean and minimal, and unmistakably ours. The owner strongly 
 
 - No small label above a heading (an "eyebrow"), in any style. The owner hates them.
 - No capital-letter or letter-spaced text anywhere.
-- No Poppins or Montserrat. No second typeface.
+- No Poppins or Montserrat. No second typeface. The one exception is Amiri Quran (`font-quran`), for ayat and Arabic place names on the discover pages, because Hanken Grotesk has no Arabic letters.
 - No cream or beige page backgrounds.
 - No gold words inside headings. No centred section headings.
 - No badges, pills or tags on top of photos. No icons in little boxes. No rows of identical white cards.
@@ -37,14 +37,20 @@ Hanken Grotesk for everything (`--font-hanken`), weight 600 for headings, 400 fo
 - `components/EnquireAside.tsx`: the words beside every enquiry form.
 - `components/ui/button.tsx`: liquid-glass pills (owner approved, keep). `components/ui/accordion.tsx`: questions with one line between them.
 - `components/ui/field.tsx`: every form field. Labels above inputs.
+- `components/sections/HolyCities.tsx`: the two city cards on the home page. A second photo opens through an archway on hover (on phones, as the card reaches the middle of the screen).
+- `components/discover/*`: `CityExplorer` (Makkah and Madinah as two sliding panels, each with its own address), `PlaceTile`, `PlaceSheet` (opens a place over the grid, the address bar decides what is open) and `PlaceStory` (the words, shared with each place's own page).
 - Section padding `py-24 md:py-32`, width `container-x`. Icons (`lucide-react`) only where they do a job: play, arrows, close, social links.
 
 ## Content rules
 
-- Photos only from `public/gallery`, `public/trips`, `public/services`. No Unsplash, no emoji. Look at a photo before captioning it: some file names in `public/trips` do not match what they show (`btb-quba-masjid` is the clock tower, `btb-uhud-ziyarah` is Masjid Quba, `btb-nabawi-gates` is Uhud).
+- Photos only from `public/gallery`, `public/trips`, `public/services` and `public/register`, which are ours, and `public/discover`, which are licensed. Every licensed photo needs its entry in `lib/photo-credits.ts`, and any page showing one must show the credit. Never use a photo with a watermark removed. No Unsplash, no emoji. Look at a photo before captioning it: some file names in `public/trips` do not match what they show (`btb-quba-masjid` is the clock tower, `btb-uhud-ziyarah` is Masjid Quba, `btb-nabawi-gates` is Uhud).
 - One CTA intent per page: the primary action is "Enquire now" (to `/contact`, or the on-page `#enquire` form on the home page, or `#enquiry` on trip pages). Secondary: "View Umrah trips" or "WhatsApp us".
 - Do not invent prices, dates, statistics, scholar names or testimonials. Content comes from `lib/data.ts` and `content/blog/*.md`.
 - Every page exports `metadata` with a unique title and description; add JSON-LD where a schema.org type fits.
+
+## Places in Makkah and Madinah
+
+Tiles are in `lib/places.ts`, the full text in `lib/place-stories.ts`, credits in `lib/photo-credits.ts`, share images in `public/discover/og/<slug>.jpg`. Adding a place there adds its tile, page, sitemap entry and llms.txt line. Rules: only places from the seerah, and Islamic museums. Every religious statement carries its source (Qur'an, Bukhari, Muslim, or a narration graded sahih). If a site is known only from the books of seerah or local tradition, say so in `known`. Never suggest a visit is part of Umrah when it is not. Keep the tile spans adding up to full rows of four and of two.
 
 ## Blog
 

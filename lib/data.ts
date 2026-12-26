@@ -748,6 +748,7 @@ export const footerLinks = {
   quick: [
     { href: "/about", label: "About" },
     { href: "/services/umrah", label: "Umrah Trips" },
+    { href: "/discover/makkah", label: "Makkah and Madinah" },
     { href: "/blog", label: "Blog" },
     { href: "/contact", label: "Contact" },
   ],

@@ -3,6 +3,7 @@ import { Hero } from "@/components/sections/Hero";
 import { TrustBar } from "@/components/sections/TrustBar";
 import { UmrahTrips } from "@/components/sections/UmrahTrips";
 import { Services } from "@/components/sections/Services";
+import { HolyCities } from "@/components/sections/HolyCities";
 import { About } from "@/components/sections/About";
 import { Partners } from "@/components/sections/Partners";
 import { QuoteBand } from "@/components/sections/QuoteBand";
@@ -38,6 +39,7 @@ export default function Home() {
         <TrustBar />
         <UmrahTrips />
         <Services />
+        <HolyCities />
         <About />
         <Partners />
         <QuoteBand />

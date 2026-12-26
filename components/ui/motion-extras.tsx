@@ -9,14 +9,13 @@ import { cn } from '@/lib/utils'
 export function ScrollProgress() {
     const { scrollYProgress } = useScroll()
     const scaleX = useSpring(scrollYProgress, { stiffness: 140, damping: 30, mass: 0.3 })
-    const reduce = useReducedMotion()
     const pathname = usePathname()
-    if (reduce || pathname === '/register') return null // the register form draws its own progress line
+    if (pathname === '/register') return null // the register form draws its own progress line
     return (
         <motion.div
             aria-hidden="true"
             style={{ scaleX }}
-            className="fixed inset-x-0 top-0 z-50 h-[3px] origin-left bg-primary"
+            className="fixed inset-x-0 top-0 z-50 h-[3px] origin-left bg-primary motion-reduce:hidden"
         />
     )
 }

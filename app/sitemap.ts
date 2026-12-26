@@ -2,6 +2,7 @@ import { MetadataRoute } from 'next'
 import { umrahTrips } from '@/lib/data'
 import { getAllPosts } from '@/lib/blog'
 import { SITE_URL } from '@/lib/site'
+import { cities, placeHref, places } from '@/lib/places'
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = SITE_URL
@@ -74,5 +75,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.6,
   }))
 
-  return [...staticPages, ...tripPages, ...blogPages]
+  // Historical places in Makkah and Madinah. Change the date when the stories change.
+  const checked = new Date('2026-12-27')
+  const placePages = [
+    ...Object.keys(cities).map((city) => ({ url: `${baseUrl}/discover/${city}`, lastModified: checked, changeFrequency: 'monthly' as const, priority: 0.7 })),
+    ...places.map((p) => ({ url: `${baseUrl}${placeHref(p)}`, lastModified: checked, changeFrequency: 'yearly' as const, priority: 0.5 })),
+  ]
+
+  return [...staticPages, ...tripPages, ...placePages, ...blogPages]
 }
