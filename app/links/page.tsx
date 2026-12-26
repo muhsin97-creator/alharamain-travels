@@ -39,6 +39,7 @@ export default function LinksPage() {
 
     return (
         <main className={s.page}>
+            <link rel="preload" as="image" imageSrcSet="/register/dusk-720.webp 720w, /register/dusk.webp 1100w" imageSizes="(min-width: 900px) 42vw, 100vw" fetchPriority="low" />
             <div className={s.wrap}>
                 <header className={s.head}>
                     <div className={s.logoRing}>
@@ -53,7 +54,7 @@ export default function LinksPage() {
                 </header>
 
                 <div className={s.grid}>
-                    <GlossTile href="/contact" className={`${s.span4} ${s.photo}`} delay={60}>
+                    <GlossTile href="/register" className={`${s.span4} ${s.photo}`} delay={60}>
                         <Image src="/gallery/kaaba.jpg" alt="" fill sizes="460px" className={s.photoImg} priority />
                         <div className={s.photoShade} />
                         <ArrowUpRight className={s.arrow} size={20} />

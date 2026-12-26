@@ -1,6 +1,7 @@
 'use client'
 
 import { useRef, type ReactNode } from 'react'
+import { usePathname } from 'next/navigation'
 import { motion, useReducedMotion, useScroll, useSpring, useTransform } from 'motion/react'
 import { cn } from '@/lib/utils'
 
@@ -9,7 +10,8 @@ export function ScrollProgress() {
     const { scrollYProgress } = useScroll()
     const scaleX = useSpring(scrollYProgress, { stiffness: 140, damping: 30, mass: 0.3 })
     const reduce = useReducedMotion()
-    if (reduce) return null
+    const pathname = usePathname()
+    if (reduce || pathname === '/register') return null // the register form draws its own progress line
     return (
         <motion.div
             aria-hidden="true"

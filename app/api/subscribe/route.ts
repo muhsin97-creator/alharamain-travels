@@ -27,12 +27,19 @@ export async function POST(req: Request) {
     const attributes: Record<string, string> = {}
     if (first) attributes.FIRSTNAME = first.slice(0, 60)
     if (rest.length) attributes.LASTNAME = rest.join(" ").slice(0, 60)
+    const phone = String(body.phone || "").replace(/[^\d+]/g, "")
 
-    const res = await fetch("https://api.brevo.com/v3/contacts", {
-        method: "POST",
-        headers: { "api-key": apiKey, "Content-Type": "application/json", Accept: "application/json" },
-        body: JSON.stringify({ email, attributes, listIds, updateEnabled: true }),
-    })
+    const save = (extra: Record<string, string>) =>
+        fetch("https://api.brevo.com/v3/contacts", {
+            method: "POST",
+            headers: { "api-key": apiKey, "Content-Type": "application/json", Accept: "application/json" },
+            body: JSON.stringify({ email, attributes: { ...attributes, ...extra }, listIds, updateEnabled: true }),
+        })
+
+    // Brevo refuses a number it dislikes or that another contact already has, so fall back to the email alone.
+    const hasPhone = /^\+\d{8,15}$/.test(phone)
+    let res = await save(hasPhone ? { SMS: phone } : {})
+    if (hasPhone && res.status === 400) res = await save({})
     if (!res.ok && res.status !== 204) {
         console.error("Brevo subscribe failed", res.status, await res.text())
         return NextResponse.json({ ok: false }, { status: 502 })

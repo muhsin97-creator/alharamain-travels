@@ -1,5 +1,6 @@
 'use client'
 
+import Link from 'next/link'
 import { useRef, type CSSProperties, type ReactNode } from 'react'
 import s from './links.module.css'
 
@@ -37,8 +38,11 @@ export function GlossTile({ href, children, className = '', label, delay = 0, ex
 
     const isExternal = external ?? /^https?:/.test(href)
 
+    // Our own pages are fetched ahead of time, so they open the moment they are tapped
+    const Tag = isExternal ? 'a' : Link
+
     return (
-        <a
+        <Tag
             ref={ref}
             href={href}
             aria-label={label}
@@ -49,6 +53,6 @@ export function GlossTile({ href, children, className = '', label, delay = 0, ex
             {...(isExternal ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
         >
             {children}
-        </a>
+        </Tag>
     )
 }
