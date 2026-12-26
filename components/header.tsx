@@ -10,7 +10,7 @@ import { Button } from '@/components/ui/button'
 import { navigationLinks } from '@/lib/data'
 import { cn } from '@/lib/utils'
 
-// Transparent over the photo hero, cream once scrolled (UK header behaviour).
+// Transparent over the photo hero, white once scrolled.
 export const HeroHeader = () => {
     const [open, setOpen] = React.useState(false)
     const [scrolled, setScrolled] = React.useState(false)
@@ -45,18 +45,24 @@ export const HeroHeader = () => {
         setOpen(false)
     }, [pathname])
 
-    // Links read white on the hero and charcoal on cream
+    // Links read white on the hero and charcoal on white
     const linkTone = scrolled ? 'text-charcoal hover:text-primary' : 'text-white/90 hover:text-primary'
 
     return (
         <header
             className={cn(
-                'fixed inset-x-0 top-0 z-40 transition-[background-color,box-shadow,padding,transform] duration-300 ease-out',
+                'fixed inset-x-0 top-0 z-40 transition-[padding,translate] duration-300 ease-out',
                 tucked && !open && '-translate-y-full',
-                scrolled
-                    ? 'bg-background/95 py-2 shadow-[0_1px_0_var(--border)] backdrop-blur-md'
-                    : 'bg-transparent py-3'
+                scrolled ? 'py-2' : 'py-3'
             )}>
+            {/* The blur sits on its own layer: on the header itself it would trap the phone menu inside the bar. */}
+            <div
+                aria-hidden="true"
+                className={cn(
+                    'absolute inset-0 -z-10 bg-background/95 shadow-[0_1px_0_var(--border)] backdrop-blur-md transition-opacity duration-300',
+                    scrolled ? 'opacity-100' : 'opacity-0'
+                )}
+            />
             <div className="container-x flex items-center justify-between">
                 <Link href="/" aria-label="Al-Haramain Travels home" className="relative z-50 flex shrink-0 items-center">
                     <Image
