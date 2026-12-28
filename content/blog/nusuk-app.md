@@ -101,7 +101,7 @@ Each companion needs their own Nusuk account, and one person can then book for t
 
 The limits are specific. Up to four companions can be added, not counting dependants, and there is no limit on dependants. A request that sits unanswered is cancelled, so the Ministry says to follow it up within 24 hours. Once linked, a companion cannot be removed for 15 days.
 
-In practice this means one person can book for themselves and four companions. Sort the linking out at home in Australia, with everyone in the same room and each phone to hand.
+In practice this means one person can book for themselves and four companions. Sort the linking out at home in Australia, with everyone in the same room and each phone to hand. If you are taking children or older parents, our [family Umrah guide](/blog/family-umrah) covers the age limit, vaccines and wheelchairs.
 
 ## What are the common Nusuk app problems and how do you fix them?
 
