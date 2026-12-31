@@ -157,13 +157,13 @@ export default async function BlogPostPage({ params }: PageProps) {
           <nav aria-label="Breadcrumb" className="mb-6">
             <ol className="flex flex-wrap items-center gap-1.5 text-sm text-white/70">
               <li className="flex items-center gap-1.5">
-                <Link href="/" className="transition-colors hover:text-primary">
+                <Link href="/" className="-my-2 inline-block py-2 transition-colors hover:text-primary">
                   Home
                 </Link>
                 <ChevronRight className="size-3.5 opacity-60" />
               </li>
               <li className="flex items-center gap-1.5">
-                <Link href="/blog" className="transition-colors hover:text-primary">
+                <Link href="/blog" className="-my-2 inline-block py-2 transition-colors hover:text-primary">
                   Blog
                 </Link>
                 <ChevronRight className="size-3.5 opacity-60" />

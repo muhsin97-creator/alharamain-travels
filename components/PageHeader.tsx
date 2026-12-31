@@ -55,7 +55,7 @@ export function PageHeader({
                     {last ? (
                       <span className="text-white">{crumb.label}</span>
                     ) : (
-                      <Link href={crumb.href} className="transition-colors hover:text-primary">
+                      <Link href={crumb.href} className="-my-2 inline-block py-2 transition-colors hover:text-primary">
                         {crumb.label}
                       </Link>
                     )}

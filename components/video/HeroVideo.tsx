@@ -11,6 +11,8 @@ export function HeroVideo() {
 
     useEffect(() => {
         if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return
+        // Data saver on: the still photo is enough
+        if ((navigator as Navigator & { connection?: { saveData?: boolean } }).connection?.saveData) return
         const mobile = window.matchMedia('(max-width: 767px)').matches
         setSrc(mobile ? '/videos/hero-mobile.mp4' : '/videos/hero-desktop.mp4')
     }, [])

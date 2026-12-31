@@ -44,11 +44,11 @@ export function Footer() {
           </div>
 
           <div>
-            <h3 className="mb-4 font-display text-base font-semibold text-white">Quick links</h3>
-            <ul className="space-y-2.5">
+            <h3 className="mb-2 font-display text-base font-semibold text-white">Quick links</h3>
+            <ul>
               {footerLinks.quick.map((link) => (
                 <li key={link.href}>
-                  <Link href={link.href} className="text-[0.92rem] opacity-80 transition-colors hover:text-primary hover:opacity-100">
+                  <Link href={link.href} className="inline-block py-[7px] text-[0.92rem] opacity-80 transition-colors hover:text-primary hover:opacity-100">
                     {link.label}
                   </Link>
                 </li>
@@ -57,11 +57,11 @@ export function Footer() {
           </div>
 
           <div>
-            <h3 className="mb-4 font-display text-base font-semibold text-white">Trips</h3>
-            <ul className="space-y-2.5">
+            <h3 className="mb-2 font-display text-base font-semibold text-white">Trips</h3>
+            <ul>
               {footerLinks.trips.map((link) => (
                 <li key={link.href}>
-                  <Link href={link.href} className="text-[0.92rem] opacity-80 transition-colors hover:text-primary hover:opacity-100">
+                  <Link href={link.href} className="inline-block py-[7px] text-[0.92rem] opacity-80 transition-colors hover:text-primary hover:opacity-100">
                     {link.label}
                   </Link>
                 </li>
@@ -70,20 +70,20 @@ export function Footer() {
           </div>
 
           <div>
-            <h3 className="mb-4 font-display text-base font-semibold text-white">Get in touch</h3>
-            <ul className="space-y-2.5 text-[0.92rem]">
+            <h3 className="mb-2 font-display text-base font-semibold text-white">Get in touch</h3>
+            <ul className="text-[0.92rem]">
               <li>
-                <a href={contactInfo.phoneHref} className="opacity-80 transition-colors hover:text-primary hover:opacity-100">
+                <a href={contactInfo.phoneHref} className="inline-block py-[7px] opacity-80 transition-colors hover:text-primary hover:opacity-100">
                   {contactInfo.phone}
                 </a>
               </li>
               <li>
-                <a href={`mailto:${contactInfo.email}`} className="break-all opacity-80 transition-colors hover:text-primary hover:opacity-100">
+                <a href={`mailto:${contactInfo.email}`} className="inline-block break-all py-[7px] opacity-80 transition-colors hover:text-primary hover:opacity-100">
                   {contactInfo.email}
                 </a>
               </li>
               {contactInfo.addresses.map((address) => (
-                <li key={address.state} className="opacity-80">
+                <li key={address.state} className="py-[5px] opacity-80">
                   {address.location}
                 </li>
               ))}
@@ -93,10 +93,10 @@ export function Footer() {
 
         <div className="flex flex-col gap-3 pt-6 text-[0.84rem] opacity-70 md:flex-row md:items-center md:justify-between">
           <p>&copy; <ThisYear /> Al Haramain Travels Australia. All rights reserved.</p>
-          <ul className="flex flex-wrap gap-x-5 gap-y-2">
+          <ul className="flex flex-wrap gap-x-5">
             {footerLinks.legal.map((link) => (
               <li key={link.href}>
-                <Link href={link.href} className="transition-colors hover:text-primary">
+                <Link href={link.href} className="inline-block py-1.5 transition-colors hover:text-primary">
                   {link.label}
                 </Link>
               </li>

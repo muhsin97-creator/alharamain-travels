@@ -33,7 +33,8 @@
   --color-cream: var(--background);
   --color-cream-2: var(--surface);
   --color-gold: var(--primary);
-  --color-gold-deep: var(--primary-hover);
+  /* gold for words and numerals: dark enough to read on white, which the button gold is not */
+  --color-gold-deep: #94622a;
   --color-gold-soft: var(--gold-soft);
   --color-soft: var(--soft);
   --font-sans: var(--font-hanken), system-ui, sans-serif;

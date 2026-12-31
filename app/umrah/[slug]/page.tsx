@@ -369,11 +369,11 @@ export default async function TripDetailPage({ params }: PageProps) {
                   </p>
                 )}
 
-                <ul className="mt-6 space-y-3 text-sm text-muted-foreground">
+                <ul className="mt-5 text-sm text-muted-foreground">
                   <li>
                     <a
                       href={contactInfo.phoneHref}
-                      className="flex items-center gap-3 transition-colors hover:text-gold-deep"
+                      className="flex items-center gap-3 py-2 transition-colors hover:text-gold-deep"
                     >
                       <Phone className="size-4 shrink-0 text-primary" />
                       {contactInfo.phone}
@@ -382,13 +382,13 @@ export default async function TripDetailPage({ params }: PageProps) {
                   <li>
                     <a
                       href={`mailto:${contactInfo.email}`}
-                      className="flex items-center gap-3 break-all transition-colors hover:text-gold-deep"
+                      className="flex items-center gap-3 break-all py-2 transition-colors hover:text-gold-deep"
                     >
                       <Mail className="size-4 shrink-0 text-primary" />
                       {contactInfo.email}
                     </a>
                   </li>
-                  <li className="flex items-center gap-3">
+                  <li className="flex items-center gap-3 py-2">
                     <Clock className="size-4 shrink-0 text-primary" />
                     {contactInfo.hours}
                   </li>
