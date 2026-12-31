@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { Instagram, Facebook, MessageCircle } from "lucide-react";
+import { ThisYear } from "@/components/ui/this-year";
 import { footerLinks, contactInfo, aboutContent } from "@/lib/data";
 
 // UK footer: #1f1f1f, four columns, white logo, social circles
@@ -91,7 +92,7 @@ export function Footer() {
         </div>
 
         <div className="flex flex-col gap-3 pt-6 text-[0.84rem] opacity-70 md:flex-row md:items-center md:justify-between">
-          <p>&copy; {new Date().getFullYear()} Al Haramain Travels Australia. All rights reserved.</p>
+          <p>&copy; <ThisYear built={new Date().getFullYear()} /> Al Haramain Travels Australia. All rights reserved.</p>
           <ul className="flex flex-wrap gap-x-5 gap-y-2">
             {footerLinks.legal.map((link) => (
               <li key={link.href}>
