@@ -40,6 +40,15 @@ function shouldOffer(): boolean {
     return !Number.isFinite(until) || Date.now() > until
 }
 
+// Never over a film that is playing or an enquiry form: the card waits until they are off the screen.
+function visitorIsBusy(): boolean {
+    return [...document.querySelectorAll<HTMLElement>('iframe[src*="youtube"], video, form')].some((el) => {
+        if (el instanceof HTMLVideoElement && (el.paused || el.muted)) return false
+        const box = (el.tagName === 'IFRAME' ? (el.closest('section') ?? el) : el).getBoundingClientRect()
+        return box.height > 0 && box.bottom > 0 && box.top < window.innerHeight
+    })
+}
+
 // Slides in once the visitor has scrolled a little: weekly newsletter, blog and Umrah updates.
 export function NewsletterPopup() {
     const pathname = usePathname()
@@ -54,7 +63,7 @@ export function NewsletterPopup() {
         const onScroll = () => {
             const threshold = Math.min(600, window.innerHeight * 0.6)
             // a little scrolling, and at least a few seconds on the page
-            if (window.scrollY > threshold && performance.now() - start > 4000) {
+            if (window.scrollY > threshold && performance.now() - start > 4000 && !visitorIsBusy()) {
                 offered.current = true
                 setOpen(true)
                 window.removeEventListener('scroll', onScroll)
