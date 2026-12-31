@@ -3,6 +3,8 @@ import type { NextConfig } from "next";
 const nextConfig: NextConfig = {
   // Send the styles inside the page itself, so nothing has to wait for a second download before it appears
   experimental: { inlineCss: true },
+  // Written into the pages and the scripts alike at build time, so both start from the same year (see ui/this-year)
+  env: { BUILD_YEAR: String(new Date().getFullYear()) },
   images: {
     formats: ["image/avif", "image/webp"],
   },
