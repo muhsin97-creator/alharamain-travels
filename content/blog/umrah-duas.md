@@ -2,6 +2,7 @@
 title: "Duas for Umrah: What to Say at Each Step"
 excerpt: "The words the Sunnah records for each step of Umrah, from the Talbiyah to Safa and Marwah, with sources, and where your own dua in your own words fits."
 date: 2026-12-22
+updated: 2027-01-01
 author: "Al-Haramain Travels Team"
 category: "Spiritual Guidance"
 image: "/trips/btb-haram-dusk.jpg"
@@ -118,6 +119,6 @@ On an Al-Haramain Travels trip, the Shaykh or Ustadh leading the group teaches t
 
 ## Before you travel
 
-> **Travel advice, 22 December 2026:** the Australian Government's [Smartraveller](https://www.smartraveller.gov.au/destinations/middle-east/saudi-arabia) currently advises **do not travel** to Saudi Arabia, and says to postpone any planned travel, including travel for religious purposes (updated 9 December 2026). It says several airlines have postponed or cancelled flights and that further disruption could occur with little or no notice. Read the latest advice before you book or pay a deposit. Smartraveller says your travel insurance policy might be void at this advice level, so ask your insurer in writing what it would cover. Our [refund policy](/refund-policy) sets out what applies to our trips.
+> **Travel advice, 1 January 2027:** the Australian Government's [Smartraveller](https://www.smartraveller.gov.au/destinations/middle-east/saudi-arabia) currently advises **do not travel** to Saudi Arabia because of the threat of missile and drone attacks, and says to postpone any planned travel, including for religious purposes (updated 23 December 2026). It says airspace closures, flight cancellations and delays may disrupt air travel. Read the latest advice before you book or pay a deposit. Smartraveller says your travel insurance policy might be void at this advice level, so ask your insurer in writing what it would cover. Our [refund policy](/refund-policy) sets out what applies to our trips.
 
 The duas in this guide can be learned at home now. If you have a question about them, or want to talk through what the current travel advice means for a trip you are considering, [contact our team](/contact) or call +61 422 037 453.

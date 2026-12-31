@@ -39,6 +39,9 @@ Hanken Grotesk for everything (`--font-hanken`), weight 600 for headings, 400 fo
 - `components/ui/field.tsx`: every form field. Labels above inputs.
 - `components/sections/HolyCities.tsx`: the two city cards on the home page. A second photo opens through an archway on hover (on phones, as the card reaches the middle of the screen).
 - `components/discover/*`: `CityExplorer` (Makkah and Madinah as two sliding panels, each with its own address), `PlaceTile`, `PlaceSheet` (opens a place over the grid, the address bar decides what is open) and `PlaceStory` (the words, shared with each place's own page).
+- `components/video/UmrahFilm.tsx`: the Saudi Ministry of Hajj and Umrah's own YouTube film, on the home page (`sections/HowToUmrah.tsx`) and in any guide that has a line reading `[[umrah-film]]`. Steps and times are in `lib/umrah-film.ts`. YouTube is only contacted when someone presses play. It is their film: always embed it with the credit, never host a copy or remove their logo.
+- `components/ui/reveal.tsx`: fades a block in as it enters the screen. Never wrap a whole article or any very tall block in it.
+- Form fields stay at 16px or more, or iPhones zoom in. A thank-you message uses `SuccessTick` inside `role="status"`, which also keeps it in view on phones.
 - Section padding `py-24 md:py-32`, width `container-x`. Icons (`lucide-react`) only where they do a job: play, arrows, close, social links.
 
 ## Content rules
@@ -53,5 +56,7 @@ Hanken Grotesk for everything (`--font-hanken`), weight 600 for headings, 400 fo
 Tiles are in `lib/places.ts`, the full text in `lib/place-stories.ts`, credits in `lib/photo-credits.ts`, share images in `public/discover/og/<slug>.jpg`. Adding a place there adds its tile, page, sitemap entry and llms.txt line. Rules: only places from the seerah, and Islamic museums. Every religious statement carries its source (Qur'an, Bukhari, Muslim, or a narration graded sahih). If a site is known only from the books of seerah or local tradition, say so in `known`. Never suggest a visit is part of Umrah when it is not. Keep the tile spans adding up to full rows of four and of two. The UK site shows the same places: after any change, run `node build-uk.mjs` in Downloads\Coding Project\aht-discover and push the UK repo.
 
 ## Blog
+
+Travel advice boxes state the Smartraveller position on a date. When you touch a guide, check Smartraveller again and update the date.
 
 Posts live in `content/blog/<slug>.md` with YAML frontmatter (`title`, `excerpt`, `date`, `author`, `category`, `readTime`, optional `image`). `lib/blog.ts` reads them on the server (`getAllPosts()`, `getPostBySlug()`). Adding a post = adding a file; the listing, sitemap and home "From the blog" pick it up automatically. See `content/blog/README.md`.

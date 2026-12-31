@@ -16,7 +16,7 @@ import { umrahTrips, journeySteps, umrahCompanionServices } from "@/lib/data";
 export const metadata: Metadata = {
   title: "Umrah Trips & Packages from Australia",
   description:
-    "Guided Umrah trips from Sydney and Melbourne with flights, Umrah visa, hotels near the Haram and experienced Shaykhs. See upcoming departures, how booking works and our private Umrah Companion service.",
+    "Guided Umrah trips from Sydney and Melbourne with flights, Umrah visa, hotels near the Haram and experienced Shaykhs. See upcoming trips and how booking works.",
   alternates: { canonical: "/services/umrah" },
 };
 

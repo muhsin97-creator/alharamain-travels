@@ -2,7 +2,7 @@
 title: "Umrah in Ramadan: Its Virtues, Its Reward and What to Expect"
 excerpt: "The Prophet (peace be upon him) said Umrah in Ramadan is equal to Hajj in reward. Here are the virtues with their sources, and what the month is like for a pilgrim."
 date: 2024-11-20
-updated: 2026-12-27
+updated: 2027-01-01
 author: "Al-Haramain Travels Team"
 category: "Ramadan"
 image: "/gallery/clock-tower-dawn.jpg"
@@ -24,7 +24,7 @@ faq:
 
 Umrah in Ramadan carries a reward that the Prophet (peace be upon him) described as equal to Hajj, which is why so many pilgrims hope to make the journey in this month above any other. The rites are exactly the same as at any other time of year. What changes is the reward, the fasting, the night prayers and the size of the crowd. This guide sets out the virtues of Umrah in Ramadan with their sources, then what the month is like on the ground for a pilgrim from Australia.
 
-> **Travel advice, 25 November 2026:** the Australian Government's [Smartraveller](https://www.smartraveller.gov.au/destinations/middle-east/saudi-arabia) currently advises **do not travel** to Saudi Arabia, and says to postpone any planned travel, including travel for religious purposes. It reports that air travel is significantly disrupted, with airspace closures, cancellations and delays. Read the latest advice before you pay a deposit. Travelling against official advice can leave you without travel insurance cover, so ask your insurer in writing what it would cover. Our terms are on the [refund policy](/refund-policy) page.
+> **Travel advice, 1 January 2027:** the Australian Government's [Smartraveller](https://www.smartraveller.gov.au/destinations/middle-east/saudi-arabia) currently advises **do not travel** to Saudi Arabia because of the threat of missile and drone attacks, and says to postpone any planned travel, including for religious purposes (updated 23 December 2026). It says airspace closures, flight cancellations and delays may disrupt air travel. Read the latest advice before you pay a deposit. Travelling against official advice can leave you without travel insurance cover, so ask your insurer in writing what it would cover. Our terms are on the [refund policy](/refund-policy) page.
 
 ## What is the reward for Umrah in Ramadan?
 

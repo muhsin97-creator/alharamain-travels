@@ -44,7 +44,7 @@ export function Footer() {
           </div>
 
           <div>
-            <h4 className="mb-4 font-display text-base font-semibold text-white">Quick links</h4>
+            <h3 className="mb-4 font-display text-base font-semibold text-white">Quick links</h3>
             <ul className="space-y-2.5">
               {footerLinks.quick.map((link) => (
                 <li key={link.href}>
@@ -57,7 +57,7 @@ export function Footer() {
           </div>
 
           <div>
-            <h4 className="mb-4 font-display text-base font-semibold text-white">Trips</h4>
+            <h3 className="mb-4 font-display text-base font-semibold text-white">Trips</h3>
             <ul className="space-y-2.5">
               {footerLinks.trips.map((link) => (
                 <li key={link.href}>
@@ -70,7 +70,7 @@ export function Footer() {
           </div>
 
           <div>
-            <h4 className="mb-4 font-display text-base font-semibold text-white">Get in touch</h4>
+            <h3 className="mb-4 font-display text-base font-semibold text-white">Get in touch</h3>
             <ul className="space-y-2.5 text-[0.92rem]">
               <li>
                 <a href={contactInfo.phoneHref} className="opacity-80 transition-colors hover:text-primary hover:opacity-100">

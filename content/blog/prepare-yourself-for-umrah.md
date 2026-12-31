@@ -2,7 +2,7 @@
 title: "Umrah Checklist: Documents, Health, Packing and Worship"
 excerpt: "An Umrah checklist for Australians: the documents, the vaccination rule, medication paperwork, what to pack and how to prepare for the worship itself."
 date: 2024-12-15
-updated: 2026-12-01
+updated: 2027-01-01
 author: "Al-Haramain Travels Team"
 category: "Umrah Guide"
 image: "/services/group-ihram.jpg"
@@ -24,7 +24,7 @@ faq:
 
 An Umrah checklist for Australians has five parts: documents (passport, visa and Nusuk permit), health (the meningococcal vaccine at least ten days before arrival, a GP visit and medication paperwork), packing, money, and the worship itself. Al-Haramain Travels suggests starting about eight weeks before you fly, so the vaccination, the visa and your insurer's answer are settled before anything else is paid for. Each part is set out below with the official source beside it.
 
-> **Travel advice, 1 December 2026:** the Australian Government's [Smartraveller](https://www.smartraveller.gov.au/destinations/middle-east/saudi-arabia) advises **do not travel** to Saudi Arabia and says to postpone any planned travel, including travel for religious purposes. Its advice, updated on 26 November 2026, reports that air travel is significantly disrupted at all major airports, with airspace closures, cancellations and delays. Read the latest advice before you book or pay a deposit. Travelling against official advice can leave you without travel insurance, so ask your insurer in writing what it would cover. Our terms are on the [refund policy](/refund-policy) page.
+> **Travel advice, 1 January 2027:** the Australian Government's [Smartraveller](https://www.smartraveller.gov.au/destinations/middle-east/saudi-arabia) currently advises **do not travel** to Saudi Arabia because of the threat of missile and drone attacks, and says to postpone any planned travel, including for religious purposes (updated 23 December 2026). It says airspace closures, flight cancellations and delays may disrupt air travel. Read the latest advice before you book or pay a deposit. Travelling against official advice can leave you without travel insurance, so ask your insurer in writing what it would cover. Our terms are on the [refund policy](/refund-policy) page.
 
 ## What should be on an Umrah checklist before you leave Australia?
 

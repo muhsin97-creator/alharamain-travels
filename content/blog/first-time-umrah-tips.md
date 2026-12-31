@@ -2,7 +2,7 @@
 title: "How to Perform Umrah Step by Step: A First-Timer's Guide"
 excerpt: "Umrah has four steps: ihram, tawaf, Sa'i and cutting the hair. Here is what you do at each one, in order, with notes for pilgrims flying from Australia."
 date: 2024-10-05
-updated: 2026-11-24
+updated: 2027-01-01
 author: "Al-Haramain Travels Team"
 category: "Umrah Guide"
 image: "/trips/ytb-kaaba-pilgrims.jpg"
@@ -113,7 +113,7 @@ Our [Umrah preparation guide](/blog/prepare-yourself-for-umrah) covers what to p
 
 ## Before you travel
 
-> **Travel advice, 24 November 2026:** the Australian Government's [Smartraveller](https://www.smartraveller.gov.au/destinations/middle-east/saudi-arabia) currently advises **do not travel** to Saudi Arabia, and says to postpone any planned travel, including travel for religious purposes. It reports that air travel is significantly disrupted, with airspace closures, cancellations and delays. Read the latest advice before you pay a deposit. Travelling against official advice can leave you without travel insurance cover, so ask your insurer in writing what it would cover. Our terms are on the [refund policy](/refund-policy) page.
+> **Travel advice, 1 January 2027:** the Australian Government's [Smartraveller](https://www.smartraveller.gov.au/destinations/middle-east/saudi-arabia) currently advises **do not travel** to Saudi Arabia because of the threat of missile and drone attacks, and says to postpone any planned travel, including for religious purposes (updated 23 December 2026). It says airspace closures, flight cancellations and delays may disrupt air travel. Read the latest advice before you pay a deposit. Travelling against official advice can leave you without travel insurance cover, so ask your insurer in writing what it would cover. Our terms are on the [refund policy](/refund-policy) page.
 
 None of this stops you learning the rites now, at home, so that you are ready whenever you do travel.
 

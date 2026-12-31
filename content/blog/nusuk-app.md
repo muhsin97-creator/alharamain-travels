@@ -2,6 +2,7 @@
 title: "The Nusuk App for Australian Pilgrims: Permits, Rawdah and Fixes"
 excerpt: "How Australians set up the Nusuk app, book an Umrah permit and a Rawdah time, add family members, and fix the problems pilgrims run into most."
 date: 2026-12-08
+updated: 2027-01-01
 author: "Al-Haramain Travels Team"
 category: "Umrah Guide"
 image: "/gallery/masjid-nabawi-green-dome.jpg"
@@ -23,7 +24,7 @@ faq:
 
 The Nusuk app is the Saudi Ministry of Hajj and Umrah's official app for pilgrims, and Australians need it for two things: the permit to perform Umrah and the permit to pray in the Rawdah in Madinah. It is free, it works with an Australian mobile number, and you can register from home once your Saudi visa is issued. This guide covers setting it up, booking both permits, adding your family and fixing the errors pilgrims meet most.
 
-> **Travel advice, 8 December 2026:** the Australian Government's [Smartraveller](https://www.smartraveller.gov.au/destinations/middle-east/saudi-arabia) currently advises **do not travel** to Saudi Arabia, and says to postpone any planned travel, including travel for religious purposes (updated 6 December 2026). It reports that airports have been targeted or threatened. Read the latest advice before you apply for a visa or pay a deposit. Smartraveller says your travel insurance policy might be void at this advice level, so ask your insurer in writing what it would cover. Our [refund policy](/refund-policy) sets out what applies to our trips.
+> **Travel advice, 1 January 2027:** the Australian Government's [Smartraveller](https://www.smartraveller.gov.au/destinations/middle-east/saudi-arabia) currently advises **do not travel** to Saudi Arabia because of the threat of missile and drone attacks, and says to postpone any planned travel, including for religious purposes (updated 23 December 2026). It says airspace closures, flight cancellations and delays may disrupt air travel. Read the latest advice before you apply for a visa or pay a deposit. Smartraveller says your travel insurance policy might be void at this advice level, so ask your insurer in writing what it would cover. Our [refund policy](/refund-policy) sets out what applies to our trips.
 
 ## What is the Nusuk app?
 

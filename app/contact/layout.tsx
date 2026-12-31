@@ -9,6 +9,8 @@ export const metadata: Metadata = {
     title: "Contact Us | Umrah Enquiries | Al-Haramain Travels",
     description:
       "Call, WhatsApp or send an enquiry about our guided Umrah trips from Australia.",
+    url: "/contact",
+    images: ["/og-image.png"],
   },
 }
 

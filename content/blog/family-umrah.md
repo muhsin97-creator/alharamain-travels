@@ -2,6 +2,7 @@
 title: "Family Umrah from Australia: Travelling with Children and Elderly Parents"
 excerpt: "How to plan Umrah with young children and older parents: the age five rule, vaccines, passports, wheelchairs and carts, and how to pace the days."
 date: 2026-12-29
+updated: 2027-01-01
 author: "Al-Haramain Travels Team"
 category: "Umrah Guide"
 image: "/gallery/nabawi-pilgrims.jpg"
@@ -23,7 +24,7 @@ faq:
 
 A family Umrah from Australia needs four things settled before anyone pays: that every child meets the Saudi minimum age of five for an Umrah permit, that each person has the right vaccinations, that passports and consent papers are in order, and that older parents have a plan for tawaf and sa'i if walking is hard. This guide covers each one, using the official Saudi and Australian sources, and then how to pace the days.
 
-> **Travel advice, 29 December 2026:** the Australian Government's [Smartraveller](https://www.smartraveller.gov.au/destinations/middle-east/saudi-arabia) currently advises **do not travel** to Saudi Arabia because of the threat of missile and drone attacks, and says to postpone any planned travel, including for religious purposes (updated 23 December 2026). It says airspace closures, flight cancellations and delays may disrupt air travel. Read the latest advice before you book or pay a deposit, especially if children or older parents are travelling. Smartraveller says your travel insurance policy might be void at this advice level, so ask your insurer in writing what it would cover. Our [refund policy](/refund-policy) sets out what applies to our trips.
+> **Travel advice, 1 January 2027:** the Australian Government's [Smartraveller](https://www.smartraveller.gov.au/destinations/middle-east/saudi-arabia) currently advises **do not travel** to Saudi Arabia because of the threat of missile and drone attacks, and says to postpone any planned travel, including for religious purposes (updated 23 December 2026). It says airspace closures, flight cancellations and delays may disrupt air travel. Read the latest advice before you book or pay a deposit, especially if children or older parents are travelling. Smartraveller says your travel insurance policy might be void at this advice level, so ask your insurer in writing what it would cover. Our [refund policy](/refund-policy) sets out what applies to our trips.
 
 ## What is the minimum age for a child to perform Umrah?
 

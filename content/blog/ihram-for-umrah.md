@@ -2,6 +2,7 @@
 title: "Ihram for Umrah: How to Wear It, the Rules and the Miqat"
 excerpt: "What ihram is, what men and women wear, how to enter it, what is off limits, and where the miqat falls when you fly from Australia to Jeddah or Madinah."
 date: 2026-12-15
+updated: 2027-01-01
 author: "Al-Haramain Travels Team"
 category: "Umrah Guide"
 image: "/services/group-ihram.jpg"
@@ -23,7 +24,7 @@ faq:
 
 Ihram is the sacred state a pilgrim enters before Umrah, and the word is also used for the clothing worn in it. Men wear two plain unstitched cloths, women wear their ordinary modest clothing, and both make the intention and recite the Talbiyah before crossing the miqat, the boundary fixed for each direction of travel to Makkah. For pilgrims flying from Australia the practical question is where that boundary falls on the route. This guide from Al-Haramain Travels covers that, along with how to wear ihram and what is off limits while you are in it.
 
-> **Travel advice, 15 December 2026:** the Australian Government's [Smartraveller](https://www.smartraveller.gov.au/destinations/middle-east/saudi-arabia) currently advises **do not travel** to Saudi Arabia, and says to postpone any planned travel, including travel for religious purposes (updated 9 December 2026). It says several airlines have postponed or cancelled flights and that further disruption could occur with little or no notice. Read the latest advice before you book flights or pay a deposit. Smartraveller says your travel insurance policy might be void at this advice level, so ask your insurer in writing what it would cover. Our [refund policy](/refund-policy) sets out what applies to our trips.
+> **Travel advice, 1 January 2027:** the Australian Government's [Smartraveller](https://www.smartraveller.gov.au/destinations/middle-east/saudi-arabia) currently advises **do not travel** to Saudi Arabia because of the threat of missile and drone attacks, and says to postpone any planned travel, including for religious purposes (updated 23 December 2026). It says airspace closures, flight cancellations and delays may disrupt air travel. Read the latest advice before you book flights or pay a deposit. Smartraveller says your travel insurance policy might be void at this advice level, so ask your insurer in writing what it would cover. Our [refund policy](/refund-policy) sets out what applies to our trips.
 
 ## What is ihram?
 

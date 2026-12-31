@@ -2,6 +2,7 @@
 title: "Umrah Visa for Australians: Every Route Explained"
 excerpt: "Australians can perform Umrah on a Saudi tourist eVisa or a dedicated Umrah visa. What each one allows, how to apply, and what to check before you pay."
 date: 2026-11-17
+updated: 2027-01-01
 author: "Al-Haramain Travels Team"
 category: "Umrah Guide"
 image: "/trips/btb-nabawi-gates.jpg"
@@ -23,7 +24,7 @@ faq:
 
 Australians need a visa to enter Saudi Arabia for Umrah, and there are two main ways to get one: the Saudi tourist eVisa, which Australian passport holders can apply for online and which permits Umrah outside the Hajj season, or a dedicated Umrah visa arranged through the Nusuk platform or a travel agent. Whichever you hold, you also need an Umrah permit booked in the Nusuk app. This guide to the Umrah visa for Australia sets out each route, what it allows and what to check before you apply.
 
-> **Travel advice, 17 November 2026:** the Australian Government's [Smartraveller](https://www.smartraveller.gov.au/destinations/middle-east/saudi-arabia) currently advises **do not travel** to Saudi Arabia, and says to postpone any planned travel, including travel for religious purposes. It reports that air travel is significantly disrupted, with airspace closures, cancellations and delays. Read the latest advice before you apply for a visa or pay a deposit. Travelling against official advice can leave you without travel insurance, so ask your insurer what it would cover. Visa fees are not refunded once an application is lodged: see our [refund policy](/refund-policy).
+> **Travel advice, 1 January 2027:** the Australian Government's [Smartraveller](https://www.smartraveller.gov.au/destinations/middle-east/saudi-arabia) currently advises **do not travel** to Saudi Arabia because of the threat of missile and drone attacks, and says to postpone any planned travel, including for religious purposes (updated 23 December 2026). It says airspace closures, flight cancellations and delays may disrupt air travel. Read the latest advice before you apply for a visa or pay a deposit. Travelling against official advice can leave you without travel insurance, so ask your insurer what it would cover. Visa fees are not refunded once an application is lodged: see our [refund policy](/refund-policy).
 
 ## Do Australians need a visa for Umrah?
 
