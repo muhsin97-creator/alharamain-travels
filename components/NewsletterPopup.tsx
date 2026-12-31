@@ -42,9 +42,9 @@ function shouldOffer(): boolean {
 
 // Never over a film that is playing or an enquiry form: the card waits until they are off the screen.
 function visitorIsBusy(): boolean {
-    return [...document.querySelectorAll<HTMLElement>('iframe[src*="youtube"], video, form')].some((el) => {
+    return [...document.querySelectorAll<HTMLElement>('video, form')].some((el) => {
         if (el instanceof HTMLVideoElement && (el.paused || el.muted)) return false
-        const box = (el.tagName === 'IFRAME' ? (el.closest('section') ?? el) : el).getBoundingClientRect()
+        const box = (el.closest('[data-film]') ?? el).getBoundingClientRect()
         return box.height > 0 && box.bottom > 0 && box.top < window.innerHeight
     })
 }
