@@ -127,7 +127,7 @@ export default function LinksPage() {
                         <span className={`${s.iconChip} ${s.content}`}><Globe size={20} /></span>
                         <div className={s.content}>
                             <div className={s.title}>Our website</div>
-                            <div className={s.sub}>{contactInfo.website}</div>
+                            <div className={s.sub}>Trips, FAQs and more</div>
                         </div>
                     </GlossTile>
 

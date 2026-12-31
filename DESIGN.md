@@ -60,3 +60,4 @@ Tiles are in `lib/places.ts`, the full text in `lib/place-stories.ts`, credits i
 Travel advice boxes state the Smartraveller position on a date. When you touch a guide, check Smartraveller again and update the date.
 
 Posts live in `content/blog/<slug>.md` with YAML frontmatter (`title`, `excerpt`, `date`, `author`, `category`, `readTime`, optional `image`). `lib/blog.ts` reads them on the server (`getAllPosts()`, `getPostBySlug()`). Adding a post = adding a file; the listing, sitemap and home "From the blog" pick it up automatically. See `content/blog/README.md`.
+- Tables in guides with three or more columns turn into stacked rows on phones. `lib/table-labels.ts` puts each column's name above its value, so a normal markdown table is all a guide needs.

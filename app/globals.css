@@ -234,6 +234,18 @@
 .prose-ah td { padding: 0.8rem 1.5rem 0.8rem 0; text-align: start; vertical-align: top; min-width: 8.5rem; }
 .prose-ah th { color: var(--ink); font-weight: 600; }
 .prose-ah tbody tr { border-top: 1px solid var(--border); }
+/* Phones: three columns or more would run off the side with nothing to say so, so each row becomes
+   its own short list, every value under its column's name (data-label) */
+@media (max-width: 640px) {
+  .prose-ah table:has(th:nth-child(3)),
+  .prose-ah table:has(th:nth-child(3)) :is(tbody, tr, td) { display: block; }
+  .prose-ah table:has(th:nth-child(3)) thead { display: none; }
+  .prose-ah table:has(th:nth-child(3)) tr { padding: 1rem 0 1.1rem; }
+  .prose-ah table:has(th:nth-child(3)) td { min-width: 0; padding: 0; }
+  .prose-ah table:has(th:nth-child(3)) td:first-child { font-weight: 600; color: var(--ink); }
+  .prose-ah table:has(th:nth-child(3)) td + td { margin-top: 0.6rem; }
+  .prose-ah table:has(th:nth-child(3)) td + td::before { content: attr(data-label); display: block; font-size: 0.875rem; color: var(--muted-foreground); }
+}
 .prose-ah hr { border-color: var(--border); margin: 2.5rem 0; }
 .prose-ah img { border-radius: var(--radius); }
 
@@ -246,6 +258,11 @@
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
   }
+}
+
+/* The arrow on a drop-down. In the class list it was dropped, because a class cannot hold spaces. */
+.select-arrow {
+  background: var(--input) url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%236f6a63' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='m6 9 6 6 6-6'/></svg>") no-repeat right 1rem center / 1rem;
 }
 
 /* Hero entrance: CSS only, so the headline never depends on JavaScript to become visible */

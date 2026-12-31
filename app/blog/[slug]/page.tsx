@@ -11,6 +11,7 @@ import { SectionHeading } from "@/components/SectionHeading";
 import { Reveal } from "@/components/ui/reveal";
 import { Button, buttonVariants } from "@/components/ui/button";
 import { UmrahFilm } from "@/components/video/UmrahFilm";
+import { tableLabels } from "@/lib/table-labels";
 import { umrahFilmJsonLd } from "@/lib/umrah-film";
 import { CTABand } from "@/components/sections/CTABand";
 import { Footer } from "@/components/sections/Footer";
@@ -188,13 +189,13 @@ export default async function BlogPostPage({ params }: PageProps) {
           <div className="mx-auto max-w-3xl">
             <article>
               <div className="prose-ah">
-                <ReactMarkdown remarkPlugins={[remarkGfm]}>{prepareMarkdown(beforeFilm)}</ReactMarkdown>
+                <ReactMarkdown remarkPlugins={[remarkGfm]} rehypePlugins={[tableLabels]}>{prepareMarkdown(beforeFilm)}</ReactMarkdown>
               </div>
               {afterFilm !== undefined && (
                 <>
                   <UmrahFilm stacked poster="/gallery/kaaba.jpg" posterFocus="50% 67%" className="my-10" />
                   <div className="prose-ah">
-                    <ReactMarkdown remarkPlugins={[remarkGfm]}>{prepareMarkdown(afterFilm)}</ReactMarkdown>
+                    <ReactMarkdown remarkPlugins={[remarkGfm]} rehypePlugins={[tableLabels]}>{prepareMarkdown(afterFilm)}</ReactMarkdown>
                   </div>
                 </>
               )}
