@@ -287,7 +287,7 @@
   border: 1px solid rgba(255, 255, 255, 0.12);
   background: rgba(0, 0, 0, 0.28);
   color: var(--ivory);
-  font: 500 0.88rem var(--font-hanken), sans-serif;
+  font: 500 1rem var(--font-hanken), sans-serif;
   outline: none;
 }
 .input::placeholder { color: rgba(246, 239, 228, 0.45); }

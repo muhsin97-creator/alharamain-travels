@@ -45,6 +45,13 @@ export const HeroHeader = () => {
         setOpen(false)
     }, [pathname])
 
+    React.useEffect(() => {
+        if (!open) return
+        const onKey = (e: KeyboardEvent) => e.key === 'Escape' && setOpen(false)
+        window.addEventListener('keydown', onKey)
+        return () => window.removeEventListener('keydown', onKey)
+    }, [open])
+
     // Links read white on the hero and charcoal on white
     const linkTone = scrolled ? 'text-charcoal hover:text-primary' : 'text-white/90 hover:text-primary'
 
@@ -66,7 +73,7 @@ export const HeroHeader = () => {
             <div className="container-x flex items-center justify-between">
                 <Link href="/" aria-label="Al-Haramain Travels home" className="relative z-50 flex shrink-0 items-center">
                     <Image
-                        src={scrolled || open ? '/logo-color.svg' : '/logo-white.svg'}
+                        src={scrolled && !open ? '/logo-color.svg' : '/logo-white.svg'}
                         alt="Al-Haramain Travels"
                         width={300}
                         height={150}
@@ -113,6 +120,7 @@ export const HeroHeader = () => {
             {/* Mobile: charcoal panel sliding in from the right (UK .nav-links.open) */}
             <div
                 id="mobile-menu"
+                inert={!open}
                 className={cn(
                     'fixed inset-y-0 right-0 z-40 flex w-[min(82vw,330px)] flex-col justify-center gap-6 bg-charcoal px-10 transition-transform duration-300 ease-out lg:hidden',
                     open ? 'translate-x-0' : 'translate-x-full'

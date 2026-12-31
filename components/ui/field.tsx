@@ -1,10 +1,11 @@
 import * as React from "react"
 import { cn } from "@/lib/utils"
 
-// Form primitives matching the UK form card: cream fill, hairline border, gold focus ring.
+// Form primitives matching the UK form card: hairline border, gold focus ring.
+// Text stays at 16px or more: below that, iPhones zoom the page in when a field is tapped.
 
 const controlClass =
-  "w-full rounded-[11px] border-[1.5px] border-border bg-input px-4 py-3 text-[0.97rem] text-charcoal placeholder:text-muted-foreground/70 transition-[border-color,box-shadow,background-color] focus:border-primary focus:bg-white focus:outline-none focus:ring-[3px] focus:ring-primary/20 disabled:opacity-50"
+  "w-full rounded-[11px] border-[1.5px] border-border bg-input px-4 py-3 text-base text-charcoal placeholder:text-muted-foreground/70 transition-[border-color,box-shadow,background-color] focus:border-primary focus:bg-white focus:outline-none focus:ring-[3px] focus:ring-primary/20 disabled:opacity-50"
 
 interface FieldProps {
   label: string

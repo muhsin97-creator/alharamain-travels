@@ -164,7 +164,7 @@ export function NewsletterPopup() {
                                     Umrah updates, straight to your inbox
                                 </h2>
                                 <p className="mt-1.5 text-[0.86rem] leading-normal text-muted-foreground sm:text-[0.92rem] sm:leading-relaxed">
-                                    Hear first when trip dates and prices are released, plus our weekly newsletter and new
+                                    Hear first when trip dates are released, plus our weekly newsletter and new
                                     Umrah guides from the blog.
                                 </p>
                                 <form onSubmit={onSubmit} className="mt-3 grid gap-2 sm:mt-4 sm:gap-2.5">
@@ -175,7 +175,7 @@ export function NewsletterPopup() {
                                         name="name"
                                         autoComplete="given-name"
                                         placeholder="First name"
-                                        className="h-11 rounded-xl border border-border bg-background px-4 text-[0.95rem] outline-none transition-colors focus:border-primary"
+                                        className="h-11 rounded-xl border border-border bg-background px-4 text-base outline-none transition-colors focus:border-primary"
                                     />
                                     <label className="sr-only" htmlFor="nl-email">Email address</label>
                                     <input
@@ -185,7 +185,7 @@ export function NewsletterPopup() {
                                         required
                                         autoComplete="email"
                                         placeholder="Email address"
-                                        className="h-11 rounded-xl border border-border bg-background px-4 text-[0.95rem] outline-none transition-colors focus:border-primary"
+                                        className="h-11 rounded-xl border border-border bg-background px-4 text-base outline-none transition-colors focus:border-primary"
                                     />
                                     <button
                                         type="submit"
