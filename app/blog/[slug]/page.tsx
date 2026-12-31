@@ -10,6 +10,8 @@ import { PostCard } from "@/components/PostCard";
 import { SectionHeading } from "@/components/SectionHeading";
 import { Reveal } from "@/components/ui/reveal";
 import { Button, buttonVariants } from "@/components/ui/button";
+import { UmrahFilm } from "@/components/video/UmrahFilm";
+import { umrahFilmJsonLd } from "@/lib/umrah-film";
 import { CTABand } from "@/components/sections/CTABand";
 import { Footer } from "@/components/sections/Footer";
 import {
@@ -129,9 +131,15 @@ export default async function BlogPostPage({ params }: PageProps) {
     ],
   };
 
+  // A line reading [[umrah-film]] in the Markdown is where the Ministry's film goes
+  const [beforeFilm, afterFilm] = post.content.split(/^\[\[umrah-film\]\]$/m) as [string, string | undefined];
+
   return (
     <div className="min-h-screen bg-background">
       <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(articleLd)} />
+      {afterFilm !== undefined && (
+        <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(umrahFilmJsonLd)} />
+      )}
       <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(breadcrumbLd)} />
       {faqLd && <script type="application/ld+json" dangerouslySetInnerHTML={jsonLd(faqLd)} />}
 
@@ -177,11 +185,21 @@ export default async function BlogPostPage({ params }: PageProps) {
       {/* Article */}
       <section className="bg-background py-20 md:py-28">
         <div className="container-x">
-          <Reveal className="mx-auto max-w-3xl">
-            <article className="prose-ah max-w-3xl">
-              <ReactMarkdown remarkPlugins={[remarkGfm]}>{prepareMarkdown(post.content)}</ReactMarkdown>
+          <div className="mx-auto max-w-3xl">
+            <article>
+              <div className="prose-ah">
+                <ReactMarkdown remarkPlugins={[remarkGfm]}>{prepareMarkdown(beforeFilm)}</ReactMarkdown>
+              </div>
+              {afterFilm !== undefined && (
+                <>
+                  <UmrahFilm stacked poster="/gallery/kaaba.jpg" posterFocus="50% 67%" className="my-10" />
+                  <div className="prose-ah">
+                    <ReactMarkdown remarkPlugins={[remarkGfm]}>{prepareMarkdown(afterFilm)}</ReactMarkdown>
+                  </div>
+                </>
+              )}
               {post.faq && post.faq.length > 0 && (
-                <section aria-labelledby="faq-heading">
+                <section aria-labelledby="faq-heading" className="prose-ah">
                   <h2 id="faq-heading">Frequently asked questions</h2>
                   {post.faq.map((f) => (
                     <div key={f.q}>
@@ -213,7 +231,7 @@ export default async function BlogPostPage({ params }: PageProps) {
                 <Link href="/blog">Read all articles</Link>
               </Button>
             </div>
-          </Reveal>
+          </div>
         </div>
       </section>
 

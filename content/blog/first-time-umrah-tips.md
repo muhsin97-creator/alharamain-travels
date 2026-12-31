@@ -39,6 +39,10 @@ The Saudi Ministry of Hajj and Umrah lists the rites on its [Nusuk Umrah journey
 
 The order comes from the Sunnah. Ibn Umar said that the Prophet (peace be upon him) arrived in Makkah, went around the Kaaba seven times, prayed two rak'ahs behind Maqam Ibrahim, then went between Safa and Marwah ([Sahih al-Bukhari 1623](https://sunnah.com/bukhari:1623)).
 
+The Ministry's own film shows each step. Choose one to go straight to it.
+
+[[umrah-film]]
+
 ## Step 1: How do you enter ihram, and where is the miqat from Australia?
 
 Ihram is the state you enter for Umrah, not only the clothing. You prepare by washing, as you would for ghusl. Men then wear two plain unstitched cloths, one around the waist and one over the shoulders. Women wear their ordinary modest clothing. You make the intention for Umrah and begin the Talbiyah:

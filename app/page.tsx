@@ -4,6 +4,7 @@ import { TrustBar } from "@/components/sections/TrustBar";
 import { UmrahTrips } from "@/components/sections/UmrahTrips";
 import { Services } from "@/components/sections/Services";
 import { HolyCities } from "@/components/sections/HolyCities";
+import { HowToUmrah } from "@/components/sections/HowToUmrah";
 import { About } from "@/components/sections/About";
 import { Partners } from "@/components/sections/Partners";
 import { QuoteBand } from "@/components/sections/QuoteBand";
@@ -40,6 +41,7 @@ export default function Home() {
         <UmrahTrips />
         <Services />
         <HolyCities />
+        <HowToUmrah />
         <About />
         <Partners />
         <QuoteBand />

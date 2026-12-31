@@ -34,7 +34,7 @@ export default function PrivacyPage() {
         <Reveal>
           <article className="prose-ah mx-auto max-w-3xl py-16">
             <p>
-              <strong>Last updated: 2 November 2026</strong>
+              <strong>Last updated: 1 January 2027</strong>
             </p>
 
             <h2>1. Who we are and what this policy covers</h2>
@@ -213,6 +213,11 @@ export default function PrivacyPage() {
               their own privacy policies and we are not responsible for how they handle your
               information. If you message us on a social platform, we may record the enquiry in our
               own systems so that we can respond and follow up.
+            </p>
+            <p>
+              The film about how to perform Umrah belongs to the Saudi Ministry of Hajj and Umrah
+              and plays from YouTube. Nothing is loaded from YouTube until you press play. After
+              that, Google handles your information under its own privacy policy.
             </p>
 
             <h2>11. Changes to this policy</h2>
