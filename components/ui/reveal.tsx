@@ -20,6 +20,8 @@ interface RevealProps {
 }
 
 // Scroll-reveal for content entering the viewport. Degrades to static under reduced motion.
+// It starts as soon as any part is a little way up the screen. Never ask for a share of the element instead:
+// 20% of a long article is taller than the screen, so it would stay invisible for good.
 export function Reveal({ children, className, delay = 0, y = 24, as = 'div', variant = 'rise' }: RevealProps) {
   const reduce = useReducedMotion()
   const Comp = motion[as]
@@ -53,7 +55,7 @@ export function Reveal({ children, className, delay = 0, y = 24, as = 'div', var
       className={className}
       initial={reduce ? false : { opacity: 0, y }}
       whileInView={{ opacity: 1, y: 0 }}
-      viewport={{ once: true, amount: 0.2 }}
+      viewport={{ once: true, amount: 'some', margin: '0px 0px -12% 0px' }}
       transition={{ duration: 0.65, delay, ease: EASE }}
     >
       {children}
