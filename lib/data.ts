@@ -35,6 +35,8 @@ export interface UmrahTrip {
   capacity: string;
   duration: string;
   description: string;
+  /** Shorter wording for search results, when the description is over 170 characters. */
+  metaDescription?: string;
   longDescription: string;
   expired: boolean;
   featured: boolean;
@@ -280,6 +282,8 @@ export const umrahTrips: UmrahTrip[] = [
     duration: "10 Days 10 Nights",
     description:
       "Yeah the Boys IV is back, bigger, better, and more meaningful than ever. This exclusive men's-only Umrah trip brings together brothers from all over Australia to embark on a spiritual, physical, and emotional journey like no other.",
+    metaDescription:
+      "Yeah the Boys IV is an exclusive men's-only Umrah trip that brings together brothers from all over Australia for a spiritual, physical and emotional journey.",
     longDescription: `Get ready for the most anticipated brotherhood journey of the year!
 
 Yeah the Boys IV is back, bigger, better, and more meaningful than ever. This exclusive men's-only Umrah trip brings together brothers from all over Australia to embark on a spiritual, physical, and emotional journey like no other.
@@ -397,6 +401,8 @@ With comfortable accommodation, essential travel services, and a structured itin
     duration: "10 Days 10 Nights",
     description:
       "Following the incredible success of our previous family-friendly Umrah journey, this unique trip is designed for brothers, sisters, families, couples, and solo travellers looking to experience a spiritually uplifting Umrah together.",
+    metaDescription:
+      "A family-friendly Umrah trip for brothers, sisters, families, couples and solo travellers looking to experience a spiritually uplifting Umrah together.",
     longDescription: `Following the incredible success of our previous family-friendly Umrah journey, this unique trip is designed for brothers, sisters, families, couples, and solo travellers looking to experience a spiritually uplifting Umrah together.
 
 This is not just an Umrah, it's a complete, guided experience where you'll share unforgettable moments of worship, reflection, and community during the most blessed time of the year. Whether you're coming with your loved ones or meeting new ones on the way, Bridge to Blessings 2 is built to create lasting memories while reviving hearts and strengthening our connection with Allah in the company of a beautiful, diverse group.`,
@@ -447,6 +453,8 @@ This is not just an Umrah, it's a complete, guided experience where you'll share
     duration: "10 Days 10 Nights",
     description:
       "Yeah the Boys V is back, bigger, better, and more meaningful than ever. This exclusive men's-only Umrah trip brings together brothers from all over Australia to embark on a spiritual, physical, and emotional journey like no other.",
+    metaDescription:
+      "Yeah the Boys V is an exclusive men's-only Umrah trip that brings together brothers from all over Australia for a spiritual, physical and emotional journey.",
     longDescription: `Get ready for the most anticipated brotherhood journey of the year!
 
 Yeah the Boys V is back, bigger, better, and more meaningful than ever. This exclusive men's-only Umrah trip brings together brothers from all over Australia to embark on a spiritual, physical, and emotional journey like no other.
@@ -521,6 +529,8 @@ Dates and pricing are being finalised. Register your interest and our team will 
     duration: "16 Days 16 Nights",
     description:
       "Experience Ramadan in the holiest places on Earth. This exclusive trip brings together pilgrims from all over Australia to embark on a spiritual, physical, and emotional journey like no other during the blessed month.",
+    metaDescription:
+      "Experience Ramadan in the holiest places on Earth. An exclusive trip for pilgrims from all over Australia: a spiritual, physical and emotional journey.",
     longDescription: `Experience the blessed month of Ramadan in the holiest places on Earth!
 
 This exclusive Ramadan Umrah 2026 trip brings together pilgrims from all over Australia to embark on a spiritual, physical, and emotional journey like no other during the most sacred time of the year.
@@ -582,6 +592,8 @@ Our comprehensive package ensures you have everything you need to focus on your 
     duration: "10 Days 10 Nights",
     description:
       "Our beloved family-friendly Umrah journey returns. Bridge to Blessings 3 welcomes brothers, sisters, families, couples and solo travellers from across Australia for a spiritually uplifting guided Umrah together.",
+    metaDescription:
+      "Our family-friendly Umrah returns. Bridge to Blessings 3 welcomes brothers, sisters, families, couples and solo travellers from across Australia.",
     longDescription: `Following the incredible success of Bridge to Blessings 1 and 2, our beloved family-friendly Umrah journey returns!
 
 Bridge to Blessings 3 is designed for brothers, sisters, families, couples, and solo travellers looking to experience a spiritually uplifting Umrah together. This is not just an Umrah trip, it's a complete, guided experience where you'll share unforgettable moments of worship, reflection, and community.
@@ -641,6 +653,8 @@ Register your interest today and our team will be in touch with dates, pricing a
     duration: "14 Days 13 Nights",
     description:
       "Experience Ramadan 2028 in the holiest places on Earth. Join pilgrims from all over Australia for a guided Umrah during the blessed month, breaking your fast at the Haram and praying Taraweeh in Masjid al-Haram.",
+    metaDescription:
+      "Experience Ramadan 2028 in the holiest places on Earth: a guided Umrah from Australia, breaking your fast at the Haram and praying Taraweeh in Masjid al-Haram.",
     longDescription: `Experience the blessed month of Ramadan in the holiest places on Earth!
 
 Following our unforgettable Ramadan 2026 journey, Ramadan Umrah 2028 brings together pilgrims from all over Australia for a spiritual, physical, and emotional journey like no other during the most sacred time of the year.

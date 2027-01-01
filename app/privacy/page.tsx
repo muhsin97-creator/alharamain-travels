@@ -8,7 +8,7 @@ import { contactInfo } from "@/lib/data";
 export const metadata: Metadata = {
   title: "Privacy Policy",
   description:
-    "How Al-Haramain Travels collects, uses, stores and shares your personal information when you enquire about or book an Umrah trip, in line with the Australian Privacy Act 1988.",
+    "How Al-Haramain Travels collects, uses, stores and shares your personal information when you enquire about or book an Umrah trip, in line with the Privacy Act.",
   alternates: { canonical: "/privacy" },
   robots: { index: true, follow: true },
 };

@@ -15,7 +15,7 @@ import { cn } from "@/lib/utils";
 export const metadata: Metadata = {
   title: "About Us",
   description:
-    "Al-Haramain Travels was founded by two friends to make guided Umrah from Australia simple, affordable and spiritually rich. Read our story, our values and why pilgrims choose to travel with us.",
+    "Al-Haramain Travels was founded by two friends to make guided Umrah from Australia simple, affordable and spiritually rich. Read our story and our values.",
   alternates: { canonical: "/about" },
 };
 

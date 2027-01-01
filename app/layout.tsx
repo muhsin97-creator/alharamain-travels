@@ -29,7 +29,7 @@ export const metadata: Metadata = {
     template: "%s | Al-Haramain Travels",
   },
   description:
-    "Guided Umrah packages from Australia with flights, visas, hotels near the Haram, experienced Shaykhs and 24/7 group support. Departures from Sydney and Melbourne. Enquire about our next Umrah trip.",
+    "Guided Umrah packages from Australia with flights, visas, hotels near the Haram, experienced Shaykhs and 24/7 group support. Departures from Sydney and Melbourne.",
   keywords: [
     "Umrah packages Australia",
     "Umrah trips Australia",

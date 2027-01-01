@@ -67,7 +67,7 @@ export function UmrahFilm({ poster, posterFocus = '50% 50%', stacked = false, cl
                         <button
                             type="button"
                             onClick={() => play(0)}
-                            aria-label="Play the film: how to perform Umrah, step by step"
+                            aria-label="Watch every step, 6 minutes, with English captions: how to perform Umrah"
                             className="group absolute inset-0 block size-full text-left outline-none focus-visible:ring-[3px] focus-visible:ring-inset focus-visible:ring-primary">
                             <Image
                                 src={poster}

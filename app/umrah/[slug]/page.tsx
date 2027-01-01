@@ -46,7 +46,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const image = trip.image ?? FALLBACK_IMAGE;
   return {
     title: trip.name,
-    description: trip.description,
+    description: trip.metaDescription ?? trip.description,
     alternates: { canonical: `/umrah/${trip.slug}` },
     openGraph: {
       title: trip.name,

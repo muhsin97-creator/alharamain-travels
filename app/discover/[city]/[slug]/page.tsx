@@ -41,7 +41,8 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   const title = `${place.name}, ${cityName}`
   const description = summary(place.line, stories[slug].story[0].text, place.kind === 'museum')
   return {
-    title,
+    // Search results cut titles at about 70 characters, so a long name goes without its city.
+    title: `${title} | Al-Haramain Travels`.length > 70 ? place.name : title,
     description,
     alternates: { canonical: placeHref(place), languages: placeLanguages(placeHref(place)) },
     openGraph: { title, description, url: placeHref(place), images: [`/discover/og/${slug}.jpg`], type: 'article' },
