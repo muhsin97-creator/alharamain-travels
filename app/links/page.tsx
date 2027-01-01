@@ -1,6 +1,6 @@
 import type { Metadata } from 'next'
 import Image from 'next/image'
-import { ArrowUpRight, CalendarDays, Globe, BookOpen, MapPin, Plane, Instagram, Youtube, Facebook, HandHeart } from 'lucide-react'
+import { ArrowUpRight, CalendarDays, Globe, BookOpen, MapPin, Plane, Instagram, Youtube, Facebook, HandHeart, Send } from 'lucide-react'
 import { GlossTile } from '@/components/links/GlossTile'
 import { NewsletterTile } from '@/components/links/NewsletterTile'
 import { contactInfo, umrahTrips } from '@/lib/data'
@@ -14,6 +14,8 @@ export const metadata: Metadata = {
 }
 
 const YOUTUBE = 'https://www.youtube.com/@Al-HaramainTravels'
+// The story agent looks for this address on this page before it posts the "join our channel" stories
+const CHANNEL = 'https://www.instagram.com/channel/AbZoUC18J71yTWnl/'
 
 function TikTokIcon() {
     return (
@@ -79,6 +81,17 @@ export default function LinksPage() {
                         <div className={s.content}>
                             <div className={s.title}>Umrah trips</div>
                             <div className={s.sub}>{upcoming > 0 ? `${upcoming} upcoming groups` : 'See our groups'}</div>
+                        </div>
+                    </GlossTile>
+
+                    <GlossTile href={CHANNEL} className={`${s.span4} ${s.row}`} delay={180}>
+                        <ArrowUpRight className={s.arrow} size={18} />
+                        <div className={s.content} style={{ display: 'flex', gap: 14, alignItems: 'center' }}>
+                            <span className={s.iconChip}><Send size={20} /></span>
+                            <div>
+                                <div className={s.title}>Join our Instagram channel</div>
+                                <div className={s.sub}>Umrah reminders and trip videos</div>
+                            </div>
                         </div>
                     </GlossTile>
 

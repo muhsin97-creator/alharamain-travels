@@ -204,6 +204,9 @@
 }
 .tile:hover .arrow { transform: translate(2px, -2px); opacity: 1; }
 
+/* One-line tile across the full width */
+.row { min-height: 78px; justify-content: center; padding-right: 44px; }
+
 /* Social squares */
 .social {
   min-height: 0;
