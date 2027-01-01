@@ -12,7 +12,7 @@ const videoJsonLd = videoTestimonials.map((v) => ({
   description: `${v.name} (${v.role}) on their Umrah trip with Al-Haramain Travels: "${v.quote}"`,
   thumbnailUrl: `${SITE_URL}${v.poster}`,
   contentUrl: `${SITE_URL}${v.src}`,
-  uploadDate: "2026-11-15",
+  uploadDate: "2026-11-15T00:00:00+08:00",
   duration: v.isoDuration,
 }));
 
