@@ -67,7 +67,6 @@ export function UmrahFilm({ poster, posterFocus = '50% 50%', stacked = false, cl
                         <button
                             type="button"
                             onClick={() => play(0)}
-                            aria-label="Watch every step, 6 minutes, with English captions: how to perform Umrah"
                             className="group absolute inset-0 block size-full text-left outline-none focus-visible:ring-[3px] focus-visible:ring-inset focus-visible:ring-primary">
                             <Image
                                 src={poster}
@@ -80,7 +79,7 @@ export function UmrahFilm({ poster, posterFocus = '50% 50%', stacked = false, cl
                             <span className="scrim-b absolute inset-0" />
                             <span className="absolute inset-x-0 bottom-0 flex items-end justify-between gap-5 p-5 text-white md:p-7">
                                 <span>
-                                    <span className="block text-[1.25rem] font-semibold leading-[1.2] tracking-[-0.02em] md:text-[1.6rem]">Watch every step</span>
+                                    <span className="block text-[1.25rem] font-semibold leading-[1.2] tracking-[-0.02em] md:text-[1.6rem]">Watch every step<span className="sr-only"> of how to perform Umrah</span></span>
                                     <span className="mt-1.5 block text-[0.95rem] text-white/85">6 minutes, with English captions</span>
                                 </span>
                                 <span className="glass glass-gold grid size-14 shrink-0 place-items-center rounded-full border group-hover:scale-105 md:size-16">
