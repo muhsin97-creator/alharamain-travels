@@ -51,7 +51,7 @@ export function TripCard({ trip, className }: TripCardProps) {
         </p>
       )}
       <Button asChild variant="ghost" size="sm" className="mt-5 w-fit">
-        <Link href={href} aria-label={`View ${trip.name}`}>
+        <Link href={href} aria-label={`${trip.expired ? "See trip details" : "View this trip"}: ${trip.name}`}>
           {trip.expired ? "See trip details" : "View this trip"}
         </Link>
       </Button>
