@@ -857,15 +857,16 @@ export const testimonials: Testimonial[] = [
     text: "I was on Yeah The Boys 3 and alhamdulillah, it was the trip of a lifetime.",
   },
   {
-    name: "Ahmed A.",
-    location: "Yeah The Boys Umrah",
-    text: "May Allah reward you all immensely for the effort you put in to make life-changing experiences for so many brothers.",
+    name: "A Yeah The Boys 1 traveller",
+    location: "Yeah The Boys 1",
+    text: "Best trip, alhamdulillah. Thank you for the amazing experience.",
   },
   {
-    name: "Liridon S.",
-    location: "Melbourne",
-    text: "I'm really looking forward to this, and inshaAllah I'll be recommending you to others in Melbourne.",
+    name: "Family of one of our pilgrims",
+    location: "Family of one of our pilgrims",
+    text: "May Allah bless you, my brother, for your journey. Thank you, Al-Haramain, for making my little brother's Umrah a success.",
   },
+  // Not shown: these two were written before travelling, so don't present them as reviews of a trip.
   {
     name: "Joanne C.",
     location: "Family Umrah",
